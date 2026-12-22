@@ -1,0 +1,17 @@
+name: P02-E source mapping checks
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check source mapping consistency
+        run: python3 -m unittest discover -s tests -p 'test_framework_map.py'
+      - name: Validate unit content
+        run: python3 scripts/validate_content.py
