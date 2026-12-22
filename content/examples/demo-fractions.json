@@ -1,0 +1,56 @@
+{
+  "id": "demo-fractions",
+  "version": "0.1.0",
+  "status": "draft",
+  "level": "SD",
+  "domain_id": "demo-bilangan",
+  "subdomain_id": "demo-pecahan",
+  "topic_id": "demo-penjumlahan-pecahan",
+  "title": "Demonstrasi: Menjumlahkan Pecahan",
+  "objectives": [
+    "Menjumlahkan dua pecahan dengan menyamakan penyebut"
+  ],
+  "prerequisites": [
+    "Memahami makna pembilang dan penyebut"
+  ],
+  "concept": {
+    "definition": "Untuk menjumlahkan pecahan, nyatakan pecahan dengan penyebut sama lalu jumlahkan pembilangnya.",
+    "intuition": "Penyebut menyatakan ukuran bagian; bagian yang dijumlahkan harus berukuran sama.",
+    "misconceptions": [
+      "Menjumlahkan pembilang dan penyebut secara terpisah."
+    ]
+  },
+  "worked_examples": [
+    {
+      "prompt": "Hitung 1/2 + 1/4.",
+      "steps": [
+        "Ubah 1/2 menjadi 2/4.",
+        "Jumlahkan 2/4 + 1/4 = 3/4.",
+        "Periksa bahwa hasil kurang dari 1."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "demo-p1",
+      "stem": "Hitung 1/2 + 1/4.",
+      "answer": "3/4",
+      "solution_steps": [
+        "1/2 = 2/4",
+        "2/4 + 1/4 = 3/4"
+      ],
+      "explanation": "Kedua pecahan disamakan penyebutnya menjadi 4.",
+      "difficulty": "mudah",
+      "skills": [
+        "penjumlahan-pecahan"
+      ]
+    }
+  ],
+  "source_refs": [],
+  "review": {
+    "math_reviewer": null,
+    "tka_reviewer": null,
+    "reviewed_at": null,
+    "notes": "Data demonstrasi; belum tervalidasi sebagai cakupan TKA resmi."
+  }
+}
