@@ -2,3 +2,30 @@
 .practice-item{padding:18px 0;border-top:1px solid #dce8e7}.practice-item form{display:grid;gap:10px;max-width:520px}.practice-item input{font:inherit;border:1px solid #a8c9c3;border-radius:8px;padding:12px;min-height:44px}.practice-item button{justify-self:start}.practice-item .feedback{margin-top:4px}.practice-item input:focus-visible{outline:3px solid #df9d37;outline-offset:2px}
 
 .learning-panel button{margin-right:8px;margin-bottom:8px}.learning-panel button:focus-visible{outline:3px solid #df9d37;outline-offset:2px}
+
+/* P02-RC-U1: mobile-first accessibility refinements for catalog and unit pages. */
+.learning-nav{display:flex;position:static;flex-direction:row;box-shadow:none;padding:0;gap:16px}
+.learning-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 10px;border-radius:8px}
+.learning-nav a[aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.learning-menu{display:none;min-height:44px;min-width:44px}
+.learning-card a{display:inline-flex;align-items:center;min-height:44px;padding:7px 0;text-decoration:underline;text-underline-offset:3px}
+.filterbar select{min-height:44px;max-width:100%;background:white;color:inherit}
+.learning-panel details{margin:14px 0}
+.learning-panel summary{cursor:pointer;padding:12px;border:1px solid #dce8e7;border-radius:9px;min-height:44px}
+.learning-panel summary:focus-visible,.filterbar select:focus-visible,.practice-item input:focus-visible{outline:3px solid #df9d37;outline-offset:3px}
+.learning-panel,.learning-card,.practice-item{min-width:0;overflow-wrap:anywhere}
+.practice-item input{width:100%;max-width:100%;font-size:16px}
+.learning-panel button{min-height:44px}
+@media(max-width:760px){
+ .learning-menu{display:inline-flex;align-items:center;justify-content:center}
+ .learning-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;align-items:stretch;padding:10px 18px;background:white;box-shadow:0 12px 20px #17344820}
+ .learning-nav.open{display:flex}
+ .learning-nav a{min-height:48px;padding:12px}
+ .learning-title{font-size:clamp(28px,8vw,40px)}
+ .learning-grid{grid-template-columns:minmax(0,1fr)}
+ .learning-card,.learning-panel{padding:18px}
+ .filterbar{align-items:stretch;flex-direction:column;gap:6px}
+ .filterbar select{width:100%}
+}
+@media(max-width:360px){.brand{font-size:15px}.brand small{font-size:10px}.learning-card,.learning-panel{padding:14px}}
+@media(prefers-reduced-motion:reduce){.learning-nav,.learning-card{transition:none}}

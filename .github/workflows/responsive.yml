@@ -1,0 +1,19 @@
+name: P02-RC-U1 responsive checks
+on:
+  push:
+    branches: ["feature/p02-rc-u1-responsive", "release/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/js/learning-nav.js
+      - run: python3 -m unittest discover -s tests -p 'test_responsive.py'
+      - run: python3 tests/smoke.py
