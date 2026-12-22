@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fondasi Matematika TKA learning unit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "status",
+    "level",
+    "domain_id",
+    "subdomain_id",
+    "topic_id",
+    "title",
+    "objectives",
+    "prerequisites",
+    "concept",
+    "worked_examples",
+    "practice",
+    "source_refs",
+    "review"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "math-reviewed",
+        "tka-reviewed",
+        "published"
+      ]
+    },
+    "level": {
+      "enum": [
+        "SD",
+        "SMP",
+        "SMA"
+      ]
+    },
+    "domain_id": {
+      "type": "string"
+    },
+    "subdomain_id": {
+      "type": "string"
+    },
+    "topic_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objectives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "concept": {
+      "type": "object",
+      "required": [
+        "definition",
+        "intuition",
+        "misconceptions"
+      ],
+      "properties": {
+        "definition": {
+          "type": "string"
+        },
+        "intuition": {
+          "type": "string"
+        },
+        "misconceptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "worked_examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "prompt",
+          "steps"
+        ],
+        "properties": {
+          "prompt": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "practice": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "stem",
+          "answer",
+          "solution_steps",
+          "explanation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "stem": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          },
+          "solution_steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "difficulty": {
+            "enum": [
+              "mudah",
+              "sedang",
+              "sulit"
+            ]
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "publisher",
+          "url",
+          "section",
+          "accessed_at"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "accessed_at": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "math_reviewer",
+        "tka_reviewer",
+        "reviewed_at",
+        "notes"
+      ],
+      "properties": {
+        "math_reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tka_reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
