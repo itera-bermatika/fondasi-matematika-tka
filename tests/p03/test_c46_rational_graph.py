@@ -33,7 +33,7 @@ class RationalGraph(unittest.TestCase):
   self.assertIn('kecuali 1',s);self.assertIn('kecuali 3',s)
  def test_viewport_change_preserves_mathematical_domain(self):
   self.visit();before=self.page.locator('#rationalGraphSummary').inner_text()
-  self.page.locator('#rationalViewport').fill('10')
+  self.page.locator('#rationalViewport').evaluate("e=>{e.value='10';e.dispatchEvent(new Event('input',{bubbles:true}))}")
   self.assertEqual(self.page.locator('#rationalGraphSummary').inner_text(),before)
  def test_other_topics_do_not_render_graph(self):
   for topic in ('linear','quadratic'):
