@@ -3,7 +3,7 @@
   "title": "Real-device accessibility audit execution status",
   "session_sheet": "content/p03/a3-r8f23-device-audit-session-sheet.md",
   "reference_protocol": "content/p03/a3-r8f20-guided-manual-accessibility-test.md",
-  "status": "AWAITING_HUMAN_TESTER",
+  "status": "PARTIAL_HUMAN_REPORT_REMEDIATION_PENDING_RETEST",
   "automated_baseline": {
     "stage": "P03-A3-R8F22",
     "ci": "PASS",
@@ -11,20 +11,25 @@
   },
   "manual": {
     "required_checks": 16,
-    "executed_checks": 0,
-    "device_session_count": 0,
+    "executed_checks": 8,
+    "pass": 7,
+    "fail": 1,
+    "blocked": 0,
+    "not_tested": 8,
+    "device_session_count": 1,
     "assigned_tester": false,
-    "screen_reader": "NOT_TESTED",
-    "native_zoom": "NOT_TESTED",
-    "human_keyboard": "NOT_TESTED",
-    "findings_confirmed": 0
+    "screen_reader": "S01_PASS_S02_FAIL_S03_S05_NOT_TESTED",
+    "native_zoom": "Z02_PASS_Z03_INCOMPLETE",
+    "human_keyboard": "K01_K05_PASS",
+    "findings_confirmed": 1,
+    "evidence": "User-reported in guided conversation; exact browser version and tested commit not recorded."
   },
-  "blocker": "Cannot execute real-device browser zoom or NVDA/VoiceOver from the connected GitHub repository; requires tester on an actual device.",
+  "blocker": "S02 pronunciation remediation has not been retested with NVDA; eight checks remain NOT_TESTED; independent academic signoff and learner validation pending.",
   "decision": {
-    "manual_audit": "NOT_TESTED",
+    "manual_audit": "INCOMPLETE",
     "publication": "NO_GO",
     "freeze": "DO_NOT_FREEZE",
     "main_unchanged": true
   },
-  "next": "Have a tester run the R8F23 session sheet and return nonidentifying results for triage and remediation."
+  "next": "Complete academic pilot review and automated checks; defer further NVDA testing until tester resumes; preserve NO_GO."
 }
