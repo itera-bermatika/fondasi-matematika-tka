@@ -1,0 +1,50 @@
+#!/usr/bin/env node
+// Actual Chromium rendering gate for the four pilot SVGs. Run with Playwright installed.
+const { chromium } = require('playwright');
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = process.cwd();
+const out = path.join(root,'artifacts','p03-a3-r8f6');
+fs.mkdirSync(out,{recursive:true});
+const mime={'.html':'text/html; charset=utf-8','.svg':'image/svg+xml; charset=utf-8'};
+const server=http.createServer((req,res)=>{
+  const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  const full=path.resolve(root,'.'+pathname);
+  if(!full.startsWith(root+path.sep)){res.writeHead(403);return res.end();}
+  fs.readFile(full,(err,data)=>{if(err){res.writeHead(404);return res.end('not found');}res.writeHead(200,{'Content-Type':mime[path.extname(full)]||'application/octet-stream'});res.end(data);});
+});
+(async()=>{
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const port=server.address().port;
+  const browser=await chromium.launch({headless:true});
+  const results=[];
+  let failures=0;
+  try{
+    for(const item of [{name:'mobile-360',width:360,height:800,scale:1},{name:'desktop-1280',width:1280,height:900,scale:1},{name:'mobile-360-zoom-200',width:360,height:800,scale:2}]){
+      const page=await browser.newPage({viewport:{width:item.width,height:item.height},deviceScaleFactor:1});
+      const pageErrors=[];
+      page.on('pageerror',err=>pageErrors.push(err.message));
+      const response=await page.goto('http://127.0.0.1:'+port+'/content/p03/a3-r8f5-visual-test-harness.html',{waitUntil:'load'});
+      if(item.scale===2)await page.evaluate(()=>{document.documentElement.style.zoom='200%';});
+      await page.locator('img').first().waitFor();
+      const check=await page.evaluate(()=>{
+        const images=[...document.querySelectorAll('img')].map(img=>({loaded:img.complete&&img.naturalWidth>0,alt:img.getAttribute('alt'),width:img.getBoundingClientRect().width}));
+        const viewport=document.documentElement.clientWidth;
+        const horizontalOverflow=document.documentElement.scrollWidth>viewport+2;
+        const clipped=[...document.querySelectorAll('.panel')].some(el=>el.getBoundingClientRect().right>viewport+2);
+        return {images,viewport,horizontalOverflow,clipped,links:document.querySelectorAll('a').length};
+      });
+      await page.keyboard.press('Tab');
+      const keyboardFocus=await page.evaluate(()=>document.activeElement?.tagName==='A');
+      const passed=response.status()===200&&check.images.length===4&&check.images.every(i=>i.loaded&&i.alt&&i.width>0)&&!check.horizontalOverflow&&!check.clipped&&check.links===4&&keyboardFocus&&pageErrors.length===0;
+      if(!passed)failures++;
+      await page.screenshot({path:path.join(out,item.name+'.png'),fullPage:true});
+      results.push({case:item.name,passed,http_status:response.status(),...check,keyboardFocus,pageErrors});
+      await page.close();
+    }
+  }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
+  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({stage:'P03-A3-R8F6',browser:'Chromium headless',results,failures},null,2)+'\n');
+  console.log(JSON.stringify({stage:'P03-A3-R8F6',results,failures}));
+  if(failures)process.exitCode=1;
+})().catch(e=>{console.error(e);server.close();process.exitCode=1;});
