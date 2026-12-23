@@ -12,12 +12,13 @@ fieldset{border:1px solid #c6d2de;border-radius:8px;display:grid;gap:.65rem;grid
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f29e38;outline-offset:2px}
 .layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:1rem}@media(max-width:760px){.layout{grid-template-columns:1fr}}
 svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radius:8px}#curve{fill:none;stroke:#1764a5;stroke-width:2.8;stroke-linejoin:round}#axisX,#axisY{stroke:#273a4c;stroke-width:1.3}#symmetry{stroke:#9a4b13;stroke-width:1.8;stroke-dasharray:5 4}.gridline{stroke:#e3e9ef;stroke-width:1}.tick{fill:#526477;font-size:10px}.point{fill:#c23e36;stroke:white;stroke-width:1.2}.note{color:#4b5b6c;font-size:.95rem}.warn{border-left:4px solid #a56b11;padding:.5rem .75rem;background:#fff9e9}.equation{font-weight:750;font-size:1.15rem;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c6d2de;padding:.4rem;text-align:center}th{background:#edf3f8}#announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}.meta{font-size:.9rem;color:#526477}
+.guide-card{border:1px solid #c6d2de;border-radius:8px;padding:1rem;background:#f9fbfe}.guide-card h3{margin:.1rem 0 .5rem}.guide-card textarea{display:block;width:100%;min-height:5rem;padding:.65rem;font:inherit;border:1px solid #60758a;border-radius:6px;resize:vertical}.guide-card .row{margin-top:.7rem}.guide-step{font-weight:700;color:#315b7d}.hint{border-left:3px solid #1764a5;padding:.6rem .8rem;margin-top:.6rem;background:#edf5fb}
 </style>
 </head>
 <body>
 <a class="skip" href="#utama">Langsung ke materi</a>
 <main id="utama">
-<header><p class="meta">Fondasi Matematika TKA · SMA Matematika Wajib · Prototipe internal P03-C04</p>
+<header><p class="meta">Fondasi Matematika TKA · SMA Matematika Wajib · Prototipe internal P03-C07 (berbasis C04)</p>
 <h1>Laboratorium interaktif fungsi kuadrat</h1>
 <p>Eksplorasi hubungan koefisien, grafik, tabel nilai, sumbu simetri, dan titik puncak. Ini <strong>bukan</strong> simulasi ujian atau materi yang telah disahkan untuk pilot.</p></header>
 <section class="panel" aria-labelledby="pengaturan"><h2 id="pengaturan">1. Ubah koefisien</h2>
@@ -45,9 +46,20 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 </div>
 <section class="panel" aria-labelledby="tabel"><h2 id="tabel">4. Tabel nilai</h2><p>Nilai pada x = 0, 1, 2, 3, 4. Untuk domain real, ini hanya <em>sampel</em>, bukan seluruh grafik.</p>
 <table><caption id="tableCaption">Nilai fungsi untuk lima masukan</caption><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody id="values"></tbody></table></section>
-<section class="panel" aria-labelledby="refleksi"><h2 id="refleksi">5. Pertanyaan terbimbing</h2>
-<ol><li>Ubah a menjadi negatif. Bagaimana arah buka dan jenis ekstrem berubah?</li><li>Ubah b sambil mempertahankan a dan c. Apa yang terjadi pada posisi sumbu simetri?</li><li>Bandingkan domain real dengan himpunan lima bilangan. Mengapa grafiknya berbeda?</li><li>Apakah kodomain selalu sama dengan range? Jelaskan menggunakan contoh pada layar.</li></ol>
-<p class="note">Tidak ada penilaian otomatis atau penyimpanan jawaban. Diskusikan alasan matematis, bukan sekadar posisi kurva.</p></section>
+<section class="panel" aria-labelledby="refleksi"><h2 id="refleksi">5. Eksplorasi terbimbing</h2>
+<p>Amati grafik dan tabel terlebih dahulu. Tuliskan dugaan serta alasanmu sebelum meminta petunjuk. Petunjuk tidak memuat jawaban akhir atau penilaian otomatis.</p>
+<div class="guide-card">
+<p id="guideProgress" class="guide-step">Langkah 1 dari 3</p>
+<h3 id="guideTitle" tabindex="-1">Pengaruh koefisien a</h3>
+<p id="guidePrompt">Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.</p>
+<label for="guideAnswer"><strong>Catatan penalaran (tersimpan hanya selama halaman terbuka)</strong></label>
+<textarea id="guideAnswer" rows="4" placeholder="Tuliskan dugaan, alasan, atau pertanyaanmu..."></textarea>
+<div class="row"><button id="guideHint" type="button" aria-controls="guideHintText" aria-expanded="false">Tampilkan petunjuk</button><button id="guidePrev" type="button" disabled>Langkah sebelumnya</button><button id="guideNext" type="button">Langkah berikutnya</button></div>
+<p id="guideHintText" class="hint" hidden></p>
+<p id="guideStatus" class="note" role="status" aria-live="polite"></p>
+</div>
+<p class="note">Catatan tiap langkah dipertahankan saat berpindah langkah, tetapi akan hilang saat halaman ditutup atau dimuat ulang. Tidak ada penyimpanan ke server maupun perangkat.</p>
+</section>
 <p class="meta">Status: DRAFT · UNREVIEWED · NOT_FOR_STUDENT_PILOT · DO_NOT_FREEZE / NO_GO. Berkas mandiri, tanpa pustaka eksternal, pelacakan, atau koneksi server.</p>
 <div id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
 </main>
@@ -82,6 +94,24 @@ $('vertexDot').setAttribute('visibility',vertexVisible?'visible':'hidden');if(ve
 $('svgdesc').textContent='Fungsi '+$('formula').textContent+'. Domain '+$('domainText').textContent+'. Sumbu simetri x = '+fmt(vX)+'. Puncak ('+fmt(vX)+', '+fmt(vY)+'). '+(mode==='real'?'Kurva parabola.':'Grafik hanya lima titik diskret.')+' Tabel nilai tersedia setelah grafik.';
 $('announcer').textContent='Grafik diperbarui. '+$('symText').textContent+', titik puncak '+$('vertexText').textContent+', range '+$('rangeText').textContent+'.';
 }
+const guideSteps=[
+{title:'Pengaruh koefisien a',prompt:'Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.',hint:'Bandingkan bentuk parabola saat a positif dan negatif. Perhatikan apakah titik puncak menjadi nilai terkecil atau terbesar.'},
+{title:'Sumbu simetri dan koefisien b',prompt:'Pertahankan a dan c, kemudian ubah b. Apa yang terjadi pada posisi sumbu simetri? Gunakan nilai yang terlihat untuk menjelaskan dugaanmu.',hint:'Amati nilai x pada sumbu simetri untuk dua pilihan b. Cari hubungan antara a, b, dan posisi garis simetri.'},
+{title:'Domain, kodomain, dan range',prompt:'Bandingkan domain real dengan lima masukan diskret. Apakah bentuk grafik dan range selalu sama dengan kodomain? Jelaskan menggunakan bukti dari tabel.',hint:'Saat domain hanya lima nilai, berapa banyak titik pada grafik? Bandingkan himpunan output yang muncul dengan kodomain ℝ yang dideklarasikan.'}
+];
+let guideIndex=0;const guideNotes=['','',''];
+function guideRender(){
+const step=guideSteps[guideIndex];$('guideProgress').textContent='Langkah '+(guideIndex+1)+' dari '+guideSteps.length;
+$('guideTitle').textContent=step.title;$('guidePrompt').textContent=step.prompt;
+$('guideAnswer').value=guideNotes[guideIndex];$('guideHintText').textContent=step.hint;
+$('guideHintText').hidden=true;$('guideHint').setAttribute('aria-expanded','false');$('guideHint').textContent='Tampilkan petunjuk';
+$('guidePrev').disabled=guideIndex===0;$('guideNext').disabled=guideIndex===guideSteps.length-1;
+$('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Tidak ada penilaian otomatis.';
+}
+$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value});
+$('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
+for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
+guideRender();
 for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
 $('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
 render();
