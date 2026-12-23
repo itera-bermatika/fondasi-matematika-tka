@@ -44,3 +44,9 @@ Berkas `content/p03/a2c-normative-subelement-rules.json` menyimpan aturan pemeta
 **Temuan penting:** label portal `Perbandingan Trigonometri` berada di bawah `Geometri dan Pengukuran`, tetapi pada Perkaban 45 Matematika Wajib termasuk elemen normatif **Trigonometri** (halaman 17). Label `Data dan Ketidakpastian` pada portal SD mengarah ke elemen normatif **Data** (Perkaban 47 halaman 15). SMP `Bilangan real` dan `Bilangan Real` sama-sama merujuk ke tabel `Bilangan Real` (halaman 21), tanpa mengubah label mentah.
 
 Pemetaan **subelemen dan halaman** sudah diperiksa pada teks PDF. Kecocokan **rumusan kompetensi spesifik dan batasan** untuk setiap indikator belum disahkan. Ketersediaan rujukan halaman tidak berarti bahwa seluruh 110 indikator sudah tervalidasi pada tingkat kompetensi. Pengujian otomatis belum menjadi pengganti penelaahan akademik.
+
+## P03-A2C-1 — Audit indikator individual: tahap triase 101 baris
+- Sembilan indikator telah mempunyai catatan audit terfokus pada `a2c-focused-competency-review.json`.
+- **101 indikator sisanya** (SD 30; SMP 30; SMA Wajib 20; SMA Lanjut 21) kini memiliki catatan individual pada `a2c1-remaining-101-review.json`: teks indikator dan kompetensi portal, kandidat elemen/subelemen normatif, rujukan halaman tercetak, serta pertanyaan pemeriksaan batasan materi yang spesifik menurut topik.
+- Pengujian `tests/test_p03_a2c1_remaining.py` memeriksa 9 + 101 = 110 identitas unik, tanpa duplikasi dan tanpa persetujuan akademik palsu.
+- **Belum selesai:** mengutip rumusan kompetensi normatif persis dari PDF untuk setiap baris, menentukan cocok/parsial/tidak cocok berdasarkan substansi, menyelesaikan pengecualian, mendapatkan sign-off akademik, dan memastikan CI lulus. Triase bukan sertifikasi kesesuaian.
