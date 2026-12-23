@@ -282,6 +282,29 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.page.reload()
         self.assertFalse(self.page.locator("#rubricEvidence").is_checked())
 
+    def test_integrated_learning_navigation_and_focus(self):
+        self.page.locator("#flowGuide").click()
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "guideTitle")
+        self.page.locator("#flowFormative").click()
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "formativeTask")
+        self.page.locator("#flowReflect").click()
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "rubricClaim")
+        self.page.locator("#flowExplore").click()
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "a")
+
+    def test_integrated_progress_is_not_score(self):
+        self.assertIn("0 dari 3 langkah", self.page.locator("#learningProgress").inner_text())
+        self.page.locator("#guideAnswer").fill("Saya mencoba dua nilai a dan mengamati grafik.")
+        self.assertIn("1 dari 3 langkah", self.page.locator("#learningProgress").inner_text())
+        self.page.locator("#formativeClaim").fill("Saya menduga a positif membuka ke atas.")
+        self.page.locator("#rubricClaim").check()
+        progress=self.page.locator("#learningProgress").inner_text()
+        self.assertIn("1 dari 3 bagian",progress)
+        self.assertIn("1 dari 4 indikator",progress)
+        self.assertIn("bukan skor",progress)
+        self.page.reload()
+        self.assertIn("0 dari 3 langkah", self.page.locator("#learningProgress").inner_text())
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
