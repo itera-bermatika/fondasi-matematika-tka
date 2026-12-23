@@ -1,0 +1,1395 @@
+{
+  "schema_version": "0.1",
+  "source_type": "saved_official_portal_html",
+  "notes": "Data extracted from user-supplied saved HTML; percentages are observed portal values, not normative competency standards. Example question contents not captured.",
+  "datasets": [
+    {
+      "id": "sd-matematika",
+      "level": "sd",
+      "subject": "matematika",
+      "academic_year": "2025/2026",
+      "scope": "Nasional",
+      "participants": 4451475,
+      "schools": 173265,
+      "source_file": "HASIL TES KEMAMPUAN AKADEMIK 2025_2026 sd.html",
+      "source_sha256": "4387ba1bcd3fe61004642e017dfa8877c1a715e4c8a98f459971058f1a89261d",
+      "source_url": "https://tka.kemendikdasmen.go.id/hasiltka/daya-serap",
+      "elements": [
+        {
+          "name": "Bilangan",
+          "percentage": 43.13
+        },
+        {
+          "name": "Geometri dan Pengukuran",
+          "percentage": 41.91
+        },
+        {
+          "name": "Data dan Ketidakpastian",
+          "percentage": 47.07
+        }
+      ],
+      "subelements": [
+        {
+          "element": "Bilangan",
+          "name": "Bilangan Rasional",
+          "percentage": 43.13
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Objek Geometri",
+          "percentage": 41.74
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Pengukuran",
+          "percentage": 41.98
+        },
+        {
+          "element": "Data dan Ketidakpastian",
+          "name": "Penyajian dan Penggunaan Data",
+          "percentage": 47.07
+        }
+      ],
+      "indicators": [
+        {
+          "indicator_number": 1,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pecahan senilai menggunakan gambar dan simbol matematika",
+          "indicator": "Menentukan representasi pecahan dari bagian suatu objek utuh.",
+          "percentage": 38.87,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 2,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Mengurutkan beberapa bilangan yang dinyatakan dalam bentuk berbeda (bilangan cacah, pecahan, desimal, dan persentase)",
+          "indicator": "Mengurutkan beberapa bilangan yang dinyatakan dalam bentuk berbeda",
+          "percentage": 37.71,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 3,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menentukan faktor suatu bilangan cacah dan mengenal bilangan prima",
+          "indicator": "Membandingkan dan mengurutkan berbagai jenis bilangan yang meliputi pecahan, bilangan cacah, desimal, serta persentase.",
+          "percentage": 38.97,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 4,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menggunakan penjumlahan/ pengurangan/perkalian/ pembagian dua bilangan cacah (bilangan dan hasil operasi maks. empat angka). (termasuk mengestimasi hasil operasi)",
+          "indicator": "Menggunakan operasi bilangan cacah (maks. empat angka) dan menyatakannya dalam berbagai bentuk.",
+          "percentage": 44.44,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 5,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah",
+          "indicator": "Memodelkan masalah kontekstual ke dalam bentuk kalimat matematika yang melibatkan bilangan cacah.",
+          "percentage": 44.51,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 6,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli",
+          "indicator": "Menentukan hasil operasi hitung campuran yang melibatkan pecahan dan bilangan asli.",
+          "percentage": 44.75,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 7,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah",
+          "indicator": "Mengevaluasi kebenaran hasil operasi aritmetika bilangan cacah pada diagram alir.",
+          "percentage": 40.23,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 8,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan (dalam bentuk sederhana)",
+          "indicator": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan dalam bentuk sederhana",
+          "percentage": 44.76,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 9,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan (dalam bentuk sederhana)",
+          "indicator": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan dalam bentuk sederhana.",
+          "percentage": 42.72,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 10,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan, pengurangan, perkalian, dan pembagian (dalam bentuk sederhana)",
+          "indicator": "Menyelesaikan persamaan sederhana menggunakan berbagai bentuk operasi bilangan (dalam bentuk sederhana)",
+          "percentage": 44.43,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 11,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan, pengurangan, perkalian, dan pembagian (dalam bentuk sederhana)",
+          "indicator": "Mengevaluasi informasi dengan menggunakan persamaan sederhana dengan operasi penjumlahan, pengurangan, perkalian, dan pembagian",
+          "percentage": 47.41,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 12,
+          "element": "Bilangan",
+          "subelement": "Bilangan Rasional",
+          "competency": "Menentukan KPK dan FPB",
+          "indicator": "Menentukan KPK dan FPB dari informasi",
+          "percentage": 48.77,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 13,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar",
+          "indicator": "Membedakan ciri-ciri berbagai jenis bangun datar.",
+          "percentage": 42.85,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 14,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar",
+          "indicator": "Mengidentifikasi berbagai bangun datar penyusun suatu bangun segi banyak.",
+          "percentage": 40.94,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 15,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping).",
+          "indicator": "Menyelesaikan masalah terkait konstruksi bangun ruang dan visualisasi spasial.",
+          "percentage": 41.6,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 16,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang benda menggunakan satuan baku",
+          "indicator": "Mengidentifikasi kelogisan penggunaan satuan baku panjang dalam masalah pengukuran.",
+          "percentage": 39.85,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 17,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume benda menggunakan satuan baku",
+          "indicator": "Menentukan representasi visual dari volume benda menggunakan satuan baku.",
+          "percentage": 42.3,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 18,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait berat benda menggunakan satuan baku",
+          "indicator": "Menentukan representasi kesetimbangan neraca berdasarkan perbandingan berat benda.",
+          "percentage": 41.34,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 19,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait waktu",
+          "indicator": "Menentukan durasi suatu aktivitas berdasarkan keterangan waktu pada jam analog.",
+          "percentage": 47.76,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 20,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak)",
+          "indicator": "Menghitung keliling bangun datar segi banyak tidak beraturan yang diketahui panjang semua sisinya.",
+          "percentage": 43.88,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 21,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak)",
+          "indicator": "Menentukan luas bangun datar segi banyak yang terbentuk dari gabungan beberapa segitiga.",
+          "percentage": 43.26,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 22,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Menghitung keliling dan luas persegi panjang bila diketahui panjang dan lebarnya, dan menghitung panjang atau lebar bila diketahui luas/keliling dan salah satu sisinya.",
+          "indicator": "Menggunakan konsep keliling atau luas persegi/persegi panjang dalam menyelesaikan permasalahan",
+          "percentage": 37.75,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 23,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Mengidentifikasi ciri-ciri dari segiempat, segitiga, segibanyak, dan lingkaran.",
+          "indicator": "Mengidentifikasi bentuk gambar benda berdasarkan ciri-ciri dari segiempat, segitiga, segibanyak, dan lingkaran",
+          "percentage": 41.58,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 24,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Menentukan panjang dan berat benda menggunakan satuan baku (termasuk menentukan satuan yang tepat)",
+          "indicator": "Menganalisis/mengevaluasi pernyataan berdasarkan konsep pengukuran panjang dan berat benda menggunakan satuan baku.",
+          "percentage": 35.64,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 25,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait besar sudut",
+          "indicator": "Menentukan besar sudut yang terbentuk dari ilustrasi masalah kontekstual berdasarkan jenis sudutnya.",
+          "percentage": 46.03,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 26,
+          "element": "Data dan Ketidakpastian",
+          "subelement": "Penyajian dan Penggunaan Data",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pengambilan informasi dan penggunaan data",
+          "indicator": "Mengidentifikasi kesalahan penyajian data dalam bentuk diagram batang.",
+          "percentage": 48.04,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 27,
+          "element": "Data dan Ketidakpastian",
+          "subelement": "Penyajian dan Penggunaan Data",
+          "competency": "Menyajikan, menganalisis, dan menginterpretasi data dalam bentuk diagram batang atau tabel.",
+          "indicator": "Menginterpretasi informasi diagram atau tabel untuk menyelesaikan permasalahan yang disajikan.",
+          "percentage": 48.87,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 28,
+          "element": "Data dan Ketidakpastian",
+          "subelement": "Penyajian dan Penggunaan Data",
+          "competency": "Menyajikan, menganalisis, dan menginterpretasi data dalam bentuk diagram batang atau tabel.",
+          "indicator": "Menginterpretasi data berdasarkan kategori tertentu.",
+          "percentage": 48.66,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 29,
+          "element": "Data dan Ketidakpastian",
+          "subelement": "Penyajian dan Penggunaan Data",
+          "competency": "Menyajikan, menganalisis, dan menginterpretasi data dalam bentuk diagram batang atau tabel.",
+          "indicator": "Menyelesaikan permasalahan berkaitan dengan penyajian data dalam bentuk diagram batang atau tabel",
+          "percentage": 44.35,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 30,
+          "element": "Data dan Ketidakpastian",
+          "subelement": "Penyajian dan Penggunaan Data",
+          "competency": "Menyajikan, menganalisis, dan menginterpretasi data dalam bentuk diagram batang atau tabel.",
+          "indicator": "Menginterpretasi data diagram batang atau tabel untuk menyelesaikan permasalahan.",
+          "percentage": 45.4,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        }
+      ]
+    },
+    {
+      "id": "smp-matematika",
+      "level": "smp",
+      "subject": "matematika",
+      "academic_year": "2025/2026",
+      "scope": "Nasional",
+      "participants": 4218005,
+      "schools": 68144,
+      "source_file": "HASIL TES KEMAMPUAN AKADEMIK 2025_2026 smp.html",
+      "source_sha256": "774fdc85330a0d264f2915a81be4f74b7b035fdd54f4e0c20f4fbda40d2b1586",
+      "source_url": "https://tka.kemendikdasmen.go.id/hasiltka/daya-serap",
+      "elements": [
+        {
+          "name": "Bilangan",
+          "percentage": 36.03
+        },
+        {
+          "name": "Aljabar",
+          "percentage": 41.27
+        },
+        {
+          "name": "Geometri dan Pengukuran",
+          "percentage": 39.29
+        },
+        {
+          "name": "Data dan Peluang",
+          "percentage": 42.43
+        }
+      ],
+      "subelements": [
+        {
+          "element": "Bilangan",
+          "name": "Bilangan Real",
+          "percentage": 35.63
+        },
+        {
+          "element": "Bilangan",
+          "name": "Bilangan real",
+          "percentage": 37.65
+        },
+        {
+          "element": "Aljabar",
+          "name": "Bentuk Aljabar",
+          "percentage": 37.92
+        },
+        {
+          "element": "Aljabar",
+          "name": "Fungsi",
+          "percentage": 40.9
+        },
+        {
+          "element": "Aljabar",
+          "name": "Persamaan dan Pertidaksamaan Linear",
+          "percentage": 45.48
+        },
+        {
+          "element": "Aljabar",
+          "name": "Barisan dan Deret",
+          "percentage": 41.15
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Objek Geometri",
+          "percentage": 41.93
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Transformasi Geometri",
+          "percentage": 42.42
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Pengukuran",
+          "percentage": 35.87
+        },
+        {
+          "element": "Data dan Peluang",
+          "name": "Data",
+          "percentage": 39.21
+        },
+        {
+          "element": "Data dan Peluang",
+          "name": "Peluang",
+          "percentage": 45.65
+        }
+      ],
+      "indicators": [
+        {
+          "indicator_number": 1,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan dan sifat-sifat bilangan",
+          "indicator": "Menyelesaikan operasi bilangan bentuk pangkat",
+          "percentage": 34.09,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 2,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Melakukan operasi hitung pada berbagai jenis bilangan yang meliputi bilangan bulat, pecahan, desimal, persen, dan bilangan berpangkat bulat.",
+          "indicator": "Menyelesaikan permasalahan menggunakan operasi bilangan",
+          "percentage": 32.2,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 3,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Operasi pada bilangan (bilangan bulat, pecahan, desimal, persen, dan bilangan berpangkat bulat)",
+          "indicator": "Menganalisis/mengevaluasi beberapa pernyataan berkaitan dengan operasi bilangan berdasarkan informasi",
+          "percentage": 39.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 4,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Mengurutkan bilangan termasuk bilangan bulat negatif, desimal, persentase dan pecahan",
+          "indicator": "Mengurutkan bilangan termasuk bilangan bulat dan bilangan desimal desimal, berdasarkan informasi",
+          "percentage": 37.08,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 5,
+          "element": "Bilangan",
+          "subelement": "Bilangan real",
+          "competency": "Memahami bilangan bulat, bilangan berpangkat, dan bentuk akar",
+          "indicator": "Menentukan lambang bilangan lain dari suatu bilangan",
+          "percentage": 37.65,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 6,
+          "element": "Aljabar",
+          "subelement": "Bentuk Aljabar",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk aljabar dan sifat-sifat operasinya (komutatif, asosiatif, dan distributif)",
+          "indicator": "Mengidentifikasi unsur-unsur pembentuk suatu bentuk aljabar.",
+          "percentage": 36.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 7,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait relasi dan fungsi (domain, kodomain, range) dan penyajiannya",
+          "indicator": "Mengelompokkan berbagai bentuk penyajian relasi ke dalam fungsi atau bukan fungsi.",
+          "percentage": 42.08,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 8,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Menyajikan, menganalisis, dan menyelesaikan masalah dengan menggunakan relasi, fungsi dan persamaan linear beserta grafiknya.",
+          "indicator": "Menginterpretasi grafik fungsi linear dan memberikan beberapa kesimpulan menggunakan konsep relasi, fungsi, persamaan linear dan grafiknya.",
+          "percentage": 38.66,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 9,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Menggunakan sistem koordinat kartesius",
+          "indicator": "Menyelesaikan permasalahan dengan menerapkan konsep sistem koordinat kartesius",
+          "percentage": 43.06,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 10,
+          "element": "Aljabar",
+          "subelement": "Persamaan dan Pertidaksamaan Linear",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pertidaksamaan linear satu variabel",
+          "indicator": "Menyatakan grafik penyelesaian pertidaksamaan linear satu variabel pada garis bilangan.",
+          "percentage": 45.92,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 11,
+          "element": "Aljabar",
+          "subelement": "Persamaan dan Pertidaksamaan Linear",
+          "competency": "Menyelesaikan persamaan dan pertidaksamaan linier 1 variabel serta sistem persamaan linear 2 variabel.",
+          "indicator": "Menyelesaikan permasalahan terkait informasi tersebut menggunakan konsep sistem persamaan linier 2 variabel",
+          "percentage": 45.04,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 12,
+          "element": "Aljabar",
+          "subelement": "Bentuk Aljabar",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk aljabar dan sifat-sifat operasinya (komutatif, asosiatif, dan distributif)",
+          "indicator": "Memodelkan masalah kontekstual ke dalam bentuk aljabar menggunakan sifat-sifat operasinya.",
+          "percentage": 39.69,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 13,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait relasi dan fungsi (domain, kodomain, range) dan penyajiannya",
+          "indicator": "Menentukan rumus fungsi linear berdasarkan himpunan pasangan berurutan dari masalah kontekstual.",
+          "percentage": 39.81,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 14,
+          "element": "Aljabar",
+          "subelement": "Barisan dan Deret",
+          "competency": "Menggeneralisasi pola barisan bilangan dan konfigurasi objek",
+          "indicator": "Menentukan suku ke-n (lebih dari 3 suku berikutnya dari yang diketahui) dari pola bilangan berdasarkan konfigurasi objek tersebut",
+          "percentage": 41.89,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 15,
+          "element": "Aljabar",
+          "subelement": "Barisan dan Deret",
+          "competency": "Menggeneralisasi pola barisan bilangan dan konfigurasi objek",
+          "indicator": "Menyelesaikan permasalahan terkait pola bilangan berdasarkan konfigurasi objek",
+          "percentage": 40.4,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 16,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-sudut yang terbentuk oleh dua garis yang berpotongan, dan oleh dua garis sejajar yang dipotong suatu garis transversal (termasuk penentuan besar sudut dalam segitiga)",
+          "indicator": "Menentukan nilai variabel pada sudut yang terbentuk dari dua garis berpotongan menggunakan hubungan antar-sudut.",
+          "percentage": 38.85,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 17,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jaring-jaring bangun ruang (prisma, tabung, limas dan kerucut)",
+          "indicator": "Menginterpretasikan posisi masing-masing sisi pada jaring-jaring prisma yang dibentuk menjadi bangun ruang.",
+          "percentage": 42.54,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 18,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-sudut yang terbentuk oleh dua garis yang berpotongan, dan oleh dua garis sejajar yang dipotong suatu garis transversal (termasuk penentuan besar sudut dalam segitiga)",
+          "indicator": "Menentukan besar sudut pada gabungan segitiga dan dua garis sejajar menggunakan hubungan antar-sudut.",
+          "percentage": 42.76,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 19,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Menggunakan konsep Teorema Pythagoras",
+          "indicator": "Menyelesaikan permasalahan yang menggunakan konsep teorema Phytagoras",
+          "percentage": 43.57,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 20,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Transformasi Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) terhadap titik, garis, dan bangun datar pada bidang",
+          "indicator": "Menganalisis hubungan posisi antara dua bangun datar setelah mengalami operasi translasi.",
+          "percentage": 42.42,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 21,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (daerah segi banyak dan daerah lingkaran, serta daerah gabungannya)",
+          "indicator": "Membandingkan luas juring atau panjang busur pada lingkaran berdasarkan komponen yang diketahui.",
+          "percentage": 35.23,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 22,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kekongruenan dan kesebangunan bangun datar",
+          "indicator": "Menentukan luas atau keliling persegi panjang lain menggunakan konsep kesebangunan bangun datar.",
+          "percentage": 38.2,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 23,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Menghitung dan mengestimasi volume dan luas permukaan balok, kubus, dan gabungannya (termasuk yang membutuhkan konversi satuan baku volume)",
+          "indicator": "Menyelesaian permasalahan yang berkaitan dengan luas permukaaan atau volume bangun ruang",
+          "percentage": 34.81,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 24,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Menghitung dan mengestimasi volume dan luas permukaan balok, kubus, dan gabungannya (termasuk yang membutuhkan konversi satuan baku volume)",
+          "indicator": "Menganalisis/mengevaluasi beberapa pernyataan yang berkaitan dengan luas permukaaan atau volume bangun ruang",
+          "percentage": 35.22,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 25,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perumusan pertanyaan untuk mendapatkan data, serta penyajian dan peginterpretasian data",
+          "indicator": "Menyajikan sebagian data acak dari tabel ke dalam bentuk diagram garis atau batang.",
+          "percentage": 41.11,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 26,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Menentukan dan menggunakan mean, median, dan modus dalam pemecahan masalah.",
+          "indicator": "Menentukan modus dari kumpulan data yang ada dalam informasi",
+          "percentage": 33.69,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 27,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Menentukan dan menggunakan mean, median, dan modus dalam pemecahan masalah.",
+          "indicator": "Menyelesaikan permasalahan menggunakan konsep rata-rata (mean)",
+          "percentage": 42.84,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 28,
+          "element": "Data dan Peluang",
+          "subelement": "Peluang",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang dan frekuensi relatif dari kejadian tunggal",
+          "indicator": "Menentukan nilai peluang kejadian tunggal dengan dua kemungkinan kondisi dari suatu masalah kontekstual.",
+          "percentage": 47.63,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 29,
+          "element": "Data dan Peluang",
+          "subelement": "Peluang",
+          "competency": "Menghitung peluang kejadian sederhana.",
+          "indicator": "Menghitung peluang kejadian sederhana berdasarkan informasi",
+          "percentage": 36.2,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 30,
+          "element": "Data dan Peluang",
+          "subelement": "Peluang",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang dan frekuensi relatif dari kejadian tunggal",
+          "indicator": "Memperkirakan jumlah awal suatu objek dari percobaan pengambilan tanpa pengembalian menggunakan konsep peluang.",
+          "percentage": 53.13,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        }
+      ]
+    },
+    {
+      "id": "sma-smk-matematika",
+      "level": "sma-smk",
+      "subject": "matematika",
+      "academic_year": "2025/2026",
+      "scope": "Nasional",
+      "participants": 3464569,
+      "schools": 43461,
+      "source_file": "HASIL TES KEMAMPUAN AKADEMIK 2025_2026.html",
+      "source_sha256": "97a113ebbc3830faf6706a0e1a35d012c4860f46cacb246a0e252d312e008edf",
+      "source_url": "https://tka.kemendikdasmen.go.id/hasiltka/daya-serap",
+      "elements": [
+        {
+          "name": "Bilangan",
+          "percentage": 30.09
+        },
+        {
+          "name": "Aljabar",
+          "percentage": 28.4
+        },
+        {
+          "name": "Geometri dan Pengukuran",
+          "percentage": 30.41
+        },
+        {
+          "name": "Data dan Peluang",
+          "percentage": 25.12
+        }
+      ],
+      "subelements": [
+        {
+          "element": "Bilangan",
+          "name": "Bilangan Real",
+          "percentage": 30.09
+        },
+        {
+          "element": "Aljabar",
+          "name": "Fungsi",
+          "percentage": 32.99
+        },
+        {
+          "element": "Aljabar",
+          "name": "Barisan dan Deret",
+          "percentage": 28.11
+        },
+        {
+          "element": "Aljabar",
+          "name": "Persamaan dan Pertidaksamaan Linear",
+          "percentage": 24.11
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Objek Geometri",
+          "percentage": 39.19
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Transformasi Geometri",
+          "percentage": 18.28
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Pengukuran",
+          "percentage": 22.67
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Perbandingan Trigonometri",
+          "percentage": 46.14
+        },
+        {
+          "element": "Data dan Peluang",
+          "name": "Data",
+          "percentage": 29.25
+        },
+        {
+          "element": "Data dan Peluang",
+          "name": "Peluang",
+          "percentage": 18.92
+        }
+      ],
+      "indicators": [
+        {
+          "indicator_number": 1,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+          "indicator": "Menentukan gabungan atau irisan dari beberapa himpunan bilangan.",
+          "percentage": 21.18,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 2,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+          "indicator": "Menyederhanakan bentuk bilangan berpangkat bulat atau pecahan dengan menggunakan sifat-sifat operasi bilangan berpangkat.",
+          "percentage": 25.05,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 3,
+          "element": "Bilangan",
+          "subelement": "Bilangan Real",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+          "indicator": "Menerapkan sifat operasi hitung bilangan asli (penjumlahan, pengurangan, perkalian, dan pembagian) pada konteks permasalahan matematika yang kompleks.",
+          "percentage": 44.04,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 4,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers fungsi dan representasinya",
+          "indicator": "Menentukan nilai invers suatu fungsi dan penerapannya dalam permasalahan kontekstual sehari-hari.",
+          "percentage": 22.15,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 5,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait fungsi komposisi dan representasinya",
+          "indicator": "Megidentifikasi syarat komposisi dua fungsi serta penerapannya dalam permasalahan kontekstual sehari-hari.",
+          "percentage": 43.82,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 6,
+          "element": "Aljabar",
+          "subelement": "Barisan dan Deret",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret aritmetika",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan barisan dan deret bilangan aritmatika.",
+          "percentage": 40.07,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 7,
+          "element": "Aljabar",
+          "subelement": "Barisan dan Deret",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret geometri",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan konsep barisan dan deret bilangan geometri",
+          "percentage": 16.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 8,
+          "element": "Aljabar",
+          "subelement": "Persamaan dan Pertidaksamaan Linear",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait sistem pertidaksamaan linear multivariabel",
+          "indicator": "Memodelkan permasalahan kontekstual sehari-hari atau grafik suatu daerah penyelesaian ke dalam bentuk sistem pertidaksamaan linear dua variabel",
+          "percentage": 24.85,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 9,
+          "element": "Aljabar",
+          "subelement": "Persamaan dan Pertidaksamaan Linear",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait program linear",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang dapat dimodelkan ke dalam bentuk sistem persamaan atau sistem pertidaksamaan linear multivariabel (maksimal 3 variabel).",
+          "percentage": 23.36,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 10,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan dua sudut, dua garis, dan dua bidang",
+          "indicator": "Mengidentifikasi hubungan antar dua garis atau antar dua sudut.",
+          "percentage": 34.92,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 11,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan objek geometri pada bangun datar dan bangun ruang",
+          "indicator": "Menentukan hubungan antar bidang atau antar garis pada suatu bangun ruang.",
+          "percentage": 40.03,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 12,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kesebangunan atau kekongruenan bangun datar",
+          "indicator": "Menentukan panjang sisi yang tidak diketahui pada suatu bangun datar dengan menerapkan konsep kesebangunan.",
+          "percentage": 37.85,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 13,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Objek Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait Teorema Pythagoras",
+          "indicator": "Menerapkan teorema Pythagoras dalam menyelesaikan permasalahan kontekstual sehari-hari.",
+          "percentage": 43.96,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 14,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Transformasi Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi geometri (translasi, refleksi, rotasi, dan dilatasi, serta komposisinya) dari titik",
+          "indicator": "Menentukan bayangan atau titik asal dari suatu koordinat titik ketika diterapkan komposisi dua jenis transformasi geometri.",
+          "percentage": 18.28,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 15,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jarak dua objek geometri",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan jarak dua titik dalam suatu bangun ruang.",
+          "percentage": 19.29,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 16,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan keliling gabungan bangun datar.",
+          "percentage": 26.71,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 17,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+          "indicator": "Menggunakan keterkaitan antara konsep keliling dan luas dari suatu bangun datar dalam menyelesaikan suatu permasalahan matematika atau permasalahan kontekstual sehari-hari.",
+          "percentage": 22.81,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 18,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan konsep volume bangun ruang dan gabungannya.",
+          "percentage": 21.6,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 19,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Pengukuran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan luas permukaan bangun ruang sisi lengkung.",
+          "percentage": 22.96,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 20,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Perbandingan Trigonometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan trigonometri (sinus, kosinus, tangen, kotangen, sekan, kosekan).",
+          "indicator": "Menentukan suatu nilai perbandingan trigonometri apabila diketahui nilai perbandingan trigonometri lainnya.",
+          "percentage": 46.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 21,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data dalam bentuk diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual",
+          "indicator": "Menginterpretasi penyajian data dalam bentuk diagram garis.",
+          "percentage": 22.9,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 22,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait aturan pencacahan (aturan penjumlahan, aturan perkalian, permutasi, dan kombinasi)",
+          "indicator": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan aturan pencacahan (aturan penjumlahan atau aturan perkalian)",
+          "percentage": 24.64,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 23,
+          "element": "Data dan Peluang",
+          "subelement": "Data",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait ukuran pemusatan dan penyebaran data tunggal dan data kelompok",
+          "indicator": "Menggunakan informasi ukuran pemusatan atau sebaran data untuk melengkapi kumpulan data yang diberikan.",
+          "percentage": 40.21,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 24,
+          "element": "Data dan Peluang",
+          "subelement": "Peluang",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian tunggal",
+          "indicator": "Menggunakan berbagai informasi untuk menentukan kondisi yang mungkin atau peluang kejadian dalam permasalahan kontekstual sehari-hari.",
+          "percentage": 23.13,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 25,
+          "element": "Data dan Peluang",
+          "subelement": "Peluang",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian majemuk",
+          "indicator": "Menerapkan konsep peluang kejadian majemuk dalam permasalahan kontekstual sehari-hari.",
+          "percentage": 14.71,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        }
+      ]
+    },
+    {
+      "id": "sma-smk-matematika-lanjut",
+      "level": "sma-smk",
+      "subject": "matematika-lanjut",
+      "academic_year": "2025/2026",
+      "scope": "Nasional",
+      "participants": 400335,
+      "schools": 19518,
+      "source_file": "HASIL TES KEMAMPUAN AKADEMIK 2025_20261.html",
+      "source_sha256": "67da93f66d725386b9626a6c068c9ecad5ef598a8aa03990dd291ef100366810",
+      "source_url": "https://tka.kemendikdasmen.go.id/hasiltka/daya-serap",
+      "elements": [
+        {
+          "name": "Aljabar",
+          "percentage": 35.07
+        },
+        {
+          "name": "Geometri dan Pengukuran",
+          "percentage": 26.0
+        },
+        {
+          "name": "Kalkulus",
+          "percentage": 21.98
+        }
+      ],
+      "subelements": [
+        {
+          "element": "Aljabar",
+          "name": "Matriks",
+          "percentage": 27.24
+        },
+        {
+          "element": "Aljabar",
+          "name": "Polinomial",
+          "percentage": 35.06
+        },
+        {
+          "element": "Aljabar",
+          "name": "Fungsi",
+          "percentage": 45.51
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Vektor",
+          "percentage": 27.07
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Lingkaran",
+          "percentage": 28.25
+        },
+        {
+          "element": "Geometri dan Pengukuran",
+          "name": "Transformasi Geometri",
+          "percentage": 21.93
+        },
+        {
+          "element": "Kalkulus",
+          "name": "Limit",
+          "percentage": 21.98
+        }
+      ],
+      "indicators": [
+        {
+          "indicator_number": 1,
+          "element": "Aljabar",
+          "subelement": "Matriks",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+          "indicator": "Menentukan invers matriks berordo 2x2",
+          "percentage": 32.96,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 2,
+          "element": "Aljabar",
+          "subelement": "Matriks",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi aljabar pada matriks",
+          "indicator": "Menginterpretasi solusi permasalahan kontekstual yang dihasilkan menggunakan operasi matriks",
+          "percentage": 20.79,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 3,
+          "element": "Aljabar",
+          "subelement": "Matriks",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+          "indicator": "Menentukan solusi dari persamaan linear dua variabel menggunakan konsep invers matriks",
+          "percentage": 14.29,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 4,
+          "element": "Aljabar",
+          "subelement": "Matriks",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+          "indicator": "Menganalisis hasil operasi perkalian dua matriks",
+          "percentage": 40.93,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 5,
+          "element": "Aljabar",
+          "subelement": "Polinomial",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+          "indicator": "Menentukan nilai-nilai pembuat nol dari fungsi polinomial berorde tiga",
+          "percentage": 23.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 6,
+          "element": "Aljabar",
+          "subelement": "Polinomial",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+          "indicator": "Menentukan hasil perkalian skalar dengan polinomial yang tepat dalam konteks permasalahan sehari-hari",
+          "percentage": 44.16,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 7,
+          "element": "Aljabar",
+          "subelement": "Polinomial",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+          "indicator": "Menentukan ukuran dimensi bangun ruang yang diketahui volumenya",
+          "percentage": 52.56,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 8,
+          "element": "Aljabar",
+          "subelement": "Polinomial",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+          "indicator": "Menentukan hasil operasi aljabar dua parameter yang merupakan komponen dari bentuk polinomial dengan disertai informasi pembagi dan sisa hasil bagi",
+          "percentage": 20.37,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 9,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+          "indicator": "Menginterpretasikan model pertumbuhan bentuk eksponensial dalam konteks kehidupan sehari-hari",
+          "percentage": 57.95,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 10,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+          "indicator": "Menentukan beberapa nilai yang memenuhi persyaratan tertentu dari grafik fungsi eksponensial dalam konteks permasalahan sehari-hari",
+          "percentage": 30.6,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 11,
+          "element": "Aljabar",
+          "subelement": "Fungsi",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+          "indicator": "Menyimpulkan karakteristik dari suatu model fungsi trigonometri dalam konteks permasalahan sehari-hari",
+          "percentage": 47.98,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 12,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Vektor",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait vektor pada bidang dan ruang",
+          "indicator": "Menentukan vektor-vektor diagonal yang terdapat pada suatu ruang berbentuk balok",
+          "percentage": 22.38,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 13,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Vektor",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+          "indicator": "Menentukan hasil operasi nilai-nilai parameter pembentuk vektor-vektor yang berelasi dalam bangun segiempat",
+          "percentage": 31.71,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 14,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Vektor",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+          "indicator": "Menganalisis lintasan yang panjang vektornya memenuhi kriteria tertentu menggunakan konsep perbandingan vektor",
+          "percentage": 27.14,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 15,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Lingkaran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+          "indicator": "Mengidentifikasi persamaan-persamaan lingkaran yang sepusat",
+          "percentage": 26.92,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 16,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Lingkaran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+          "indicator": "Menentukan koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus terhadap suatu garis tertentu",
+          "percentage": 9.74,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 17,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Lingkaran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+          "indicator": "Menganalisis hubungan luas area dari suatu objek (gabungan beberapa bangun datar) untuk menyelesaikan masalah",
+          "percentage": 22.51,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 18,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Lingkaran",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+          "indicator": "Menentukan kesesuaian ukuran-ukuran objek berdasarkan konsep lingkaran dalam konteks permasalahan sehari-hari",
+          "percentage": 53.82,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 19,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Transformasi Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+          "indicator": "Menentukan hasil operasi dari dua parameter yang merupakan komponen pembentuk dua garis lurus disertai dengan informasi bayangan hasil dua kali transformasi geometri.",
+          "percentage": 18.98,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 20,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Transformasi Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+          "indicator": "Menentukan transformasi geometri yang terjadi pada sebuah lingkaran dengan disertakan informasi bayangan hasil transformasi",
+          "percentage": 35.13,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 21,
+          "element": "Geometri dan Pengukuran",
+          "subelement": "Transformasi Geometri",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+          "indicator": "Menentukan titik-titik yang terletak pada suatu garis dengan disertakan informasi bayangan garis tersebut hasil transformasi rotasi",
+          "percentage": 11.68,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 22,
+          "element": "Kalkulus",
+          "subelement": "Limit",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+          "indicator": "Menghitung nilai limit tentu fungsi aljabar dalam bentuk pecahan rasional (pangkat dua dan tiga)",
+          "percentage": 33.59,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 23,
+          "element": "Kalkulus",
+          "subelement": "Limit",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+          "indicator": "Menentukan kecenderungan nilai tertentu menggunakan konsep limit tak tentu di ketakhinggaan dalam konteks kehidupan sehari-hari.",
+          "percentage": 24.58,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 24,
+          "element": "Kalkulus",
+          "subelement": "Limit",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+          "indicator": "Menentukan nilai limit dari rasio luas segitiga dengan luas setengah lingkaran untuk nilai parameter mendekati suatu sudut dalam pi.",
+          "percentage": 5.95,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        },
+        {
+          "indicator_number": 25,
+          "element": "Kalkulus",
+          "subelement": "Limit",
+          "competency": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+          "indicator": "Menentukan pasangan parameter pembentuk fungsi trigonometri yang memenuhi persamaan limit fungsi trigonometri tertentu",
+          "percentage": 23.78,
+          "example_question_label": "Lihat Soal",
+          "example_question_content_captured": false
+        }
+      ]
+    }
+  ]
+}
