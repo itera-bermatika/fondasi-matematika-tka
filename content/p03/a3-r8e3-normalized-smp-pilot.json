@@ -51,6 +51,11 @@
     {
       "name": "Pemeriksaan",
       "definition": "Substitusikan nilai solusi ke persamaan semula; kedua ruas harus sama."
+    },
+    {
+      "name": "Membedakan PLSV dan bukan PLSV",
+      "definition": "Contoh PLSV: 2x+3=11. Bukan PLSV: x²+3=7 (pangkat variabel 2), x+y=5 (dua variabel), dan 0x+3=0 (tidak ada suku variabel dengan koefisien tak nol).",
+      "caution": "Persamaan yang tampak memuat pecahan atau tanda kurung tetap dapat merupakan PLSV jika dapat disederhanakan menjadi ax+b=0 dengan a ≠ 0."
     }
   ],
   "worked_examples": [
@@ -109,11 +114,12 @@
     {
       "id": "L1",
       "type": "konsep",
-      "problem": "Apakah 2x+3=11 termasuk PLSV? Jelaskan.",
-      "answer": "Ya, satu variabel x berpangkat satu dan koefisien x tidak nol.",
+      "problem": "Kelompokkan tiga persamaan berikut menjadi PLSV atau bukan PLSV dan jelaskan singkat: (i) 2x+3=11; (ii) x²+3=7; (iii) x+y=5.",
+      "answer": "(i) PLSV; (ii) bukan PLSV karena memuat x²; (iii) bukan PLSV karena memuat dua variabel.",
       "solution": [
-        "Bentuk setara 2x−8=0.",
-        "Koefisien x adalah 2 ≠ 0."
+        "(i) 2x+3=11 dapat ditulis 2x−8=0, sehingga PLSV.",
+        "(ii) x²+3=7 memuat suku berderajat dua, sehingga bukan persamaan linear satu variabel.",
+        "(iii) x+y=5 memuat dua variabel, sehingga bukan persamaan satu variabel."
       ],
       "points": 2,
       "rubric_item_id": "L1",
@@ -186,11 +192,11 @@
         "max_points": 2,
         "criteria": [
           {
-            "description": "Mengenali PLSV",
+            "description": "Mengklasifikasikan ketiga persamaan secara benar (1 poin hanya jika seluruh klasifikasi tepat).",
             "points": 1
           },
           {
-            "description": "Alasan satu variabel dan linear",
+            "description": "Memberikan alasan tepat untuk (ii) dan (iii) terkait derajat dan banyak variabel.",
             "points": 1
           }
         ]
@@ -323,7 +329,8 @@
     "independent_academic_signoff": false,
     "student_readability_tested": false,
     "browser_render_verified": false,
-    "diagnostic_access_blocking": false
+    "diagnostic_access_blocking": false,
+    "r8f2_contrastive_nonexamples_added": true
   },
   "status": "NORMALIZED_AUTHOR_DRAFT_NOT_APPROVED",
   "source_artifact": "content/p03/a3-r8e-second-pilot-smp-linear-equations.json",
