@@ -6,7 +6,7 @@
 </style></head><body><main>
 <h1 id="unitTitle">Template Unit Pembelajaran Multi-Materi</h1>
 <p class="notice">DRAF TEKNIS INTERNAL — bukan unit siswa siap pakai; belum melalui review akademik, uji siswa, atau NVDA. DO_NOT_FREEZE / NO_GO.</p>
-<p id="loadError" role="alert" hidden>Modul bersama atau konfigurasi unit tidak dapat dimuat. Simpan template HTML bersama folder assets yang berisi c28-shared-learning.js dan c30-unit-template-config.js.</p>
+<p id="loadError" role="alert" hidden>Modul bersama, konfigurasi unit, atau tabel matematika tidak valid. Simpan template HTML bersama folder assets yang berisi c28-shared-learning.js dan c30-unit-template-config.js.</p>
 <p id="unitMeta" class="muted"></p><p><a href="?unit=linear">Contoh fungsi linear</a> · <a href="?unit=quadratic">Contoh fungsi kuadrat</a></p>
 <nav aria-label="Tahap pembelajaran"><ol>
 <li><button type="button" data-go="explore">Eksplorasi</button></li>
@@ -30,6 +30,7 @@
 <p class="muted">Isian hanya tersimpan selama halaman terbuka. Tidak ada API, akun, penyimpanan permanen, penilaian kebenaran, atau skor.</p>
 </main>
 <script src="assets/c28-shared-learning.js"></script>
+<script src="assets/c33-math-oracle.js"></script>
 <script src="assets/c30-unit-template-config.js"></script>
 <script src="assets/c31-quadratic-template-config.js"></script>
 <script>
@@ -37,13 +38,15 @@
 const $=id=>document.getElementById(id);
 const selected=new URLSearchParams(window.location.search).get('unit')||'linear';
 const registry={linear:window.FondasiUnitTemplate,quadratic:window.FondasiQuadraticTemplate};
-if(!window.FondasiLearning||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){$('loadError').hidden=false;return;}
+if(!window.FondasiLearning||!window.FondasiMathOracle||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){$('loadError').hidden=false;return;}
 let config;
 try{config=FondasiLearning.configure(registry[selected]);}catch(e){$('loadError').hidden=false;return;}
 const unit=registry[selected];
 const validText=value=>typeof value==='string'&&value.trim().length>0;
 const validExample=Array.isArray(unit.example)&&unit.example.length>0&&unit.example.every(pair=>Array.isArray(pair)&&pair.length===2&&pair.every(v=>typeof v==='number'&&Number.isFinite(v)));
 if(!validText(unit.title)||!validText(unit.explore)||!validText(unit.guide)||!Array.isArray(unit.hints)||unit.hints.length===0||!unit.hints.every(validText)||!validExample){$('loadError').hidden=false;return;}
+const mathCheck=FondasiMathOracle.validate(unit);
+if(!mathCheck.ok){$('loadError').hidden=false;return;}
 document.documentElement.dataset.unitId=config.id;
 $('unitTitle').textContent=unit.title;
 $('unitMeta').textContent='ID: '+config.id+' · Topik: '+config.topic+' · Contoh template internal';
