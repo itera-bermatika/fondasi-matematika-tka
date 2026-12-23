@@ -112,10 +112,11 @@
     {
       "id": "R8F19-OBS-01",
       "type": "STATIC_CODE_OBSERVATION",
-      "severity": "REVIEW_REQUIRED",
+      "severity": "STATIC_REMEDIATED_AWAITING_SCREEN_READER_VALIDATION",
       "finding": "All four keyboard-focusable diagram regions share the same aria-label ('Ilustrasi matematika, dapat digeser horizontal'); screen-reader context may be ambiguous.",
       "verification": "Read actual harness HTML; no screen-reader run performed.",
-      "recommended_action": "Use distinct region names associated with each section heading and validate manually."
+      "recommended_action": "Four region labels made distinct in commit db5d0ffe3663e7a102294abd00fda8c17663cf5b; confirm actual announcements with NVDA/VoiceOver.",
+      "remediation_commit": "db5d0ffe3663e7a102294abd00fda8c17663cf5b"
     },
     {
       "id": "R8F19-OBS-02",
