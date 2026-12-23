@@ -118,6 +118,30 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertTrue(self.page.locator("#guideNext").is_visible())
         self.assertTrue(self.page.locator("#plot").is_visible())
 
+    def test_adaptive_feedback_empty_and_partial(self):
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Tuliskan dulu", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideAnswer").fill("Atas dan bawah terlihat pada grafik, tetapi saya belum menjelaskan ekstrem.")
+        self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Ini bukan verifikasi jawaban", self.page.locator("#guideFeedback").inner_text())
+        self.assertNotIn("Jawaban benar", self.page.locator("#guideFeedback").inner_text())
+
+    def test_feedback_per_step_and_no_persistence(self):
+        self.page.locator("#guideAnswer").fill("Saya melihat perubahan sumbu dan arah buka pada grafik.")
+        self.page.locator("#guideCheck").click()
+        first = self.page.locator("#guideFeedback").inner_text()
+        self.page.locator("#guideNext").click()
+        self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
+        self.page.locator("#guideAnswer").fill("Saya mengubah nilai b dan membandingkan dua sumbu simetri.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("x = −b/(2a)", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guidePrev").click()
+        self.assertEqual(self.page.locator("#guideFeedback").inner_text(), first)
+        self.page.reload()
+        self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
+        self.assertEqual(self.page.locator("#guideAnswer").input_value(), "")
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
