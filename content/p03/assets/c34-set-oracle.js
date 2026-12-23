@@ -4,7 +4,7 @@
 const finite=x=>typeof x==='number'&&Number.isFinite(x);
 const equal=(a,b)=>Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(a),Math.abs(b));
 const unique=xs=>xs.filter((x,i)=>xs.indexOf(x)===i).sort((a,b)=>a-b);
-const same=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
+const same=(a,b)=>a.length===b.length&&a.every((x,i)=>equal(x,b[i]));
 function validate(unit){
  const fail=reason=>Object.freeze({ok:false,reason});
  const d=unit&&unit.domain, c=unit&&unit.codomain, r=unit&&unit.range;
@@ -20,7 +20,7 @@ function validate(unit){
   if(!Array.isArray(unit.example)||unit.example.length!==d.values.length||unit.example.some((p,i)=>!Array.isArray(p)||p.length!==2||p[0]!==d.values[i]||!equal(p[1],outputs[i])))return fail('table-does-not-cover-domain');
   if(r.kind!=='finite'||!Array.isArray(r.values)||r.values.some(x=>!finite(x))||unique(r.values).length!==r.values.length||!same(unique(r.values),unique(outputs)))return fail('incorrect-finite-range');
   if(c.kind==='finite'){
-   if(!Array.isArray(c.values)||!c.values.length||c.values.some(x=>!finite(x))||unique(c.values).length!==c.values.length||outputs.some(y=>!c.values.some(z=>z===y)))return fail('codomain-excludes-output');
+   if(!Array.isArray(c.values)||!c.values.length||c.values.some(x=>!finite(x))||unique(c.values).length!==c.values.length||outputs.some(y=>!c.values.some(z=>equal(y,z))))return fail('codomain-excludes-output');
   }else if(c.kind!=='real')return fail('invalid-codomain');
   return Object.freeze({ok:true,reason:null,computedRange:Object.freeze(unique(outputs))});
  }
