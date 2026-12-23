@@ -1,8 +1,8 @@
 # P03-C01 — Draf unit baru SMA: fungsi kuadrat dan representasinya
 
-**Status: CONTENT_DRAFT / OFFICIAL_ALIGNMENT_NOT_YET_VERIFIED / UNREVIEWED / NOT_FOR_STUDENT_PILOT / DO_NOT_FREEZE / NO_GO**
+**Status: CONTENT_DRAFT / TOPIC_MATCH_VERIFIED_SMA_WAJIB / UNREVIEWED / NOT_FOR_STUDENT_PILOT / DO_NOT_FREEZE / NO_GO**
 
-> Unit baru, terpisah dari dua unit pilot SD pecahan senilai dan SMP persamaan linear satu variabel. Ini merupakan rancangan pedagogis internal, **bukan** materi atau indikator resmi TKA dan belum memiliki validasi terhadap matriks asesmen SMA terkini.
+> Unit baru, terpisah dari dua unit pilot SD dan SMP. **P03-C02:** topik fungsi kuadrat terverifikasi dalam matriks TKA **Matematika Wajib SMA**, elemen **Aljabar**, sub-elemen **Fungsi** (domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional). Ini bukan validasi mutu pedagogis atau signoff reviewer. Sumber: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/sma/matematika .
 
 ## 1. Tujuan pembelajaran usulan internal
 Setelah mempelajari unit ini, peserta didik diharapkan dapat:
@@ -60,13 +60,13 @@ Untuk fungsi kuadrat `f(x)=ax²+bx+c` dengan `a≠0`:
 ## 7. Keterlacakan dan gate
 | Item internal | Fokus | Sumber resmi | Status |
 |---|---|---|---|
-| SMA-FK-P01 | Membaca bentuk dan grafik fungsi kuadrat | Matriks SMA wajib/lanjut: **perlu verifikasi spesifik** | PROPOSED_INTERNAL |
-| SMA-FK-L01 | Menghubungkan bentuk aljabar dan grafik | Belum dipetakan | UNMAPPED |
+| SMA-FK-P01 | Membaca bentuk dan grafik fungsi kuadrat | Matriks SMA Wajib: Aljabar → Fungsi (TOPIC_MATCH_VERIFIED) | PROPOSED_INTERNAL |
+| SMA-FK-L01 | Menghubungkan bentuk aljabar dan grafik | Kandidat internal pada cakupan representasi fungsi kuadrat SMA Wajib | INTERNAL_MAPPING_REVIEW_REQUIRED |
 | SMA-FK-L02 | Menguji generalisasi melalui contoh tandingan | Belum dipetakan | UNMAPPED |
 | SMA-FK-L03 | Transformasi grafik | Belum dipetakan | UNMAPPED |
 | SMA-FK-T01 | Rekonstruksi fungsi dari informasi grafik | Belum dipetakan | UNMAPPED |
 
-**Sebelum pilot:** cocokkan topik, rumusan kompetensi, dan cakupan kognitif dengan dokumen resmi SMA yang berlaku; tentukan apakah masuk Matematika Wajib atau Lanjut; lakukan review akademik independen, audit aksesibilitas, dan uji siswa sesuai gate proyek. Tidak menganggap semua subtopik otomatis tercakup TKA.
+**Sebelum pilot:** audit kesesuaian setiap butir dengan kompetensi dan level kognitif resmi; verifikasi khusus bahwa translasi grafik (L03) dan rekonstruksi fungsi (T01) tidak melampaui cakupan yang dibuktikan; lakukan review akademik independen, audit aksesibilitas, dan uji siswa sesuai gate proyek. Tidak menganggap semua subtopik otomatis tercakup TKA.
 
 ## 8. Pengendalian perubahan
 Draf ini **tidak** mengubah `a3-r8f27-student-pilot-lessons.md`, `a3-r8f28-student-learning-preview.html`, rubrik pilot, empat SVG baseline, atau register reviewer dan uji siswa. Tidak ditambahkan ke navigasi publik. PR #8 tetap draft; tidak freeze/merge/publikasi.
