@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "stage": "P03-A3-R6O",
+  "version": "0.7.0",
+  "stage": "P03-A3-R6P",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -24,7 +24,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -48,6 +48,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          13
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "pecahan senilai: gambar dan simbol",
+          "perbandingan dan pengurutan pecahan",
+          "pecahan sederhana, desimal, persen",
+          "empat operasi bilangan cacah",
+          "penjumlahan/pengurangan pecahan dan perkalian/pembagian pecahan dengan bilangan asli",
+          "kelipatan, faktor, KPK, FPB"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
       }
     },
     {
@@ -60,7 +83,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -84,19 +107,41 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "bentuk bangun datar",
+          "konstruksi bangun ruang",
+          "tampak depan, atas, samping",
+          "batas bangun datar: segitiga, segiempat, segibanyak",
+          "batas bangun ruang: kubus, balok, gabungannya"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "Segitiga, segiempat, segibanyak; kubus, balok, gabungannya",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
       }
     },
     {
       "id": "sd-s03",
       "source": "Perkaban 47/2025 halaman tercetak 14–15",
       "editorial_competency": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
-      "editorial_scope": "Satuan baku panjang, berat, volume, waktu dan hubungan antarsatuan; keliling/luas bangun datar, volume kubus/balok, besar sudut, kecepatan dan penaksiran sesuai tabel SD.",
+      "editorial_scope": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
       "source_scope_summary": "Panjang, volume, berat, waktu, kecepatan, keliling/luas, volume kubus/balok/gabungan, sudut, penaksiran.",
       "source_boundary_summary": null,
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -115,19 +160,46 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "panjang dan konversi satuan baku",
+          "volume benda dan konversi satuan baku",
+          "berat dan konversi satuan baku",
+          "waktu dan konversi satuan",
+          "kecepatan",
+          "keliling/luas segitiga, segiempat, segibanyak",
+          "volume kubus, balok, gabungan",
+          "besar sudut",
+          "penaksiran ukuran"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
       }
     },
     {
       "id": "sd-s04",
       "source": "Perkaban 47/2025 halaman tercetak 15",
       "editorial_competency": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
-      "editorial_scope": "Penyajian, pembacaan dan penggunaan data pada gambar, piktogram, diagram batang dan tabel frekuensi sesuai tabel SD.",
+      "editorial_scope": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
       "source_scope_summary": "Penyajian data gambar/piktogram/diagram batang/tabel frekuensi dan penggunaan informasi data.",
       "source_boundary_summary": null,
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -146,6 +218,28 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          15
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "penyajian gambar",
+          "piktogram",
+          "diagram batang",
+          "tabel frekuensi",
+          "pengambilan informasi dan penggunaan data"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
       }
     },
     {
@@ -1105,5 +1199,17 @@
     "source_page_fingerprints_truncated_sha256": true,
     "academic_signoff": 0,
     "decision": "DO_NOT_FREEZE"
+  },
+  "r6p_summary": {
+    "sd_rows_content_checked": 4,
+    "sd_rows_editorial_coverage_match": 4,
+    "sd_scope_corrections": [
+      "sd-s03",
+      "sd-s04"
+    ],
+    "remaining_rows_to_content_review": 27,
+    "independent_signoff": 0,
+    "verbatim_full_row_transcribed": 0,
+    "freeze_decision": "DO_NOT_FREEZE"
   }
 }
