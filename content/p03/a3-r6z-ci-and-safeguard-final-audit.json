@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R6Z",
+  "audited_commit": "b402aaedeb23ba4e3f3b0fc99d8fc74e5904aeb9",
+  "ci": {
+    "push": {
+      "run_id": 51244875331,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "run_id": 51244886335,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "workflow": "P03-A3 academic data integrity",
+    "workflow_invokes": [
+      "python scripts/check_p03_a3_integrity.py",
+      "python scripts/check_p03_a3_review_signoff.py"
+    ],
+    "negative_tests_in_script": 6,
+    "scope_note": "Workflow success confirms script exit status; individual assertion output not independently retrieved."
+  },
+  "static_safeguards": {
+    "normative_review_signoffs_all_null": true,
+    "prerequisite_review_signoffs_all_null": true,
+    "access_blocking_edges": 0,
+    "validator_has_file_write_calls": false,
+    "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "remaining_gates": {
+    "independent_normative_approvals": 0,
+    "independent_prerequisite_approvals": 0,
+    "verbatim_normative_approval_pending": 31,
+    "prerequisite_decisions_pending": 39
+  },
+  "decision": "DO_NOT_FREEZE",
+  "main_untouched": true
+}
