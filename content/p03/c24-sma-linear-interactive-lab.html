@@ -50,6 +50,7 @@ $('interceptText').textContent='Titik potong sumbu y: (0, '+fmt(k)+').';
 $('domainTextLinear').textContent='Domain: '+(discrete?'{−2, −1, 0, 1, 2}':'ℝ');
 $('codomainTextLinear').textContent='Kodomain: ℝ';
 const values=xs.map(x=>f(m,k,x)),unique=[...new Set(values)].sort((a,b)=>a-b);
+$('linearGuidePrompt').textContent=discrete?'Bandingkan keluaran pada lima titik domain ketika m berubah dari positif ke negatif. Apakah nilai fungsi naik atau turun saat x bertambah? Gunakan tabel; jangan menganggap titik-titik membentuk garis kontinu.':'Ubah m dari positif menjadi negatif. Apa yang berubah pada arah garis? Berikan dua contoh.';
 $('rangeTextLinear').textContent='Range: '+(discrete?'{'+unique.map(fmt).join(', ')+'}':m===0?'{'+fmt(k)+'}':'ℝ');
 $('linearValues').replaceChildren(...xs.map((x,i)=>{const tr=document.createElement('tr');for(const value of [x,values[i]]){const td=document.createElement('td');td.textContent=fmt(value);tr.appendChild(td)}return tr}));
 $('plotLine').setAttribute('d',discrete?'':'M '+px(-5)+' '+py(f(m,k,-5))+' L '+px(5)+' '+py(f(m,k,5)));
@@ -57,12 +58,12 @@ $('plotPoints').replaceChildren();
 if(discrete)xs.forEach(x=>{const node=document.createElementNS('http://www.w3.org/2000/svg','circle');node.setAttribute('cx',px(x));node.setAttribute('cy',py(f(m,k,x)));node.setAttribute('r',5);$('plotPoints').appendChild(node)});
 $('graphDesc').textContent='Fungsi '+$('formulaLinear').textContent+'. '+$('domainTextLinear').textContent+'. '+$('rangeTextLinear').textContent+'. '+(discrete?'Lima titik diskret.':'Garis kontinu.');
 }
-['m','k','domainLinear'].forEach(id=>$(id).addEventListener('input',render));
+['m','k','domainLinear'].forEach(id=>$(id).addEventListener('input',()=>{render();attempts=0;$('linearGuideFeedback').hidden=true;}));
 let attempts=0;
 $('linearGuideAnswer').addEventListener('input',()=>{attempts=0;$('linearGuideFeedback').hidden=true});
 $('linearGuideCheck').addEventListener('click',()=>{
 attempts++;const raw=$('linearGuideAnswer').value.trim();
-$('linearGuideFeedback').textContent=!raw?'Tuliskan dulu pengamatanmu dan satu alasan.':attempts===1?'Bandingkan m=2 dan m=−2 dengan k tetap. Catat arah garis dan perubahan nilai fungsi.':'Gunakan tabel pada x=−1,0,1 untuk dua gradien. Apakah perubahan f(x) saat x naik satu selalu sama dengan m?';
+$('linearGuideFeedback').textContent=!raw?'Tuliskan dulu pengamatanmu dan satu alasan.':attempts===1?($('domainLinear').value==='discrete'?'Bandingkan m=2 dan m=−2 dengan k tetap. Catat nilai pada titik-titik domain dan perubahan keluarannya.':'Bandingkan m=2 dan m=−2 dengan k tetap. Catat arah garis dan perubahan nilai fungsi.'):'Gunakan tabel pada x=−1,0,1 untuk dua gradien. Apakah perubahan f(x) saat x naik satu selalu sama dengan m?';
 $('linearGuideFeedback').hidden=false;
 });
 $('linearGuideClear').addEventListener('click',()=>{$('linearGuideAnswer').value='';attempts=0;$('linearGuideFeedback').hidden=true});
