@@ -34,7 +34,6 @@ class PostRemediation(unittest.TestCase):
 
     def test_scope_is_explicitly_internal(self):
         self.assertIn("kode internal proyek", self.rubric)
-        self.assertIn("TOPIC", "TOPIC_ONLY_VERIFIED")
         self.assertIn("bukan kode kompetensi resmi", self.rubric)
         self.assertIn("pusmendik.kemdikbud.go.id/tka", self.rubric)
 
