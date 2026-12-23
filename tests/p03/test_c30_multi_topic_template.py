@@ -29,7 +29,7 @@ class TemplateTests(unittest.TestCase):
         self.assertTrue(self.page.locator("#loadError").is_hidden())
     def test_table_uses_config_not_hardcoded_markup(self):
         self.assertEqual(self.page.locator("#example tr").count(),4)
-        self.assertIn("−1",self.page.locator("#example").inner_text())
+        self.assertIn("-1",self.page.locator("#example").inner_text())
     def test_navigation_focus(self):
         for stage in ["explore","guided","formative","reflection"]:
             self.page.locator('[data-go="'+stage+'"]').click()
