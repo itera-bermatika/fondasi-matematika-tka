@@ -1,0 +1,37 @@
+{
+  "stage": "P03-A3-R8F21",
+  "title": "Automated accessible-name and mathematics structure checks; manual audit execution gate",
+  "script": "scripts/test-p03-a3-r8f6-browser.cjs",
+  "tested_commit": "767445e4ae4979dbc4e76b61eb829c77ea40870b",
+  "new_assertions": [
+    "Exactly four distinct descriptive accessible labels on keyboard-focusable diagram regions",
+    "Region labels match the four academic panels in order",
+    "Four panel headings present",
+    "Fraction equivalence 6/8 = 3/4 and 2/5 = 4/10 present as text",
+    "SMP equations 2x + 6 = 14, 2x = 8 and x = 4 present",
+    "Three ordered equation solution steps",
+    "12 exercise grid cells: 9 marked, 3 unmarked, with named role img"
+  ],
+  "manual_test_dependencies": [
+    "content/p03/a3-r8f20-guided-manual-accessibility-test.md",
+    "content/p03/a3-r8f18-manual-accessibility-execution-checklist.md",
+    "content/p03/a3-r8f19-manual-audit-evidence-record.json"
+  ],
+  "boundaries": [
+    "DOM assertions do not verify actual screen-reader speech, mathematical comprehension, or native browser zoom.",
+    "CI success must be checked after script commit; no human audit claimed."
+  ],
+  "manual_execution": {
+    "tester_assigned": false,
+    "tests_completed": 0,
+    "tests_required": 16,
+    "student_sessions": 0
+  },
+  "decision": {
+    "automated": "PENDING_CI",
+    "manual": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
