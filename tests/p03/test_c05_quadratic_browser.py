@@ -335,7 +335,7 @@ class QuadraticBrowserTests(unittest.TestCase):
             self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),width)
 
     def test_consolidated_learning_unit_registry(self):
-        registry=self.page.evaluate("({id:learningUnits.id,level:learningUnits.level,topic:learningUnits.topic,count:learningUnits.units.length,formative:formativePrompts.length})")
+        registry=self.page.evaluate("({id:document.documentElement.dataset.learningUnit,level:document.documentElement.dataset.learningLevel,topic:document.documentElement.dataset.learningTopic,count:Number(document.documentElement.dataset.learningSteps),formative:Number(document.documentElement.dataset.formativeSteps)})")
         self.assertEqual(registry,{"id":"SMA-FK-QUADRATIC-01","level":"SMA","topic":"fungsi-kuadrat","count":3,"formative":3})
         self.assertIn("1 dari 3",self.page.locator("#guideProgress").inner_text())
 
