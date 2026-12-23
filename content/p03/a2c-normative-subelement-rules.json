@@ -1,0 +1,179 @@
+{
+  "version": "0.2",
+  "status": "subelement-verified-indicator-competency-pending",
+  "method": "Human checked PDF table labels and printed pages; apply rule by dataset_id + portal_subelement to 110 indicator rows; no automatic competence equivalence claim.",
+  "sources": {
+    "sd-matematika": "Perkaban 47 Tahun 2025",
+    "smp-matematika": "Perkaban 47 Tahun 2025",
+    "sma-smk-matematika": "Perkaban 45 Tahun 2025",
+    "sma-smk-matematika-lanjut": "Perkaban 45 Tahun 2025"
+  },
+  "rule_format": [
+    "normative_element",
+    "printed_page_start",
+    "printed_page_end_or_label_override",
+    "optional_label_override"
+  ],
+  "rules": {
+    "sd-matematika": {
+      "Bilangan Rasional": [
+        "Bilangan",
+        13
+      ],
+      "Objek Geometri": [
+        "Geometri dan Pengukuran",
+        14
+      ],
+      "Pengukuran": [
+        "Geometri dan Pengukuran",
+        14,
+        15
+      ],
+      "Penyajian dan Penggunaan Data": [
+        "Data",
+        15
+      ]
+    },
+    "smp-matematika": {
+      "Bilangan Real": [
+        "Bilangan",
+        21
+      ],
+      "Bilangan real": [
+        "Bilangan",
+        21
+      ],
+      "Persamaan dan Pertidaksamaan Linear": [
+        "Aljabar",
+        21,
+        "Persamaan dan Pertidaksamaan Linier"
+      ],
+      "Bentuk Aljabar": [
+        "Aljabar",
+        22
+      ],
+      "Fungsi": [
+        "Aljabar",
+        22
+      ],
+      "Barisan dan Deret": [
+        "Aljabar",
+        22
+      ],
+      "Objek Geometri": [
+        "Geometri dan Pengukuran",
+        23
+      ],
+      "Transformasi Geometri": [
+        "Geometri dan Pengukuran",
+        23
+      ],
+      "Pengukuran": [
+        "Geometri dan Pengukuran",
+        24
+      ],
+      "Data": [
+        "Data dan Peluang",
+        24
+      ],
+      "Peluang": [
+        "Data dan Peluang",
+        25
+      ]
+    },
+    "sma-smk-matematika": {
+      "Bilangan Real": [
+        "Bilangan",
+        14
+      ],
+      "Persamaan dan Pertidaksamaan Linear": [
+        "Aljabar",
+        15
+      ],
+      "Fungsi": [
+        "Aljabar",
+        15
+      ],
+      "Barisan dan Deret": [
+        "Aljabar",
+        16
+      ],
+      "Objek Geometri": [
+        "Geometri dan Pengukuran",
+        16
+      ],
+      "Transformasi Geometri": [
+        "Geometri dan Pengukuran",
+        16
+      ],
+      "Pengukuran": [
+        "Geometri dan Pengukuran",
+        17
+      ],
+      "Perbandingan Trigonometri": [
+        "Trigonometri",
+        17
+      ],
+      "Data": [
+        "Data dan Peluang",
+        17
+      ],
+      "Peluang": [
+        "Data dan Peluang",
+        18
+      ]
+    },
+    "sma-smk-matematika-lanjut": {
+      "Matriks": [
+        "Aljabar",
+        26
+      ],
+      "Polinomial": [
+        "Aljabar",
+        27
+      ],
+      "Fungsi": [
+        "Aljabar",
+        27
+      ],
+      "Vektor": [
+        "Geometri dan Pengukuran",
+        27
+      ],
+      "Lingkaran": [
+        "Geometri dan Pengukuran",
+        28
+      ],
+      "Transformasi Geometri": [
+        "Geometri dan Pengukuran",
+        28
+      ],
+      "Limit": [
+        "Kalkulus",
+        28
+      ]
+    }
+  },
+  "exceptions": [
+    {
+      "dataset": "sd-matematika",
+      "portal_element": "Data dan Ketidakpastian",
+      "normative_element": "Data"
+    },
+    {
+      "dataset": "smp-matematika",
+      "portal_subelements": [
+        "Bilangan Real",
+        "Bilangan real"
+      ],
+      "normative_subelement": "Bilangan Real"
+    },
+    {
+      "dataset": "sma-smk-matematika",
+      "portal_subelement": "Perbandingan Trigonometri",
+      "portal_element": "Geometri dan Pengukuran",
+      "normative_element": "Trigonometri"
+    }
+  ],
+  "review_gate": "Competency-level exact matches, scope boundaries, and example-question evidence require independent academic review."
+}
