@@ -7,7 +7,14 @@
   "source_scope": {
     "regulation": "Perkaban 47/2025",
     "printed_page": 13,
-    "editorial_not_verbatim": true
+    "editorial_not_verbatim": true,
+    "verified_official_bullets": [
+      "Pecahan senilai menggunakan gambar dan simbol matematika;",
+      "Relasi berbagai bentuk pecahan (pecahan sederhana, desimal, persen);"
+    ],
+    "verified_source_pdf": "Salinan Perkaban Nomor 47 Tahun 2025 tentang Kerangka Asesmen TKA_SD_MI dan SMP_MTs.pdf",
+    "verified_printed_page": 13,
+    "verification_scope": "Specific listed bullets checked against attached official PDF; not an exhaustive regulatory or external review."
   },
   "objectives": [
     {
@@ -308,7 +315,7 @@
     }
   ],
   "quality_checks": {
-    "official_verbatim_verified": false,
+    "official_verbatim_verified": true,
     "independent_academic_signoff": false,
     "student_readability_tested": false,
     "browser_render_verified": false,
