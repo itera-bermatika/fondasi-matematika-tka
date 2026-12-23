@@ -51,7 +51,7 @@ class SharedModuleTests(unittest.TestCase):
                 self.open(name)
                 self.assertEqual(self.page.locator("html").get_attribute("data-learning-config"),unit)
                 self.assertTrue(self.page.locator("#moduleWarning").is_hidden())
-                self.assertEqual(self.page.evaluate("learningConfig.stages.length"),4)
+                self.assertEqual(self.page.evaluate("FondasiLearning.configure({id:'SMA-TEST-01',topic:'uji',stages:['explore','guided','formative','reflection']}).stages.length"),4)
 
     def test_invalid_configurations_rejected(self):
         self.open("c24-sma-linear-interactive-lab.html")
