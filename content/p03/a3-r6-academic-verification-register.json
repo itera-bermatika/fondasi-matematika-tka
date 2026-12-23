@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "stage": "P03-A3-R6D",
-  "status": "PROVISIONAL_CLASSIFICATION_NO_FREEZE",
+  "version": "0.5.0",
+  "stage": "P03-A3-R6E",
+  "status": "EVIDENCE_GATES_OPEN_NOT_FROZEN",
   "purpose": "Academic verification register, not certification of compliance",
   "method": "Official PDF tables inspected for all 31 subelements. 10 SMA Wajib entries read from Perkaban 45/2025 printed pp.14–18. Editorial summaries are not verbatim transcription or independent certification.",
   "normative_rows": [
@@ -33,6 +33,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 13",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -63,6 +71,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 14",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -93,6 +109,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 14–15",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -123,6 +147,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 15",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -153,6 +185,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 21",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -183,6 +223,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 21",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -213,6 +261,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 22",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -243,6 +299,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 22",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -273,6 +337,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 22",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -303,6 +375,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 23",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -333,6 +413,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 23",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -363,6 +451,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 24",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -393,6 +489,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 24",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -423,6 +527,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 47/2025 halaman tercetak 25",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -454,6 +566,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 14",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -485,6 +605,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 15",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -516,6 +644,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 15",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -547,6 +683,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 16",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -578,6 +722,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 16",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -609,6 +761,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 16",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -640,6 +800,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 17",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -671,6 +839,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 17",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -702,6 +878,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 17",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -733,6 +917,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 18",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -763,6 +955,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 26",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -793,6 +993,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 27",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -823,6 +1031,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 27",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -853,6 +1069,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 27",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -883,6 +1107,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 28",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -913,6 +1145,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 28",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     },
     {
@@ -943,6 +1183,14 @@
         "text_type": "editorial_scope_summary",
         "full_row_verbatim_recorded": false,
         "reviewer_approval": false
+      },
+      "r6e_verification": {
+        "primary_source_reference": "Perkaban 45/2025 halaman tercetak 28",
+        "source_scope_summary_available": true,
+        "full_normative_row_verbatim": null,
+        "comparison_result": "NOT_COMPLETED",
+        "academic_reviewer": null,
+        "approval": null
       }
     }
   ],
@@ -959,7 +1207,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sd-s02",
@@ -973,7 +1224,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sd-s01",
@@ -987,7 +1241,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sd-s01",
@@ -1001,7 +1258,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1015,7 +1275,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1029,7 +1292,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s02",
@@ -1043,7 +1309,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s03",
@@ -1057,7 +1326,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1071,7 +1343,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s03",
@@ -1085,7 +1360,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sd-s02",
@@ -1099,7 +1377,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1113,7 +1394,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s06",
@@ -1127,7 +1411,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "REMOVE_AS_GLOBAL_PREREQUISITE",
       "r6d_reason": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_REMOVE_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s06",
@@ -1141,7 +1428,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1155,7 +1445,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sd-s04",
@@ -1169,7 +1462,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1183,7 +1479,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1197,7 +1496,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s01",
@@ -1211,7 +1513,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s02",
@@ -1225,7 +1530,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s03",
@@ -1239,7 +1547,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s04",
@@ -1253,7 +1564,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s02",
@@ -1267,7 +1581,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "REMOVE_AS_GLOBAL_PREREQUISITE",
       "r6d_reason": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_REMOVE_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s05",
@@ -1281,7 +1598,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s06",
@@ -1295,7 +1615,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s07",
@@ -1309,7 +1632,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s08",
@@ -1323,7 +1649,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s06",
@@ -1337,7 +1666,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s09",
@@ -1351,7 +1683,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s10",
@@ -1365,7 +1700,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s02",
@@ -1379,7 +1717,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s02",
@@ -1393,7 +1734,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s03",
@@ -1407,7 +1751,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_lanjut-s02",
@@ -1421,7 +1768,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "REMOVE_AS_GLOBAL_PREREQUISITE",
       "r6d_reason": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_REMOVE_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "smp-s06",
@@ -1435,7 +1785,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s01",
@@ -1449,7 +1802,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "REMOVE_AS_GLOBAL_PREREQUISITE",
       "r6d_reason": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_REMOVE_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s05",
@@ -1463,7 +1819,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "REMOVE_AS_GLOBAL_PREREQUISITE",
       "r6d_reason": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_REMOVE_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_wajib-s06",
@@ -1477,7 +1836,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_SUPPORT",
       "r6d_reason": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     },
     {
       "from": "sma_lanjut-s03",
@@ -1491,7 +1853,10 @@
       "reviewer": null,
       "r6d_proposed_decision": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
       "r6d_reason": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
-      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff"
+      "r6d_review_kind": "internal_pedagogical_screening_not_independent_signoff",
+      "r6e_gate_decision": "PROPOSE_RECOMMENDED_PENDING_APPROVAL",
+      "r6e_access_policy": "never_block_access_until_approved",
+      "r6e_signoff": null
     }
   ],
   "technical_checks": {
@@ -1512,15 +1877,24 @@
     "independent_approval": 0
   },
   "review_requirements": [
-    "Review 31 official table rows verbatim, recording exact competency and limitations with page-specific evidence.",
-    "Approve/reject each of 39 provisional edge classifications with named academic reviewer.",
-    "Update actual prerequisite graph only after approval; do not interpret classification as graph deletion.",
-    "Run CI and store workflow URL/result."
+    "Transcribe each official table row (competency and boundaries) exactly and compare with the editable summaries; the existing 31 scope summaries do not count as verbatim verification.",
+    "Approve or reject 5 proposed edge removals and 34 recommended relationships; retain the original graph until approved.",
+    "Obtain independent academic review and a verified GitHub CI run URL before freeze."
   ],
   "freeze_decision": "DO_NOT_FREEZE",
   "r6d_decision_counts": {
     "RECOMMENDED_SUPPORT": 25,
     "RECOMMENDED_CONCEPTUAL_FOUNDATION": 9,
     "REMOVE_AS_GLOBAL_PREREQUISITE": 5
+  },
+  "r6e_summary": {
+    "normative_rows": 31,
+    "scope_summaries_with_source": 31,
+    "full_normative_rows_verbatim_verified": 0,
+    "prerequisite_edges": 39,
+    "proposed_remove": 5,
+    "proposed_recommend": 34,
+    "approved_edges": 0,
+    "ci_verified": false
   }
 }
