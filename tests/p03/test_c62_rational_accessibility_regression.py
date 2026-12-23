@@ -23,7 +23,7 @@ class AccessibleRationalControls(unittest.TestCase):
   self.page.locator("#rationalParam"+key).evaluate("(el,v)=>{el.value=String(v);el.dispatchEvent(new Event('input',{bubbles:true}))}",value)
  def test_viewport_value_and_focus_survive_parameter_change(self):
   viewport=self.page.locator("#rationalViewport")
-  viewport.fill("9")
+  viewport.evaluate("(el)=>{el.value=String(9);el.dispatchEvent(new Event('input',{bubbles:true}))}")
   viewport.focus()
   self.change("h",2)
   self.assertEqual(self.page.locator("#rationalViewport").input_value(),"9")
@@ -43,7 +43,7 @@ class AccessibleRationalControls(unittest.TestCase):
    self.assertEqual(self.page.locator("#rationalParamValue"+key).inner_text(),slider.input_value())
   self.assertEqual(self.page.locator("#rationalViewport").get_attribute("aria-describedby"),"rationalViewportValue")
  def test_reset_restores_parameter_values_without_losing_viewport_setting(self):
-  self.page.locator("#rationalViewport").fill("10")
+  self.page.locator("#rationalViewport").evaluate("(el)=>{el.value=String(10);el.dispatchEvent(new Event('input',{bubbles:true}))}")
   self.change("h",-2)
   self.page.locator("#rationalParameterReset").click()
   self.assertEqual(self.page.locator("#rationalParamh").input_value(),"1")
