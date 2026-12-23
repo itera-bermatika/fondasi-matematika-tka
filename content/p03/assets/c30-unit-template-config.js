@@ -10,5 +10,6 @@ window.FondasiUnitTemplate=Object.freeze({
     'Bandingkan f(0)−f(−1) dan f(1)−f(0).',
     'Pada fungsi f(x)=mx+k, selisih f(x+1)−f(x) sama dengan m. Uji menggunakan angka pada tabel.'
   ],
+  model:{kind:'linear',coefficients:[2,1]},
   example:[[-1,-1],[0,1],[1,3]]
 });
