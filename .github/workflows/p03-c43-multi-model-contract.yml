@@ -1,0 +1,29 @@
+name: P03 C43 multi-model contract
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/assets/c43-*'
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'tests/p03/test_c43_multi_model_dispatch.cjs'
+      - '.github/workflows/p03-c43-multi-model-contract.yml'
+  pull_request:
+    paths:
+      - 'content/p03/assets/c43-*'
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'tests/p03/test_c43_multi_model_dispatch.cjs'
+      - '.github/workflows/p03-c43-multi-model-contract.yml'
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --test tests/p03/test_c42_rational_prototype.cjs
+          node --test tests/p03/test_c43_multi_model_dispatch.cjs
