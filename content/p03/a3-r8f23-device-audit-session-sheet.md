@@ -1,6 +1,6 @@
 # P03-A3-R8F23 — Sesi audit aksesibilitas perangkat nyata
 
-**Status: MENUNGGU PENGUJI MANUSIA — belum ada sesi yang dilaksanakan.** Pengujian otomatis R8F22 lulus, tetapi tidak dapat menggantikan observasi perangkat nyata.
+**Status: PENGUJIAN MANUAL SEBAGIAN DILAPORKAN — belum lengkap dan belum diverifikasi independen.** Pengujian otomatis R8F22 lulus, tetapi tidak dapat menggantikan observasi perangkat nyata.
 
 ## Identitas sesi (tanpa informasi pribadi)
 - Kode penguji: __________
@@ -20,18 +20,18 @@
 | ID | Uji | Hasil | Bukti/temuan |
 |---|---|---|---|
 | Z01 | Zoom browser 100% desktop | NOT_TESTED | |
-| Z02 | Zoom browser 200% desktop | NOT_TESTED | |
+| Z02 | Zoom browser 200% desktop | PASS | Laporan penguji: Penguji melaporkan teks dan gambar terbaca pada zoom browser 200%. |
 | Z03 | Zoom browser 400% desktop | NOT_TESTED | |
 | Z04 | Zoom/ukuran teks 200% pada perangkat 360px | NOT_TESTED | |
 | Z05 | Geser empat gambar pada layar sempit | NOT_TESTED | |
 | Z06 | L2: sembilan B, tiga K, tanpa jawaban | NOT_TESTED | |
-| K01 | Urutan delapan fokus | NOT_TESTED | |
-| K02 | Shift+Tab kembali | NOT_TESTED | |
-| K03 | Pan kiri/kanan empat gambar | NOT_TESTED | |
-| K04 | Indikator fokus terlihat | NOT_TESTED | |
-| K05 | Tautan SVG dapat dibuka dan kembali | NOT_TESTED | |
-| S01 | Heading diumumkan berurutan | NOT_TESTED | |
-| S02 | Pecahan diumumkan secara bermakna | NOT_TESTED | |
+| K01 | Urutan delapan fokus | PASS | Laporan penguji: Delapan posisi fokus sesuai urutan. |
+| K02 | Shift+Tab kembali | PASS | Laporan penguji: Shift+Tab kembali ke region gambar SMP. |
+| K03 | Pan kiri/kanan empat gambar | PASS | Laporan penguji: Keempat gambar dapat digeser kanan dan kiri pada zoom 200%. |
+| K04 | Indikator fokus terlihat | PASS | Laporan penguji: Indikator fokus terlihat pada area gambar dan tautan. |
+| K05 | Tautan SVG dapat dibuka dan kembali | PASS | Laporan penguji: Enter membuka SVG; Alt+panah kiri kembali; Tab berfungsi. |
+| S01 | Heading diumumkan berurutan | PASS | Laporan penguji: NVDA membacakan keempat heading berurutan. |
+| S02 | Pecahan diumumkan secara bermakna | FAIL | Laporan penguji: NVDA membacakan 'enam garis miring delapan sama dengan tiga garis miring empat'; makna pecahan kurang eksplisit; perbaikan perlu uji ulang. |
 | S03 | Grid L2 dapat dipahami tanpa jawaban | NOT_TESTED | |
 | S04 | Persamaan dan operasi diumumkan berurutan | NOT_TESTED | |
 | S05 | Empat nama region berbeda dan tidak berulang berlebihan | NOT_TESTED | |
@@ -45,8 +45,14 @@
 |---|---|---|---|---|---|
 | — | — | — | — | — | NOT_TESTED |
 
+## Catatan perubahan setelah pengujian
+- Uji dilakukan pada salinan lokal dari cabang fitur; versi tepat dan tanggal sesi belum dicatat, sehingga hasil bersifat laporan penguji, bukan verifikasi independen.
+- Z03: teks terbaca pada zoom 400%, tetapi akses keseluruhan gambar belum dikonfirmasi; tetap NOT_TESTED.
+- S02: perubahan `role="math"` dan `aria-label` pada ekspresi di harness dilakukan pada commit `9070d5697b742308718682f9c0f00b65ef7320cc`. **Belum diuji ulang dengan NVDA atau CI**; tidak mengubah FAIL menjadi PASS.
+- Pengujian NVDA S03–S05 ditunda atas permintaan penguji.
+
 ## Penutupan sesi
-- Jumlah PASS: ___ / FAIL: ___ / BLOCKED: ___ / NOT_TESTED: ___ (total 16).
+- Jumlah sementara berdasarkan laporan penguji: PASS 7 / FAIL 1 / BLOCKED 0 / NOT_TESTED 8 (total 16).
 - Masalah blocking/major belum selesai: ___.
 - Bukti yang boleh dibagikan: catatan teknis dan tangkapan layar tanpa data pribadi.
 - Kesimpulan penguji: **PENDING**, hingga hasil diisi dan diverifikasi.
