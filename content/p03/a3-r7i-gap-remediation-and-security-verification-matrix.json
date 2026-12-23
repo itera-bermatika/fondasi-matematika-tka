@@ -1,0 +1,212 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7I",
+  "status": "DESIGN_REMEDIATION_ONLY",
+  "source_audit": "a3-r7h-ci-and-security-architecture-consistency-audit.json",
+  "gap_resolutions": [
+    {
+      "gap": "G01",
+      "design": "Owner decision register with technical owner, academic owner, data custodian, approver and IT security authority; all unassigned until formally appointed",
+      "closure": "OPEN_REQUIRES_INSTITUTIONAL_ACTION"
+    },
+    {
+      "gap": "G02",
+      "design": "INCOMPLETE and REVISE_REQUESTED -> new immutable submission revision, new submission_id, parent_submission_id, full evidence and identity re-verification; prior version retained, no overwrite",
+      "closure": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING"
+    },
+    {
+      "gap": "G03",
+      "design": "SERVICE_INTAKE principal with short-lived service credentials and only create-submission permission; deny read signed evidence except scoped processing; service cannot verify identity, approve or publish",
+      "closure": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING"
+    },
+    {
+      "gap": "G04",
+      "design": "Security verification matrix AC01-AC10 defines tests, evidence artifacts and responsible role; production evidence unavailable",
+      "closure": "OPEN_IMPLEMENTATION_AND_TESTING_PENDING"
+    },
+    {
+      "gap": "G05",
+      "design": "Bind canonical source snapshot digest, submitted review digest, signed attestation digest, reviewer verified identity reference and signed authority decision digest in immutable decision envelope; independent evidence and identity verification",
+      "closure": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING"
+    }
+  ],
+  "revision_protocol": {
+    "allowed_origins": [
+      "INCOMPLETE",
+      "REVISE_REQUESTED"
+    ],
+    "new_submission_state": "RECEIVED_UNVERIFIED",
+    "requirements": [
+      "new_submission_id",
+      "parent_submission_id",
+      "revision_number_incremented",
+      "new_artifact_digest",
+      "new_submitted_at",
+      "prior_record_immutable",
+      "reverify_source_evidence_and_identity"
+    ],
+    "forbidden": [
+      "overwrite_original_submission",
+      "inherit_approved_status",
+      "reuse_previous_verification_as_current"
+    ]
+  },
+  "service_identity": {
+    "principal": "SERVICE_INTAKE",
+    "permissions": [
+      "create_new_submission_with_idempotency_key",
+      "append_intake_receipt"
+    ],
+    "denied": [
+      "approve_review",
+      "verify_reviewer_identity",
+      "verify_evidence",
+      "publish_content",
+      "read_all_submissions",
+      "change_freeze_gate"
+    ],
+    "authentication": "Institutionally approved short-lived workload identity; implementation pending"
+  },
+  "decision_envelope": {
+    "required": [
+      "submission_id",
+      "parent_submission_id_if_revision",
+      "baseline_source_version",
+      "canonical_source_sha256",
+      "review_payload_sha256",
+      "attestation_sha256",
+      "reviewer_identity_reference_private",
+      "evidence_verification_record",
+      "identity_verification_record",
+      "approver_identity_reference_private",
+      "signed_decision_sha256",
+      "decision_timestamp",
+      "audit_event_chain_reference"
+    ],
+    "validation": [
+      "SHA-256 over canonical exact bytes with documented encoding",
+      "Reviewer and approver distinct",
+      "Signed decision binds the exact submitted revision and source snapshot",
+      "Independent verification precedes decision",
+      "Do not expose private identity mappings publicly"
+    ]
+  },
+  "security_verification_matrix": [
+    {
+      "id": "AC01",
+      "test": "Unauthenticated read/write requests rejected",
+      "evidence": "HTTP authorization negative-test report",
+      "owner_role": "SYSTEM_ADMIN",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC02",
+      "test": "Cross-user and cross-role access rejected",
+      "evidence": "RBAC integration-test log",
+      "owner_role": "SYSTEM_ADMIN",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC03",
+      "test": "Self-approval and cross-role bypass rejected",
+      "evidence": "Separation-of-duties test log",
+      "owner_role": "ACADEMIC_APPROVER",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC04",
+      "test": "Modified source/review/signature digest rejected",
+      "evidence": "Artifact tampering test report",
+      "owner_role": "EVIDENCE_VERIFIER",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC05",
+      "test": "Replay and duplicate idempotency keys do not create duplicate decisions",
+      "evidence": "Replay test log",
+      "owner_role": "SYSTEM_ADMIN",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC06",
+      "test": "Public repository/Pages/CI logs contain no personal review data",
+      "evidence": "Privacy leakage scan report",
+      "owner_role": "SYSTEM_ADMIN",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC07",
+      "test": "Revoked access blocked and backup restore preserves audit chain",
+      "evidence": "Revocation and recovery exercise",
+      "owner_role": "SYSTEM_ADMIN",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC08",
+      "test": "CI and synthetic review cannot approve or freeze",
+      "evidence": "Fail-closed synthetic test report",
+      "owner_role": "ACADEMIC_APPROVER",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC09",
+      "test": "Audit event tampering detected",
+      "evidence": "Audit-chain integrity test",
+      "owner_role": "EVIDENCE_VERIFIER",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    },
+    {
+      "id": "AC10",
+      "test": "Institutional technical and academic owners independently authorize readiness",
+      "evidence": "Restricted signed readiness records",
+      "owner_role": "INSTITUTIONAL_AUTHORITY",
+      "implementation": "NOT_IMPLEMENTED",
+      "test_result": "NOT_RUN",
+      "evidence_reference": null,
+      "independent_verifier": null
+    }
+  ],
+  "owner_register": {
+    "technical_owner": null,
+    "academic_owner": null,
+    "data_custodian": null,
+    "security_approver": null,
+    "reviewer_roster_approver": null,
+    "appointments_verified": false
+  },
+  "gates": {
+    "design_specification": "UPDATED",
+    "implementation": "NOT_READY",
+    "security_tests": "NOT_RUN",
+    "institutional_approval": "PENDING",
+    "real_review_intake": "BLOCKED",
+    "academic_freeze": "DO_NOT_FREEZE"
+  }
+}
