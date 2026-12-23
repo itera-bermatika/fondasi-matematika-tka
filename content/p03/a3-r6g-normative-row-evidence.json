@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "stage": "P03-A3-R6Q",
+  "version": "0.9.0",
+  "stage": "P03-A3-R6R",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -760,7 +760,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -787,6 +787,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "jenis dan sifat bilangan",
+          "empat operasi dan sifat-sifatnya"
+        ],
+        "source_limitations_or_notes": "Bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -799,7 +822,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -820,6 +843,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "sistem persamaan linear multivariabel",
+          "sistem pertidaksamaan linear multivariabel",
+          "program linear"
+        ],
+        "source_limitations_or_notes": "Maksimum tiga variabel",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -832,7 +878,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -853,6 +899,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional",
+          "invers fungsi dan representasi",
+          "komposisi fungsi dan representasi"
+        ],
+        "source_limitations_or_notes": "Identifikasi secara analitis dan grafis",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -865,7 +934,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -886,6 +955,28 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "barisan dan deret aritmetika",
+          "barisan dan deret geometri"
+        ],
+        "source_limitations_or_notes": "Aplikasi pertumbuhan, peluruhan, bunga tunggal dan majemuk",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -898,7 +989,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -922,6 +1013,30 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "hubungan dua sudut, dua garis, dua bidang",
+          "hubungan objek geometri datar dan ruang",
+          "kesebangunan atau kekongruenan bangun datar",
+          "Pythagoras"
+        ],
+        "source_limitations_or_notes": "Bangun datar segitiga, segiempat, lingkaran dan gabungan segitiga-lingkaran; bangun ruang beraturan bersisi datar dan lengkung",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -934,7 +1049,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -955,6 +1070,27 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "translasi, refleksi, rotasi, dilatasi dan komposisinya dari titik"
+        ],
+        "source_limitations_or_notes": "Objek yang ditransformasi adalah titik; komposisi termasuk",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -967,7 +1103,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -988,6 +1124,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "keliling dan luas bangun datar",
+          "volume dan luas permukaan bangun ruang",
+          "jarak dua objek geometri"
+        ],
+        "source_limitations_or_notes": "Jarak dua titik, dua garis, dua bidang, titik-garis, titik-bidang (catatan tabel halaman 16)",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1000,7 +1159,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1021,6 +1180,27 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "sinus, kosinus, tangen, kotangen, sekan, kosekan"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1033,7 +1213,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1054,6 +1234,30 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17,
+          18
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "diagram batang, garis, lingkaran, grafik, tabel dan bentuk visual",
+          "pemusatan dan penyebaran data tunggal dan kelompok",
+          "aturan pencacahan: penjumlahan, perkalian, permutasi, kombinasi"
+        ],
+        "source_limitations_or_notes": "Aturan pencacahan berada di sub-elemen Data, bukan Peluang",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1066,7 +1270,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1087,6 +1291,28 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          18
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "peluang kejadian tunggal",
+          "peluang kejadian majemuk"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1412,6 +1638,14 @@
     "cumulative_source_content_checked": 14,
     "remaining_source_rows": 17,
     "independent_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "r6r_summary": {
+    "sma_wajib_rows_content_checked": 10,
+    "editorial_scope_corrections": 0,
+    "cumulative_source_content_checked": 24,
+    "remaining_source_rows": 7,
+    "academic_signoff": 0,
     "decision": "DO_NOT_FREEZE"
   }
 }
