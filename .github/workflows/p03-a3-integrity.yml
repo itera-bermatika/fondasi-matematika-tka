@@ -11,6 +11,7 @@ on:
       - 'scripts/check_p03_a3_review_forms.py'
       - 'scripts/check_p03_a3_review_intake_design.py'
       - 'scripts/check_p03_a3_review_e2e_synthetic.py'
+      - 'scripts/check_p03_a3_review_architecture.py'
       - '.github/workflows/p03-a3-integrity.yml'
   pull_request:
     paths:
@@ -20,6 +21,7 @@ on:
       - 'scripts/check_p03_a3_review_forms.py'
       - 'scripts/check_p03_a3_review_intake_design.py'
       - 'scripts/check_p03_a3_review_e2e_synthetic.py'
+      - 'scripts/check_p03_a3_review_architecture.py'
       - '.github/workflows/p03-a3-integrity.yml'
   workflow_dispatch:
 
@@ -47,3 +49,5 @@ jobs:
         run: python scripts/check_p03_a3_review_intake_design.py
       - name: Run synthetic academic review end-to-end scenario
         run: python scripts/check_p03_a3_review_e2e_synthetic.py
+      - name: Validate private review architecture acceptance contract
+        run: python scripts/check_p03_a3_review_architecture.py
