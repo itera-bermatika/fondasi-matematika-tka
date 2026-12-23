@@ -25,15 +25,16 @@ Pertanyaan refleksi: Apakah jumlah petak harus sama agar dua pecahan senilai? Je
 ### 4. Latihan mandiri — L2
 Satu persegi panjang dibagi menjadi **12 petak sama luas**, disusun dalam 3 baris dan 4 kolom. Sebanyak **9 petak diarsir** dan sisanya tidak.
 
-1. Tuliskan pecahan yang menyatakan bagian diarsir.
-2. Sederhanakan pecahan tersebut.
-3. Jelaskan faktor apa yang kamu gunakan untuk menyederhanakan pecahan.
-4. Mengapa pembilang dan penyebut harus dibagi dengan bilangan yang sama?
+1. Sebutkan dengan kata-kata jumlah petak diarsir dan jumlah seluruh petak.
+2. Tuliskan pecahan yang menyatakan bagian diarsir.
+3. Sederhanakan pecahan tersebut.
+4. Jelaskan faktor apa yang kamu gunakan untuk menyederhanakan pecahan.
+5. Mengapa pembilang dan penyebut harus dibagi dengan bilangan yang sama?
 
 **Alternatif nonvisual:** Baris 1: B B B B; baris 2: B B B B; baris 3: B K K K. B = diarsir, K = tidak diarsir. Informasi nonvisual harus setara dengan informasi visual; jangan hilangkan jumlah petak yang merupakan data soal.
 
 ### 5. Latihan transfer — SD-T1
-Satu persegi panjang dibagi menjadi 10 petak sama luas. Sebanyak 4 petak diarsir. Tuliskan pecahan bagian yang diarsir, lalu sederhanakan. Jelaskan alasan penyederhanaanmu.
+Satu persegi panjang dibagi menjadi 10 petak sama luas. Sebanyak 4 petak diarsir. Sebutkan banyak petak diarsir dan jumlah seluruh petak dengan kata-kata. Tuliskan pecahan bagian yang diarsir, lalu sederhanakan. Jelaskan alasan penyederhanaanmu.
 
 ## Unit SMP — Persamaan linear satu variabel
 
@@ -53,7 +54,7 @@ Selesaikan `2x + 6 = 14`.
 **Waspada miskonsepsi:** ungkapan 'pindah ruas' bukan alasan matematis. Jelaskan operasi yang benar-benar dilakukan pada **kedua ruas**.
 
 ### 3. Pertanyaan penalaran — SMP-P1
-Mengapa pada langkah pertama kita mengurangi kedua ruas dengan 6, bukan hanya ruas kiri? Jelaskan apa yang dapat terjadi bila operasi hanya dilakukan pada satu ruas.
+Mengapa pada langkah pertama kita mengurangi kedua ruas dengan 6, bukan hanya ruas kiri? Jelaskan apa yang dapat terjadi bila operasi hanya dilakukan pada satu ruas. Seorang siswa menulis `2x + 6 = 14`, lalu langsung `2x = 14`. Identifikasi kesalahan dan jelaskan perbaikannya berdasarkan prinsip kesetaraan.
 
 ### 4. Latihan mandiri — SMP-L1
 Selesaikan `3x + 5 = 20`. Tunjukkan operasi pada kedua ruas di setiap langkah dan periksa hasilmu dengan substitusi.
