@@ -129,15 +129,16 @@ $('vertexDot').setAttribute('visibility',vertexVisible?'visible':'hidden');if(ve
 $('svgdesc').textContent='Fungsi '+$('formula').textContent+'. Domain '+$('domainText').textContent+'. Sumbu simetri x = '+fmt(vX)+'. Puncak ('+fmt(vX)+', '+fmt(vY)+'). '+(mode==='real'?'Kurva parabola.':'Grafik hanya lima titik diskret.')+' Tabel nilai tersedia setelah grafik.';
 $('announcer').textContent='Grafik diperbarui. '+$('symText').textContent+', titik puncak '+$('vertexText').textContent+', range '+$('rangeText').textContent+'.';
 }
-const guideSteps=[
+const learningUnits={id:'SMA-FK-QUADRATIC-01',level:'SMA',topic:'fungsi-kuadrat',units:[
 {title:'Pengaruh koefisien a',prompt:'Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.',hint:'Bandingkan bentuk parabola saat a positif dan negatif. Perhatikan apakah titik puncak menjadi nilai terkecil atau terbesar.'},
 {title:'Sumbu simetri dan koefisien b',prompt:'Pertahankan a dan c, kemudian ubah b. Apa yang terjadi pada posisi sumbu simetri? Gunakan nilai yang terlihat untuk menjelaskan dugaanmu.',hint:'Amati nilai x pada sumbu simetri untuk dua pilihan b. Cari hubungan antara a, b, dan posisi garis simetri.'},
 {title:'Domain, kodomain, dan range',prompt:'Bandingkan domain real dengan lima masukan diskret. Apakah bentuk grafik dan range selalu sama dengan kodomain? Jelaskan menggunakan bukti dari tabel.',hint:'Saat domain hanya lima nilai, berapa banyak titik pada grafik? Bandingkan himpunan output yang muncul dengan kodomain ℝ yang dideklarasikan.'}
-];
-let guideIndex=0;const guideNotes=['','',''];
-const guideFeedbackNotes=['','',''];
-const guideDiagnosisNotes=['','',''];
-const guideAttempts=[0,0,0];
+ ]};
+const guideSteps=learningUnits.units;
+let guideIndex=0;const guideNotes=learningUnits.units.map(()=> '');
+const guideFeedbackNotes=learningUnits.units.map(()=> '');
+const guideDiagnosisNotes=learningUnits.units.map(()=> '');
+const guideAttempts=learningUnits.units.map(()=>0);
 function guideRender(){
 const step=guideSteps[guideIndex];$('guideProgress').textContent='Langkah '+(guideIndex+1)+' dari '+guideSteps.length;
 $('guideTitle').textContent=step.title;$('guidePrompt').textContent=step.prompt;
@@ -233,7 +234,8 @@ const formativePrompts=[
 'Pertahankan a dan c; bandingkan dua nilai b. Apa yang dapat disimpulkan tentang posisi sumbu simetri?',
 'Gunakan domain {0,1,2,3,4} dan kodomain ℝ. Apakah range selalu sama dengan kodomain? Buktikan dengan tabel.'
 ];
-const formativeNotes=Array.from({length:3},()=>({claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]}));
+if(guideSteps.length!==formativePrompts.length)throw new Error('Learning unit alignment failed');
+const formativeNotes=Array.from({length:formativePrompts.length},()=>({claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]}));
 const rubricIds=['rubricClaim','rubricEvidence','rubricLogic','rubricRevision'];
 let formativeIndex=0;
 const formativeFields=[['formativeClaim','claim'],['formativeEvidence','evidence'],['formativeRevision','revision']];
