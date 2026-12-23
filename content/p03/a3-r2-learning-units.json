@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "stage": "P03-A3-R6I",
+  "version": "0.5.0",
+  "stage": "P03-A3-R6J",
   "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
   "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
   "source_distinction": {
@@ -140,7 +140,7 @@
       "subelement_id": "smp-s01",
       "title": "Bilangan Real",
       "learning_objective_draft": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
-      "content_scope_draft": "Jenis, sifat dan operasi bilangan real; perbandingan senilai/berbalik nilai; bilangan berpangkat bulat, bentuk akar dan notasi ilmiah sesuai tabel SMP.",
+      "content_scope_draft": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
       "sequence_within_level": 5,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -450,7 +450,7 @@
       "subelement_id": "sma_wajib-s01",
       "title": "Bilangan Real",
       "learning_objective_draft": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
-      "content_scope_draft": "Jenis dan sifat bilangan real; operasi bilangan beserta sifat komutatif, asosiatif, distributif. Termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "content_scope_draft": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
       "sequence_within_level": 15,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -822,7 +822,7 @@
       "subelement_id": "sma_lanjut-s03",
       "title": "Fungsi",
       "learning_objective_draft": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
-      "content_scope_draft": "Domain, kodomain, range, grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri; polinom derajat maksimum 4; basis eksponensial bilangan asli.",
+      "content_scope_draft": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
       "sequence_within_level": 27,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -946,7 +946,7 @@
       "subelement_id": "sma_lanjut-s07",
       "title": "Limit",
       "learning_objective_draft": "Menggunakan konsep limit dalam penyelesaian masalah.",
-      "content_scope_draft": "Limit fungsi aljabar dan trigonometri yang dapat diselesaikan tanpa Teorema L’Hôpital.",
+      "content_scope_draft": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
       "sequence_within_level": 31,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
