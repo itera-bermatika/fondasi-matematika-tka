@@ -30,11 +30,19 @@
 
 Setiap poin memerlukan **bukti jawaban berbeda**. Jika satu bukti hanya memenuhi satu kriteria, jangan memberikan skor ganda. Kriteria ini adalah rancangan internal dan masih menunggu validasi ahli.
 
-**SMP L1 / SMP T1 (total 4 poin):**
-- 1 poin: menuliskan persamaan awal yang tepat.
-- 1 poin: melakukan operasi yang sama dan sah pada kedua ruas.
-- 1 poin: memperoleh solusi benar.
-- 1 poin: memverifikasi dengan substitusi.
+**SMP L1 (total 4 poin; persamaan sudah diberikan dalam soal):**
+- 1 poin: menunjukkan operasi pengurangan yang sama dan sah pada **kedua ruas**, bukan sekadar menyalin persamaan awal.
+- 1 poin: menunjukkan operasi pembagian yang sama dan sah pada **kedua ruas** dengan pembagi bukan nol.
+- 1 poin: memperoleh nilai variabel yang memenuhi persamaan.
+- 1 poin: memverifikasi nilai tersebut melalui substitusi pada **persamaan awal**.
+
+**SMP T1 (total 4 poin; persamaan harus dimodelkan dari cerita):**
+- 1 poin: mendefinisikan variabel dan membentuk persamaan awal yang sesuai dengan cerita.
+- 1 poin: menunjukkan operasi yang sama dan sah pada kedua ruas dalam penyelesaian.
+- 1 poin: memperoleh nilai variabel yang memenuhi model.
+- 1 poin: memverifikasi melalui substitusi pada model dan menafsirkan hasil dalam konteks cerita.
+
+**Aturan penskoran SMP:** tiap poin menilai bukti yang berbeda; menyalin persamaan yang sudah diberikan pada L1 tidak menghasilkan poin. Rubrik ini adalah rancangan internal yang masih memerlukan penelaahan ahli.
 
 **Catatan keamanan konten:** rubrik umum ini tidak mencantumkan kunci numerik latihan. Jika repositori publik, kunci lengkap harus berada di penyimpanan privat guru; memisahkan ke berkas lain dalam repo publik **tidak cukup** untuk mencegah bocoran.
 
