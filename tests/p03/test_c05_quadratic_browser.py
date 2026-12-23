@@ -49,6 +49,16 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertEqual(self.page.locator("#samples circle").count(), 5)
         self.assertEqual(self.page.locator("#codomainText").inner_text(), "ℝ")
 
+    def test_discrete_extrema_not_confused_with_continuous_vertex(self):
+        self.page.locator("#a").evaluate("(el)=>{el.value='1';el.dispatchEvent(new Event('input',{bubbles:true}))}")
+        self.page.locator("#b").evaluate("(el)=>{el.value='-5';el.dispatchEvent(new Event('input',{bubbles:true}))}")
+        self.page.locator("#c").evaluate("(el)=>{el.value='3';el.dispatchEvent(new Event('input',{bubbles:true}))}")
+        self.page.locator("#domain").select_option("sample")
+        self.assertIn("perpanjangan pada ℝ", self.page.locator("#vertexText").inner_text())
+        self.assertIn("minimum = −3", self.page.locator("#openingText").inner_text())
+        self.assertIn("maksimum = 3", self.page.locator("#openingText").inner_text())
+        self.assertEqual(self.page.locator("#rangeText").inner_text(), "{−3, −1, 3}")
+
     def test_zero_a_is_rejected(self):
         self.page.locator("#a").evaluate("(el)=>{el.value='0';el.dispatchEvent(new Event('input',{bubbles:true}))}")
         self.assertNotEqual(self.page.locator("#a").input_value(), "0")
