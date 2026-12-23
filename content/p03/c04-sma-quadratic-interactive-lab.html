@@ -135,6 +135,10 @@ const learningUnits={id:'SMA-FK-QUADRATIC-01',level:'SMA',topic:'fungsi-kuadrat'
 {title:'Domain, kodomain, dan range',prompt:'Bandingkan domain real dengan lima masukan diskret. Apakah bentuk grafik dan range selalu sama dengan kodomain? Jelaskan menggunakan bukti dari tabel.',hint:'Saat domain hanya lima nilai, berapa banyak titik pada grafik? Bandingkan himpunan output yang muncul dengan kodomain ℝ yang dideklarasikan.'}
  ]};
 const guideSteps=learningUnits.units;
+document.documentElement.dataset.learningUnit=learningUnits.id;
+document.documentElement.dataset.learningLevel=learningUnits.level;
+document.documentElement.dataset.learningTopic=learningUnits.topic;
+document.documentElement.dataset.learningSteps=String(guideSteps.length);
 let guideIndex=0;const guideNotes=learningUnits.units.map(()=> '');
 const guideFeedbackNotes=learningUnits.units.map(()=> '');
 const guideDiagnosisNotes=learningUnits.units.map(()=> '');
@@ -235,6 +239,7 @@ const formativePrompts=[
 'Gunakan domain {0,1,2,3,4} dan kodomain ℝ. Apakah range selalu sama dengan kodomain? Buktikan dengan tabel.'
 ];
 if(guideSteps.length!==formativePrompts.length)throw new Error('Learning unit alignment failed');
+document.documentElement.dataset.formativeSteps=String(formativePrompts.length);
 const formativeNotes=Array.from({length:formativePrompts.length},()=>({claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]}));
 const rubricIds=['rubricClaim','rubricEvidence','rubricLogic','rubricRevision'];
 let formativeIndex=0;
