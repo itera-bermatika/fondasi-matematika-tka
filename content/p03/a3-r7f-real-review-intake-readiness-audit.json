@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7F",
+  "scope": "CI verification and real-review intake readiness assessment",
+  "audited_commit": "02c171aa5619291d72bb44ff9fcaa91b097f31ae",
+  "ci": {
+    "workflow": "P03-A3 academic data integrity",
+    "push": {
+      "run_id": 51247089778,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "run_id": 51247098316,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "qualification": "TECHNICAL_CI_PASS",
+    "limitation": "Successful workflow exit; individual assertion logs not separately examined"
+  },
+  "controls": [
+    {
+      "id": "SEC-01",
+      "name": "Reviewer authentication",
+      "state": "NOT_IMPLEMENTED",
+      "requirement": "Authenticate real independent reviewers through approved identity provider; bind signed evidence to identity"
+    },
+    {
+      "id": "SEC-02",
+      "name": "Private evidence storage",
+      "state": "NOT_IMPLEMENTED",
+      "requirement": "Restricted encrypted storage, retention and deletion rules; no personal data in public repository"
+    },
+    {
+      "id": "SEC-03",
+      "name": "Role-based authorization",
+      "state": "DESIGN_ONLY",
+      "requirement": "Enforce reviewer/verifier/approver separation on server, deny by default"
+    },
+    {
+      "id": "SEC-04",
+      "name": "Tamper-evident audit",
+      "state": "DESIGN_ONLY",
+      "requirement": "Immutable append-only event history, versioned source digest, secure clock"
+    },
+    {
+      "id": "SEC-05",
+      "name": "Submission API and persistence",
+      "state": "NOT_IMPLEMENTED",
+      "requirement": "Authenticated intake, idempotency, schema validation, atomic persistence and error recovery"
+    },
+    {
+      "id": "SEC-06",
+      "name": "Decision and publication gates",
+      "state": "DESIGN_ONLY",
+      "requirement": "Explicit authority approval, independent publication authorization, no automatic freeze"
+    },
+    {
+      "id": "SEC-07",
+      "name": "Threat modeling and security tests",
+      "state": "NOT_PERFORMED",
+      "requirement": "Abuse cases, replay, privilege escalation, forged attestations, leakage, unauthorized access"
+    },
+    {
+      "id": "SEC-08",
+      "name": "Operational ownership and reviewer onboarding",
+      "state": "NOT_ESTABLISHED",
+      "requirement": "Designate accountable owner, authorized reviewers, verifier and academic approver"
+    }
+  ],
+  "ready_for_real_review_intake": false,
+  "reason": "Synthetic test and successful CI do not establish secure production intake, identity authentication or evidence custody",
+  "academic_gate": {
+    "normative_independent_signoffs": 0,
+    "prerequisite_independent_signoffs": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "recommended_next": "R7G — define deployment and access-control architecture, owner approval and security acceptance criteria; do not accept real signed reviews before controls implemented"
+}
