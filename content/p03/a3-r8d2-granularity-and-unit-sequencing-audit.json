@@ -1,0 +1,1002 @@
+{
+  "version": "0.2.0-proposal",
+  "stage": "P03-A3-R8D2",
+  "title": "Granularity and instructional ordering audit for TKA learning units",
+  "source": "content/p03/a3-r8d-draft-learning-unit-structure.json",
+  "method": "Reassess fixed two-unit decomposition against editorial scope and separability of mathematical skills; proposed ordering is pedagogical, not a regulation-mandated sequence.",
+  "summary": {
+    "subelements": 31,
+    "old_units": 62,
+    "proposed_units": 86,
+    "change": 24,
+    "by_level": {
+      "SD": 13,
+      "SMP": 26,
+      "SMA_WAJIB": 28,
+      "SMA_LANJUT": 19
+    },
+    "units_validated": 0,
+    "diagnostics_authored": 0
+  },
+  "subelement_unit_plans": [
+    {
+      "subelement_id": "sd-s01",
+      "old_count": 2,
+      "proposed_count": 4,
+      "units": [
+        {
+          "provisional_unit_id": "sd-s01-v2-u01",
+          "sequence": 1,
+          "title": "Representasi pecahan senilai dan bentuk desimal/persen",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan representasi pecahan senilai dan bentuk desimal/persen dalam batasan sub-elemen sd-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang representasi pecahan senilai dan bentuk desimal/persen dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s01-v2-u02",
+          "sequence": 2,
+          "title": "Membandingkan dan mengurutkan pecahan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan membandingkan dan mengurutkan pecahan dalam batasan sub-elemen sd-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang membandingkan dan mengurutkan pecahan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s01-v2-u03",
+          "sequence": 3,
+          "title": "Operasi bilangan cacah dan pecahan sesuai batasan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan operasi bilangan cacah dan pecahan sesuai batasan dalam batasan sub-elemen sd-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang operasi bilangan cacah dan pecahan sesuai batasan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s01-v2-u04",
+          "sequence": 4,
+          "title": "Faktor, kelipatan, KPK dan FPB",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan faktor, kelipatan, kpk dan fpb dalam batasan sub-elemen sd-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang faktor, kelipatan, kpk dan fpb dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sd-s02",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sd-s02-v2-u01",
+          "sequence": 1,
+          "title": "Bangun datar: segitiga, segiempat dan segibanyak",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan bangun datar: segitiga, segiempat dan segibanyak dalam batasan sub-elemen sd-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang bangun datar: segitiga, segiempat dan segibanyak dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s02-v2-u02",
+          "sequence": 2,
+          "title": "Kubus, balok, gabungan dan tampak objek",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan kubus, balok, gabungan dan tampak objek dalam batasan sub-elemen sd-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang kubus, balok, gabungan dan tampak objek dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sd-s03",
+      "old_count": 2,
+      "proposed_count": 5,
+      "units": [
+        {
+          "provisional_unit_id": "sd-s03-v2-u01",
+          "sequence": 1,
+          "title": "Satuan baku panjang, berat dan volume",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan satuan baku panjang, berat dan volume dalam batasan sub-elemen sd-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang satuan baku panjang, berat dan volume dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s03-v2-u02",
+          "sequence": 2,
+          "title": "Waktu, konversi dan kecepatan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan waktu, konversi dan kecepatan dalam batasan sub-elemen sd-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang waktu, konversi dan kecepatan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s03-v2-u03",
+          "sequence": 3,
+          "title": "Keliling dan luas bangun datar",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan keliling dan luas bangun datar dalam batasan sub-elemen sd-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang keliling dan luas bangun datar dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s03-v2-u04",
+          "sequence": 4,
+          "title": "Volume kubus, balok dan gabungannya",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan volume kubus, balok dan gabungannya dalam batasan sub-elemen sd-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang volume kubus, balok dan gabungannya dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s03-v2-u05",
+          "sequence": 5,
+          "title": "Sudut dan penaksiran ukuran",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sudut dan penaksiran ukuran dalam batasan sub-elemen sd-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sudut dan penaksiran ukuran dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sd-s04",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sd-s04-v2-u01",
+          "sequence": 1,
+          "title": "Penyajian data: gambar, piktogram, diagram batang dan tabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan penyajian data: gambar, piktogram, diagram batang dan tabel dalam batasan sub-elemen sd-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang penyajian data: gambar, piktogram, diagram batang dan tabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sd-s04-v2-u02",
+          "sequence": 2,
+          "title": "Membaca dan menggunakan data",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan membaca dan menggunakan data dalam batasan sub-elemen sd-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang membaca dan menggunakan data dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s01",
+      "old_count": 2,
+      "proposed_count": 4,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s01-v2-u01",
+          "sequence": 1,
+          "title": "Jenis, sifat dan operasi bilangan real",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan jenis, sifat dan operasi bilangan real dalam batasan sub-elemen smp-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang jenis, sifat dan operasi bilangan real dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s01-v2-u02",
+          "sequence": 2,
+          "title": "Pangkat, bentuk akar dan notasi ilmiah",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pangkat, bentuk akar dan notasi ilmiah dalam batasan sub-elemen smp-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pangkat, bentuk akar dan notasi ilmiah dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s01-v2-u03",
+          "sequence": 3,
+          "title": "Faktorisasi prima dan estimasi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan faktorisasi prima dan estimasi dalam batasan sub-elemen smp-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang faktorisasi prima dan estimasi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s01-v2-u04",
+          "sequence": 4,
+          "title": "Rasio, skala, proporsi dan laju perubahan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan rasio, skala, proporsi dan laju perubahan dalam batasan sub-elemen smp-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang rasio, skala, proporsi dan laju perubahan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "smp-s02",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s02-v2-u01",
+          "sequence": 1,
+          "title": "Persamaan linear satu variabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan persamaan linear satu variabel dalam batasan sub-elemen smp-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang persamaan linear satu variabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s02-v2-u02",
+          "sequence": 2,
+          "title": "Pertidaksamaan linear satu variabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pertidaksamaan linear satu variabel dalam batasan sub-elemen smp-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pertidaksamaan linear satu variabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s02-v2-u03",
+          "sequence": 3,
+          "title": "Sistem persamaan linear dua variabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sistem persamaan linear dua variabel dalam batasan sub-elemen smp-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sistem persamaan linear dua variabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "smp-s03",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s03-v2-u01",
+          "sequence": 1,
+          "title": "Bentuk aljabar dan suku",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan bentuk aljabar dan suku dalam batasan sub-elemen smp-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang bentuk aljabar dan suku dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s03-v2-u02",
+          "sequence": 2,
+          "title": "Sifat operasi dan manipulasi aljabar",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sifat operasi dan manipulasi aljabar dalam batasan sub-elemen smp-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sifat operasi dan manipulasi aljabar dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s04",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s04-v2-u01",
+          "sequence": 1,
+          "title": "Relasi, domain, kodomain dan range",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan relasi, domain, kodomain dan range dalam batasan sub-elemen smp-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang relasi, domain, kodomain dan range dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s04-v2-u02",
+          "sequence": 2,
+          "title": "Penyajian fungsi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan penyajian fungsi dalam batasan sub-elemen smp-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang penyajian fungsi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s05",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s05-v2-u01",
+          "sequence": 1,
+          "title": "Barisan bilangan berhingga",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan barisan bilangan berhingga dalam batasan sub-elemen smp-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang barisan bilangan berhingga dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s05-v2-u02",
+          "sequence": 2,
+          "title": "Deret bilangan berhingga",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan deret bilangan berhingga dalam batasan sub-elemen smp-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang deret bilangan berhingga dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s06",
+      "old_count": 2,
+      "proposed_count": 4,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s06-v2-u01",
+          "sequence": 1,
+          "title": "Sudut dan hubungan garis",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sudut dan hubungan garis dalam batasan sub-elemen smp-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sudut dan hubungan garis dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s06-v2-u02",
+          "sequence": 2,
+          "title": "Pythagoras",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pythagoras dalam batasan sub-elemen smp-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pythagoras dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s06-v2-u03",
+          "sequence": 3,
+          "title": "Kekongruenan dan kesebangunan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan kekongruenan dan kesebangunan dalam batasan sub-elemen smp-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang kekongruenan dan kesebangunan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s06-v2-u04",
+          "sequence": 4,
+          "title": "Jaring-jaring bangun ruang",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan jaring-jaring bangun ruang dalam batasan sub-elemen smp-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang jaring-jaring bangun ruang dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "smp-s07",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s07-v2-u01",
+          "sequence": 1,
+          "title": "Translasi dan refleksi tunggal",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan translasi dan refleksi tunggal dalam batasan sub-elemen smp-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang translasi dan refleksi tunggal dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s07-v2-u02",
+          "sequence": 2,
+          "title": "Rotasi dan dilatasi tunggal",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan rotasi dan dilatasi tunggal dalam batasan sub-elemen smp-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang rotasi dan dilatasi tunggal dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s08",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s08-v2-u01",
+          "sequence": 1,
+          "title": "Keliling dan luas bangun datar",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan keliling dan luas bangun datar dalam batasan sub-elemen smp-s08.",
+          "diagnostic_target": "Periksa pemahaman awal tentang keliling dan luas bangun datar dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s08-v2-u02",
+          "sequence": 2,
+          "title": "Volume prisma, limas dan bola",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan volume prisma, limas dan bola dalam batasan sub-elemen smp-s08.",
+          "diagnostic_target": "Periksa pemahaman awal tentang volume prisma, limas dan bola dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "smp-s09",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s09-v2-u01",
+          "sequence": 1,
+          "title": "Pertanyaan, pengumpulan dan penyajian data",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pertanyaan, pengumpulan dan penyajian data dalam batasan sub-elemen smp-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pertanyaan, pengumpulan dan penyajian data dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s09-v2-u02",
+          "sequence": 2,
+          "title": "Mean, median, modus dan jangkauan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan mean, median, modus dan jangkauan dalam batasan sub-elemen smp-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang mean, median, modus dan jangkauan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s09-v2-u03",
+          "sequence": 3,
+          "title": "Perbandingan ukuran statistik dan interpretasi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan perbandingan ukuran statistik dan interpretasi dalam batasan sub-elemen smp-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang perbandingan ukuran statistik dan interpretasi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "smp-s10",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "smp-s10-v2-u01",
+          "sequence": 1,
+          "title": "Peluang kejadian tunggal",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan peluang kejadian tunggal dalam batasan sub-elemen smp-s10.",
+          "diagnostic_target": "Periksa pemahaman awal tentang peluang kejadian tunggal dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "smp-s10-v2-u02",
+          "sequence": 2,
+          "title": "Frekuensi relatif",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan frekuensi relatif dalam batasan sub-elemen smp-s10.",
+          "diagnostic_target": "Periksa pemahaman awal tentang frekuensi relatif dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_wajib-s01",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s01-v2-u01",
+          "sequence": 1,
+          "title": "Jenis dan sifat bilangan real",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan jenis dan sifat bilangan real dalam batasan sub-elemen sma_wajib-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang jenis dan sifat bilangan real dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s01-v2-u02",
+          "sequence": 2,
+          "title": "Operasi dan sifat aritmetika",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan operasi dan sifat aritmetika dalam batasan sub-elemen sma_wajib-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang operasi dan sifat aritmetika dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s01-v2-u03",
+          "sequence": 3,
+          "title": "Pangkat bilangan bulat dan pecahan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pangkat bilangan bulat dan pecahan dalam batasan sub-elemen sma_wajib-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pangkat bilangan bulat dan pecahan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s02",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s02-v2-u01",
+          "sequence": 1,
+          "title": "Sistem persamaan linear multivariabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sistem persamaan linear multivariabel dalam batasan sub-elemen sma_wajib-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sistem persamaan linear multivariabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s02-v2-u02",
+          "sequence": 2,
+          "title": "Sistem pertidaksamaan linear multivariabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sistem pertidaksamaan linear multivariabel dalam batasan sub-elemen sma_wajib-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sistem pertidaksamaan linear multivariabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s02-v2-u03",
+          "sequence": 3,
+          "title": "Program linear hingga tiga variabel",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan program linear hingga tiga variabel dalam batasan sub-elemen sma_wajib-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang program linear hingga tiga variabel dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s03",
+      "old_count": 2,
+      "proposed_count": 4,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s03-v2-u01",
+          "sequence": 1,
+          "title": "Fungsi linear, kuadrat dan rasional",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan fungsi linear, kuadrat dan rasional dalam batasan sub-elemen sma_wajib-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang fungsi linear, kuadrat dan rasional dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s03-v2-u02",
+          "sequence": 2,
+          "title": "Domain, kodomain, range dan representasi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan domain, kodomain, range dan representasi dalam batasan sub-elemen sma_wajib-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang domain, kodomain, range dan representasi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s03-v2-u03",
+          "sequence": 3,
+          "title": "Invers fungsi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan invers fungsi dalam batasan sub-elemen sma_wajib-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang invers fungsi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s03-v2-u04",
+          "sequence": 4,
+          "title": "Komposisi fungsi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan komposisi fungsi dalam batasan sub-elemen sma_wajib-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang komposisi fungsi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s04",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s04-v2-u01",
+          "sequence": 1,
+          "title": "Barisan dan deret aritmetika",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan barisan dan deret aritmetika dalam batasan sub-elemen sma_wajib-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang barisan dan deret aritmetika dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s04-v2-u02",
+          "sequence": 2,
+          "title": "Barisan dan deret geometri",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan barisan dan deret geometri dalam batasan sub-elemen sma_wajib-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang barisan dan deret geometri dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s04-v2-u03",
+          "sequence": 3,
+          "title": "Pertumbuhan, peluruhan dan bunga",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pertumbuhan, peluruhan dan bunga dalam batasan sub-elemen sma_wajib-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pertumbuhan, peluruhan dan bunga dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s05",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s05-v2-u01",
+          "sequence": 1,
+          "title": "Hubungan sudut, garis dan bidang",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan hubungan sudut, garis dan bidang dalam batasan sub-elemen sma_wajib-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang hubungan sudut, garis dan bidang dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s05-v2-u02",
+          "sequence": 2,
+          "title": "Kesebangunan dan kekongruenan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan kesebangunan dan kekongruenan dalam batasan sub-elemen sma_wajib-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang kesebangunan dan kekongruenan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s05-v2-u03",
+          "sequence": 3,
+          "title": "Pythagoras dan bangun sesuai batasan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan pythagoras dan bangun sesuai batasan dalam batasan sub-elemen sma_wajib-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang pythagoras dan bangun sesuai batasan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s06",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s06-v2-u01",
+          "sequence": 1,
+          "title": "Translasi, refleksi, rotasi dan dilatasi titik",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan translasi, refleksi, rotasi dan dilatasi titik dalam batasan sub-elemen sma_wajib-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang translasi, refleksi, rotasi dan dilatasi titik dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s06-v2-u02",
+          "sequence": 2,
+          "title": "Komposisi transformasi titik",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan komposisi transformasi titik dalam batasan sub-elemen sma_wajib-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang komposisi transformasi titik dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_wajib-s07",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s07-v2-u01",
+          "sequence": 1,
+          "title": "Keliling dan luas bangun datar",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan keliling dan luas bangun datar dalam batasan sub-elemen sma_wajib-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang keliling dan luas bangun datar dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s07-v2-u02",
+          "sequence": 2,
+          "title": "Volume dan luas permukaan bangun ruang",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan volume dan luas permukaan bangun ruang dalam batasan sub-elemen sma_wajib-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang volume dan luas permukaan bangun ruang dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s07-v2-u03",
+          "sequence": 3,
+          "title": "Jarak antardua objek geometri",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan jarak antardua objek geometri dalam batasan sub-elemen sma_wajib-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang jarak antardua objek geometri dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s08",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s08-v2-u01",
+          "sequence": 1,
+          "title": "Sinus, kosinus dan tangen",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan sinus, kosinus dan tangen dalam batasan sub-elemen sma_wajib-s08.",
+          "diagnostic_target": "Periksa pemahaman awal tentang sinus, kosinus dan tangen dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s08-v2-u02",
+          "sequence": 2,
+          "title": "Kotangen, sekan dan kosekan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan kotangen, sekan dan kosekan dalam batasan sub-elemen sma_wajib-s08.",
+          "diagnostic_target": "Periksa pemahaman awal tentang kotangen, sekan dan kosekan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_wajib-s09",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s09-v2-u01",
+          "sequence": 1,
+          "title": "Penyajian data",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan penyajian data dalam batasan sub-elemen sma_wajib-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang penyajian data dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s09-v2-u02",
+          "sequence": 2,
+          "title": "Ukuran pemusatan dan penyebaran",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan ukuran pemusatan dan penyebaran dalam batasan sub-elemen sma_wajib-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang ukuran pemusatan dan penyebaran dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s09-v2-u03",
+          "sequence": 3,
+          "title": "Aturan pencacahan",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan aturan pencacahan dalam batasan sub-elemen sma_wajib-s09.",
+          "diagnostic_target": "Periksa pemahaman awal tentang aturan pencacahan dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_wajib-s10",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_wajib-s10-v2-u01",
+          "sequence": 1,
+          "title": "Peluang kejadian tunggal",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan peluang kejadian tunggal dalam batasan sub-elemen sma_wajib-s10.",
+          "diagnostic_target": "Periksa pemahaman awal tentang peluang kejadian tunggal dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_wajib-s10-v2-u02",
+          "sequence": 2,
+          "title": "Peluang kejadian majemuk",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan peluang kejadian majemuk dalam batasan sub-elemen sma_wajib-s10.",
+          "diagnostic_target": "Periksa pemahaman awal tentang peluang kejadian majemuk dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_lanjut-s01",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s01-v2-u01",
+          "sequence": 1,
+          "title": "Operasi matriks berentri real",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan operasi matriks berentri real dalam batasan sub-elemen sma_lanjut-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang operasi matriks berentri real dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s01-v2-u02",
+          "sequence": 2,
+          "title": "Determinan matriks 2×2 dan 3×3",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan determinan matriks 2×2 dan 3×3 dalam batasan sub-elemen sma_lanjut-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang determinan matriks 2×2 dan 3×3 dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s01-v2-u03",
+          "sequence": 3,
+          "title": "Invers matriks 2×2 dan 3×3",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan invers matriks 2×2 dan 3×3 dalam batasan sub-elemen sma_lanjut-s01.",
+          "diagnostic_target": "Periksa pemahaman awal tentang invers matriks 2×2 dan 3×3 dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_lanjut-s02",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s02-v2-u01",
+          "sequence": 1,
+          "title": "Operasi polinomial berderajat paling tinggi empat",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan operasi polinomial berderajat paling tinggi empat dalam batasan sub-elemen sma_lanjut-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang operasi polinomial berderajat paling tinggi empat dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s02-v2-u02",
+          "sequence": 2,
+          "title": "Faktorisasi polinomial",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan faktorisasi polinomial dalam batasan sub-elemen sma_lanjut-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang faktorisasi polinomial dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s02-v2-u03",
+          "sequence": 3,
+          "title": "Teorema sisa dan suku sisa",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan teorema sisa dan suku sisa dalam batasan sub-elemen sma_lanjut-s02.",
+          "diagnostic_target": "Periksa pemahaman awal tentang teorema sisa dan suku sisa dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_lanjut-s03",
+      "old_count": 2,
+      "proposed_count": 4,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s03-v2-u01",
+          "sequence": 1,
+          "title": "Domain, kodomain, range dan grafik fungsi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan domain, kodomain, range dan grafik fungsi dalam batasan sub-elemen sma_lanjut-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang domain, kodomain, range dan grafik fungsi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s03-v2-u02",
+          "sequence": 2,
+          "title": "Fungsi polinomial, rasional dan akar",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan fungsi polinomial, rasional dan akar dalam batasan sub-elemen sma_lanjut-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang fungsi polinomial, rasional dan akar dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s03-v2-u03",
+          "sequence": 3,
+          "title": "Fungsi eksponensial dan logaritma",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan fungsi eksponensial dan logaritma dalam batasan sub-elemen sma_lanjut-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang fungsi eksponensial dan logaritma dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s03-v2-u04",
+          "sequence": 4,
+          "title": "Fungsi mutlak dan trigonometri",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan fungsi mutlak dan trigonometri dalam batasan sub-elemen sma_lanjut-s03.",
+          "diagnostic_target": "Periksa pemahaman awal tentang fungsi mutlak dan trigonometri dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_lanjut-s04",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s04-v2-u01",
+          "sequence": 1,
+          "title": "Vektor pada bidang dan ruang",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan vektor pada bidang dan ruang dalam batasan sub-elemen sma_lanjut-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang vektor pada bidang dan ruang dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s04-v2-u02",
+          "sequence": 2,
+          "title": "Panjang dan operasi vektor",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan panjang dan operasi vektor dalam batasan sub-elemen sma_lanjut-s04.",
+          "diagnostic_target": "Periksa pemahaman awal tentang panjang dan operasi vektor dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_lanjut-s05",
+      "old_count": 2,
+      "proposed_count": 3,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s05-v2-u01",
+          "sequence": 1,
+          "title": "Persamaan lingkaran",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan persamaan lingkaran dalam batasan sub-elemen sma_lanjut-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang persamaan lingkaran dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s05-v2-u02",
+          "sequence": 2,
+          "title": "Persamaan garis singgung lingkaran",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan persamaan garis singgung lingkaran dalam batasan sub-elemen sma_lanjut-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang persamaan garis singgung lingkaran dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s05-v2-u03",
+          "sequence": 3,
+          "title": "Keliling dan luas lingkaran atau bagiannya",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan keliling dan luas lingkaran atau bagiannya dalam batasan sub-elemen sma_lanjut-s05.",
+          "diagnostic_target": "Periksa pemahaman awal tentang keliling dan luas lingkaran atau bagiannya dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Subelemen mencakup beberapa keterampilan berbeda yang lebih mudah didiagnosis secara terpisah."
+    },
+    {
+      "subelement_id": "sma_lanjut-s06",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s06-v2-u01",
+          "sequence": 1,
+          "title": "Transformasi geometri dan komposisinya",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan transformasi geometri dan komposisinya dalam batasan sub-elemen sma_lanjut-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang transformasi geometri dan komposisinya dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s06-v2-u02",
+          "sequence": 2,
+          "title": "Matriks transformasi",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan matriks transformasi dalam batasan sub-elemen sma_lanjut-s06.",
+          "diagnostic_target": "Periksa pemahaman awal tentang matriks transformasi dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    },
+    {
+      "subelement_id": "sma_lanjut-s07",
+      "old_count": 2,
+      "proposed_count": 2,
+      "units": [
+        {
+          "provisional_unit_id": "sma_lanjut-s07-v2-u01",
+          "sequence": 1,
+          "title": "Limit fungsi aljabar tanpa L’Hôpital",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan limit fungsi aljabar tanpa l’hôpital dalam batasan sub-elemen sma_lanjut-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang limit fungsi aljabar tanpa l’hôpital dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        },
+        {
+          "provisional_unit_id": "sma_lanjut-s07-v2-u02",
+          "sequence": 2,
+          "title": "Limit fungsi trigonometri tanpa L’Hôpital",
+          "objective_template": "Mengidentifikasi konsep dan menyelesaikan persoalan limit fungsi trigonometri tanpa l’hôpital dalam batasan sub-elemen sma_lanjut-s07.",
+          "diagnostic_target": "Periksa pemahaman awal tentang limit fungsi trigonometri tanpa l’hôpital dengan satu tugas terukur; soal belum ditulis.",
+          "status": "PROPOSED_NOT_VALIDATED"
+        }
+      ],
+      "reason": "Dua kelompok tujuan cukup terpisah pada tingkat rancangan awal."
+    }
+  ],
+  "important_checks": [
+    {
+      "id": "sd-s01",
+      "issue": "Separate fraction representations, comparison, operations and factor-multiple concepts to avoid conflation."
+    },
+    {
+      "id": "sd-s03",
+      "issue": "Separate measurement units, time/speed, perimeter/area, volume and angles/estimation."
+    },
+    {
+      "id": "smp-s06",
+      "issue": "Separate angles, Pythagoras, congruence/similarity and solid nets."
+    },
+    {
+      "id": "sma_wajib-s03",
+      "issue": "Separate functions, representation, inverse and composition."
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "issue": "Separate function families; preserve polynomial degree and exponential base limits."
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "issue": "Teach circle equation using coordinate distance as a local support concept, not global geometry gate."
+    }
+  ],
+  "transition_policy": {
+    "old_unit_ids_stable": true,
+    "new_unit_ids_provisional": true,
+    "do_not_replace_existing_r8d": true,
+    "unit_edge_mappings_need_reassessment": true,
+    "student_access_locks": 0
+  },
+  "next_steps": [
+    "Review proposed unit splits and scope restrictions",
+    "Develop measurable objectives and concrete example/diagnostic items for a pilot unit",
+    "Only after acceptance map 39 concept links to actual units",
+    "Avoid publishing draft unit labels as approved curriculum"
+  ],
+  "gate": {
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
