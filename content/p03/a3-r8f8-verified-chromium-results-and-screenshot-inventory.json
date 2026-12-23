@@ -1,0 +1,113 @@
+{
+  "stage": "P03-A3-R8F8",
+  "title": "Verified Chromium execution and screenshot evidence inventory",
+  "verified_commit": "89e86e96b1fba5d4b2917618031b0b1e40e7d33f",
+  "workflow_runs": [
+    {
+      "event": "push",
+      "run_id": 51260834278,
+      "job_id": 158342289669,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17633010209,
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51260834278"
+    },
+    {
+      "event": "pull_request",
+      "run_id": 51260843179,
+      "job_id": 158342317239,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17632825523,
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51260843179"
+    }
+  ],
+  "observed_browser_log": {
+    "engine": "Chromium headless via Playwright",
+    "cases": [
+      {
+        "name": "mobile-360",
+        "passed": true,
+        "http_status": 200,
+        "viewport": 360,
+        "horizontal_overflow": false,
+        "clipped": false,
+        "images_loaded": 4,
+        "keyboard_focus": true,
+        "page_errors": 0
+      },
+      {
+        "name": "desktop-1280",
+        "passed": true,
+        "http_status": 200,
+        "viewport": 1280,
+        "horizontal_overflow": false,
+        "clipped": false,
+        "images_loaded": 4,
+        "keyboard_focus": true,
+        "page_errors": 0
+      },
+      {
+        "name": "mobile-360-zoom-200",
+        "passed": true,
+        "http_status": 200,
+        "viewport": 360,
+        "horizontal_overflow": false,
+        "clipped": false,
+        "images_loaded": 4,
+        "keyboard_focus": true,
+        "page_errors": 0
+      }
+    ],
+    "failures": 0
+  },
+  "screenshots": {
+    "artifact_name": "p03-a3-r8f6-chromium-visual",
+    "artifact_zip_bytes": 386298,
+    "upload_confirmed": true,
+    "expected_files": [
+      "mobile-360.png",
+      "desktop-1280.png",
+      "mobile-360-zoom-200.png",
+      "results.json"
+    ],
+    "pixel_level_visual_inspection": "NOT_PERFORMED",
+    "note": "Screenshots confirmed uploaded by CI, but actual image pixels have not been inspected by reviewer."
+  },
+  "finding_disposition": [
+    {
+      "id": "R8F7-RUNNER",
+      "status": "CLOSED",
+      "evidence": "Ubuntu 24.04 rerun push and PR success."
+    },
+    {
+      "id": "R8F8-RESPONSIVE",
+      "status": "AUTOMATED_PASS",
+      "evidence": "All three Chromium test cases passed with zero overflow and four images loaded."
+    },
+    {
+      "id": "R8F8-SCREENSHOT-VISUAL",
+      "status": "OPEN",
+      "evidence": "Artifacts exist but human visual inspection of screenshots is pending."
+    },
+    {
+      "id": "R8F8-ACCESSIBILITY",
+      "status": "OPEN",
+      "evidence": "Keyboard first-link focus tested; screen reader and full keyboard traversal not tested."
+    }
+  ],
+  "decision": {
+    "automated_browser": "PASS",
+    "manual_visual": "PENDING",
+    "independent_academic_review": "PENDING",
+    "student_readability": "PENDING",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Inspect the actual three screenshot images from artifact ZIP for text clipping and legibility.",
+    "Conduct screen reader and full keyboard checks.",
+    "Carry out formative learner tests and independent academic signoff."
+  ]
+}
