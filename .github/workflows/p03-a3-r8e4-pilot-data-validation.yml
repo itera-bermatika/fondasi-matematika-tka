@@ -4,6 +4,7 @@ on:
     paths:
       - 'content/p03/**'
       - 'scripts/validate-p03-a3-r8e3.cjs'
+      - 'scripts/validate-p03-a3-r8f4-svg-accessibility.cjs'
       - '.github/workflows/p03-a3-r8e4-pilot-data-validation.yml'
   push:
     branches:
@@ -29,3 +30,5 @@ jobs:
           node-version: '22'
       - name: Validate data, rubric, assets and SVG metadata
         run: node scripts/validate-p03-a3-r8e3.cjs
+      - name: Validate SVG accessibility metadata and answer confidentiality
+        run: node scripts/validate-p03-a3-r8f4-svg-accessibility.cjs
