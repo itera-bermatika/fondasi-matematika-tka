@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "stage": "P03-A3-R6F",
+  "status": "STRUCTURAL_CHECKS_PASSED_ACADEMIC_GATES_OPEN",
+  "scope": "Executed structural checks against current GitHub JSON; not GitHub CI and not full source-PDF verbatim validation",
+  "checks": {
+    "matrix_count": 31,
+    "learning_unit_count": 31,
+    "verification_row_count": 31,
+    "prerequisite_edge_count": 39,
+    "unique_ids": true,
+    "all_unit_scopes_match": true,
+    "all_edge_references_resolve": true,
+    "acyclic": true,
+    "errors": [],
+    "full_normative_verbatim_verified": 0,
+    "independent_signoff": 0,
+    "github_ci_verified": false
+  },
+  "source_evidence": {
+    "official_pdfs": [
+      "Perkaban 45/2025 printed pp.14–18 and 26–28",
+      "Perkaban 47/2025 printed pp.13–15 and 21–25"
+    ],
+    "status": "Source tables accessible; source-bound editorial summaries exist for 31 rows, but exact complete transcription and comparison not performed.",
+    "do_not_conflate": "page-linked editorial summary is not a normative verbatim quote"
+  },
+  "decision": "DO_NOT_FREEZE",
+  "next_actions": [
+    "Produce exact row-by-row PDF competency and limitation comparison with source quotations and reviewed discrepancies.",
+    "Have academic reviewer adjudicate 39 provisional prerequisite edges.",
+    "Run repository CI and capture run URL and pass/fail evidence."
+  ]
+}
