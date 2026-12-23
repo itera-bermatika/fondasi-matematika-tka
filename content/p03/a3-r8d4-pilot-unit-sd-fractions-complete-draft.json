@@ -10,7 +10,7 @@
     "printed_page": 13,
     "editorial_not_verbatim": true
   },
-  "status": "REVISED_AUTHOR_DRAFT_WITH_EQUIVALENCE_VISUAL_PENDING_INDEPENDENT_REVIEW",
+  "status": "INTERNALLY_COMPLETE_PILOT_PACKAGE_PENDING_INDEPENDENT_AND_SOURCE_VALIDATION",
   "objectives": [
     {
       "id": "TP1",
@@ -69,7 +69,8 @@
         "Artinya, 6 dari 8 petak sama dengan 3 dari 4 bagian sama luas."
       ],
       "answer": "6/8 = 3/4",
-      "verification": "6/8 dan 3/4 sama nilainya karena pembilang dan penyebut 6/8 sama-sama dibagi 2."
+      "verification": "6/8 dan 3/4 sama nilainya karena pembilang dan penyebut 6/8 sama-sama dibagi 2.",
+      "visual_asset_id": "V2"
     },
     {
       "id": "C2",
@@ -119,7 +120,8 @@
       "problem": "Sebuah gambar berisi 12 petak sama luas, 9 diarsir. Tulis pecahan dan bentuk paling sederhananya.",
       "answer": "9/12 = 3/4.",
       "solution": "9 dari 12 petak diarsir; bagi pembilang dan penyebut dengan 3.",
-      "rubric_points": 2
+      "rubric_points": 2,
+      "visual_asset_id": "V3"
     },
     {
       "id": "L3",
@@ -273,7 +275,7 @@
     "internal_content_audit": "P03-A3-R8D5_COMPLETED_WITH_OPEN_FINDINGS",
     "visual_asset_ready": true,
     "item_level_rubric_ready": true,
-    "visual_asset_directly_matches_all_word_problems": false
+    "visual_asset_directly_matches_all_word_problems": true
   },
   "next_steps": [
     "Audit bahasa dan notasi pada materi percontohan",
@@ -294,6 +296,28 @@
       "alt_text": "Empat batang berukuran sama; 6 dari 8 bagian sama dengan 3 dari 4, sedangkan 2 dari 5 sama dengan 4 dari 10.",
       "accessibility": "SVG title, description, text labels and check marks; not color-only",
       "scope_note": "Illustrates equivalence; does not depict C1's 8-cell rectangle and L2's 12-cell rectangle directly."
+    },
+    {
+      "id": "V2",
+      "path": "content/p03/assets/r8d7-example-c1-six-of-eight.svg",
+      "illustrates": [
+        "C1",
+        "6/8 = 3/4"
+      ],
+      "alt_text": "Persegi panjang terdiri dari 2 baris dan 4 kolom, 6 dari 8 petak sama luas diarsir dan bertanda centang.",
+      "type": "image/svg+xml",
+      "accessibility": "SVG title and description, explicit count, non-color-only check marks"
+    },
+    {
+      "id": "V3",
+      "path": "content/p03/assets/r8d7-exercise-l2-nine-of-twelve.svg",
+      "illustrates": [
+        "L2",
+        "9/12 = 3/4"
+      ],
+      "alt_text": "Persegi panjang terdiri dari 3 baris dan 4 kolom, 9 dari 12 petak sama luas diarsir dan bertanda centang.",
+      "type": "image/svg+xml",
+      "accessibility": "SVG title and description, explicit count, non-color-only check marks"
     }
   ]
 }
