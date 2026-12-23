@@ -10,5 +10,6 @@ window.FondasiQuadraticTemplate=Object.freeze({
  'Periksa apakah f(2) lebih kecil daripada nilai di baris lain.',
  'Hitung f(0), f(1), f(2), f(3), dan f(4); pada domain diskret ini minimum −1 dicapai ketika x=2. Kesimpulan domain real memerlukan argumen tambahan.'
  ],
+ model:{kind:'quadratic',coefficients:[1,-4,3]},
  example:[[0,3],[1,0],[2,-1],[3,0],[4,3]]
 });
