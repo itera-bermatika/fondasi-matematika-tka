@@ -142,6 +142,30 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
         self.assertEqual(self.page.locator("#guideAnswer").input_value(), "")
 
+    def test_misconception_positive_a_downward_not_praised(self):
+        self.page.locator("#guideAnswer").fill("Ketika a positif, parabola membuka ke bawah dan puncak maksimum.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Periksa kembali hubungan tanda a", self.page.locator("#guideFeedback").inner_text())
+        self.assertNotIn("Kamu menyebut arah buka", self.page.locator("#guideFeedback").inner_text())
+
+    def test_negation_does_not_trigger_keyword_praise(self):
+        self.page.locator("#guideAnswer").fill("Saya tidak yakin apakah puncak minimum atau maksimum ketika arah buka ke atas.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("keraguan", self.page.locator("#guideFeedback").inner_text())
+
+    def test_domain_range_equivalence_misconception(self):
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideAnswer").fill("Range selalu sama dengan kodomain untuk setiap domain diskret.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Periksa kembali apakah kodomain dan range", self.page.locator("#guideFeedback").inner_text())
+
+    def test_letter_b_inside_other_word_not_evidence(self):
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideAnswer").fill("Saya mencoba mengamati sumbu dan sebab lain yang mungkin terjadi.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Tuliskan dua nilai b", self.page.locator("#guideFeedback").inner_text())
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
