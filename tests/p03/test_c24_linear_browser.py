@@ -67,6 +67,40 @@ class LinearBrowserTests(unittest.TestCase):
         self.page.locator("#linearClaim").fill("Dugaan lokal")
         self.page.reload()
         self.assertEqual(self.page.locator("#linearClaim").input_value(),"")
+    def test_parameter_matrix_math_oracle(self):
+        for m,k in [(-4,-5),(-2,3),(0,-5),(0,5),(0.5,-1.5),(4,5)]:
+            self.page.locator("#m").fill(str(m))
+            self.page.locator("#k").fill(str(k))
+            self.page.locator("#domainLinear").select_option("discrete")
+            rows=self.page.locator("#linearValues tr").all_inner_texts()
+            values=[float(row.split()[1].replace("−","-")) for row in rows]
+            expected=[m*x+k for x in [-2,-1,0,1,2]]
+            self.assertEqual(values,expected)
+            fmt=lambda x: str(int(x)) if float(x).is_integer() else str(x)
+            display="{"+", ".join(fmt(v).replace("-","−") for v in sorted(set(expected)))+"}"
+            self.assertEqual(self.page.locator("#rangeTextLinear").inner_text(),"Range: "+display)
+            self.assertEqual(self.page.locator("#plotPoints circle").count(),5)
+            self.page.locator("#domainLinear").select_option("real")
+            self.assertEqual(self.page.locator("#rangeTextLinear").inner_text(),"Range: "+("{"+fmt(k).replace("-","−")+"}" if m==0 else "ℝ"))
+
+    def test_guided_discrete_does_not_claim_continuous_line(self):
+        self.page.locator("#domainLinear").select_option("discrete")
+        self.assertIn("lima titik domain",self.page.locator("#linearGuidePrompt").inner_text())
+        self.assertIn("jangan menganggap",self.page.locator("#linearGuidePrompt").inner_text())
+        self.page.locator("#linearGuideAnswer").fill("Saya membandingkan keluaran diskret.")
+        self.page.locator("#linearGuideCheck").click()
+        self.assertIn("titik-titik domain",self.page.locator("#linearGuideFeedback").inner_text())
+        self.page.locator("#domainLinear").select_option("real")
+        self.assertTrue(self.page.locator("#linearGuideFeedback").is_hidden())
+        self.assertIn("arah garis",self.page.locator("#linearGuidePrompt").inner_text())
+
+    def test_graph_viewport_does_not_change_math_range(self):
+        self.page.locator("#m").fill("4")
+        self.page.locator("#k").fill("5")
+        self.assertEqual(self.page.locator("#rangeTextLinear").inner_text(),"Range: ℝ")
+        self.assertTrue(self.page.locator("#plotLine").get_attribute("d").startswith("M "))
+        self.assertIn("viewport",self.page.locator("section").first.inner_text())
+
     def test_mobile_no_horizontal_overflow(self):
         for width in [320,375]:
             self.page.set_viewport_size({"width":width,"height":812})
