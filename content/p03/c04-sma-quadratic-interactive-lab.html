@@ -60,6 +60,23 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 </div>
 <p class="note">Catatan tiap langkah dipertahankan saat berpindah langkah, tetapi akan hilang saat halaman ditutup atau dimuat ulang. Tidak ada penyimpanan ke server maupun perangkat.</p>
 </section>
+<section class="panel" aria-labelledby="formatif"><h2 id="formatif">6. Evaluasi formatif: dugaan, bukti, revisi</h2>
+<p>Gunakan grafik dan tabel untuk menguji satu pernyataan matematis. Sistem hanya memeriksa kelengkapan proses; <strong>tidak menilai kebenaran</strong> atau memberi skor.</p>
+<div class="guide-card">
+<label for="formativeTask"><strong>Pilih pertanyaan penyelidikan</strong></label>
+<select id="formativeTask"><option value="0">Tanda a dan jenis ekstrem</option><option value="1">Koefisien b dan sumbu simetri</option><option value="2">Domain diskret, kodomain, dan range</option></select>
+<p id="formativePrompt"></p>
+<label for="formativeClaim"><strong>1. Dugaan atau kesimpulan awal</strong></label>
+<textarea id="formativeClaim" rows="3" placeholder="Tuliskan dugaan yang dapat diuji."></textarea>
+<label for="formativeEvidence"><strong>2. Bukti dari dua keadaan, tabel, atau perhitungan</strong></label>
+<textarea id="formativeEvidence" rows="3" placeholder="Sebutkan nilai parameter dan hasil yang dapat diperiksa."></textarea>
+<label for="formativeRevision"><strong>3. Revisi kesimpulan setelah memeriksa bukti</strong></label>
+<textarea id="formativeRevision" rows="3" placeholder="Apakah dugaan awal dipertahankan atau diperbaiki? Mengapa?"></textarea>
+<div class="row"><button type="button" id="formativeCheck">Periksa kelengkapan proses</button><button type="button" id="formativeClear">Kosongkan jawaban tugas ini</button></div>
+<p id="formativeFeedback" class="hint" role="status" aria-live="polite" hidden></p>
+<p id="formativeStatus" class="note">Belum ada pemeriksaan. Semua catatan hanya tersimpan selama halaman terbuka.</p>
+</div>
+</section>
 <p class="meta">Status: DRAFT · UNREVIEWED · NOT_FOR_STUDENT_PILOT · DO_NOT_FREEZE / NO_GO. Berkas mandiri, tanpa pustaka eksternal, pelacakan, atau koneksi server.</p>
 <div id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
 </main>
@@ -181,6 +198,42 @@ $('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAn
 $('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
 for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
 guideRender();
+const formativePrompts=[
+'Bandingkan a positif dan negatif dengan b,c tetap. Apakah jenis ekstrem berubah? Sertakan contoh dari grafik.',
+'Pertahankan a dan c; bandingkan dua nilai b. Apa yang dapat disimpulkan tentang posisi sumbu simetri?',
+'Gunakan domain {0,1,2,3,4} dan kodomain ℝ. Apakah range selalu sama dengan kodomain? Buktikan dengan tabel.'
+];
+const formativeNotes=Array.from({length:3},()=>({claim:'',evidence:'',revision:'',feedback:''}));
+let formativeIndex=0;
+const formativeFields=[['formativeClaim','claim'],['formativeEvidence','evidence'],['formativeRevision','revision']];
+function formativeRender(){
+const item=formativeNotes[formativeIndex];
+$('formativePrompt').textContent=formativePrompts[formativeIndex];
+for(const [id,key] of formativeFields)$(id).value=item[key];
+$('formativeFeedback').textContent=item.feedback;
+$('formativeFeedback').hidden=!item.feedback;
+$('formativeStatus').textContent='Tugas '+(formativeIndex+1)+' dari 3. Belum ada penilaian kebenaran atau skor.';
+}
+$('formativeTask').addEventListener('change',()=>{formativeIndex=Number($('formativeTask').value);formativeRender();});
+for(const [id,key] of formativeFields)$(id).addEventListener('input',()=>{
+const item=formativeNotes[formativeIndex];item[key]=$(id).value;item.feedback='';
+$('formativeFeedback').hidden=true;$('formativeFeedback').textContent='';
+});
+$('formativeCheck').addEventListener('click',()=>{
+const item=formativeNotes[formativeIndex];
+const missing=[];
+if(!item.claim.trim())missing.push('dugaan');
+if(!item.evidence.trim())missing.push('bukti');
+if(!item.revision.trim())missing.push('revisi');
+let msg;
+if(missing.length)msg='Lengkapi bagian '+missing.join(', ')+'. Periksa hubungan antara dugaan, bukti, dan revisi sebelum menyimpulkan.';
+else if([item.claim,item.evidence,item.revision].some(v=>v.trim().length<18))
+msg='Ketiga bagian telah terisi, tetapi ada penjelasan yang masih singkat. Tambahkan nilai parameter, hasil pengamatan, dan alasan revisi.';
+else msg='Ketiga tahap proses sudah dituliskan. Bandingkan bukti dengan dugaan dan jelaskan mengapa kesimpulan dipertahankan atau direvisi. Sistem belum memverifikasi kebenaran matematisnya.';
+item.feedback=msg;$('formativeFeedback').textContent=msg;$('formativeFeedback').hidden=false;
+});
+$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]={claim:'',evidence:'',revision:'',feedback:''};formativeRender();$('formativeClaim').focus();});
+formativeRender();
 for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
 $('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
 render();
