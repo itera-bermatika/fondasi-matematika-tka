@@ -26,7 +26,15 @@ for (const path of paths) {
   for (const a of d.visual_assets) {
     if (!a.alt_text || !a.path.endsWith('.svg')) errors.push('invalid visual '+a.id);
     if (!fs.existsSync(a.path)) errors.push('missing file '+a.path);
+    else {
+      const svg = fs.readFileSync(a.path,'utf8');
+      if (!/<svg\\b/.test(svg) || !/<title\\b/.test(svg) || !/<desc\\b/.test(svg)) errors.push('SVG missing title/desc '+a.id);
+      if (/<script\\b|<foreignObject\\b|\\bon\\w+\\s*=|\\bhref\\s*=\\s*["\x27]https?:/i.test(svg)) errors.push('SVG contains disallowed active/external content '+a.id);
+    }
   }
+  if (!Array.isArray(d.objectives) || d.objectives.length === 0 || !Array.isArray(d.worked_examples) || d.worked_examples.length === 0) errors.push('missing instructional substance');
+  if (!Array.isArray(d.diagnostic.choices) || !d.diagnostic.choices.some(c=>c.key===d.diagnostic.correct)) errors.push('invalid diagnostic key');
+  if (d.quality_checks.official_verbatim_verified !== false || d.quality_checks.independent_academic_signoff !== false) errors.push('unsupported signoff state');
   if (d.diagnostic.access_blocking !== false || d.quality_checks.diagnostic_access_blocking !== false) errors.push('diagnostic blocks access');
   if (d.freeze !== 'DO_NOT_FREEZE') errors.push('freeze gate mismatch');
   console.log(JSON.stringify({path,unit_id:d.unit_id,passed:errors.length===0,errors}));
