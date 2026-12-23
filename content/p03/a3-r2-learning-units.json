@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "stage": "P03-A3-R6P",
+  "version": "0.7.0",
+  "stage": "P03-A3-R6Q",
   "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
   "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
   "source_distinction": {
@@ -295,7 +295,7 @@
       "subelement_id": "smp-s06",
       "title": "Objek Geometri",
       "learning_objective_draft": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
-      "content_scope_draft": "Hubungan sudut pada garis berpotongan/sejajar dan transversal; Pythagoras; kekongruenan/kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, kerucut.",
+      "content_scope_draft": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
       "sequence_within_level": 10,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -388,7 +388,7 @@
       "subelement_id": "smp-s09",
       "title": "Data",
       "learning_objective_draft": "Menyajikan dan menafsirkan data serta ukuran statistik.",
-      "content_scope_draft": "Perumusan pertanyaan, penyajian dan interpretasi data; mean, median, modus, jangkauan; perbandingan beberapa kelompok; diagram batang/garis/lingkaran dan tabel.",
+      "content_scope_draft": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
       "sequence_within_level": 13,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
