@@ -47,15 +47,15 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <section class="panel" aria-labelledby="tabel"><h2 id="tabel">4. Tabel nilai</h2><p>Nilai pada x = 0, 1, 2, 3, 4. Untuk domain real, ini hanya <em>sampel</em>, bukan seluruh grafik.</p>
 <table><caption id="tableCaption">Nilai fungsi untuk lima masukan</caption><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody id="values"></tbody></table></section>
 <section class="panel" aria-labelledby="refleksi"><h2 id="refleksi">5. Eksplorasi terbimbing</h2>
-<p>Amati grafik dan tabel terlebih dahulu. Tuliskan dugaan serta alasanmu sebelum meminta petunjuk. Petunjuk tidak memuat jawaban akhir atau penilaian otomatis.</p>
+<p>Amati grafik dan tabel terlebih dahulu. Tuliskan dugaan serta alasanmu sebelum meminta petunjuk. Umpan balik berbasis kata kunci hanya memberi arah revisi, tidak menilai benar/salah dan tidak memuat jawaban akhir.</p>
 <div class="guide-card">
 <p id="guideProgress" class="guide-step">Langkah 1 dari 3</p>
 <h3 id="guideTitle" tabindex="-1">Pengaruh koefisien a</h3>
 <p id="guidePrompt">Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.</p>
 <label for="guideAnswer"><strong>Catatan penalaran (tersimpan hanya selama halaman terbuka)</strong></label>
 <textarea id="guideAnswer" rows="4" placeholder="Tuliskan dugaan, alasan, atau pertanyaanmu..."></textarea>
-<div class="row"><button id="guideHint" type="button" aria-controls="guideHintText" aria-expanded="false">Tampilkan petunjuk</button><button id="guidePrev" type="button" disabled>Langkah sebelumnya</button><button id="guideNext" type="button">Langkah berikutnya</button></div>
-<p id="guideHintText" class="hint" hidden></p>
+<div class="row"><button id="guideCheck" type="button" aria-controls="guideFeedback">Periksa penalaran</button><button id="guideHint" type="button" aria-controls="guideHintText" aria-expanded="false">Tampilkan petunjuk</button><button id="guidePrev" type="button" disabled>Langkah sebelumnya</button><button id="guideNext" type="button">Langkah berikutnya</button></div>
+<p id="guideFeedback" class="hint" role="status" aria-live="polite" hidden></p><p id="guideHintText" class="hint" hidden></p>
 <p id="guideStatus" class="note" role="status" aria-live="polite"></p>
 </div>
 <p class="note">Catatan tiap langkah dipertahankan saat berpindah langkah, tetapi akan hilang saat halaman ditutup atau dimuat ulang. Tidak ada penyimpanan ke server maupun perangkat.</p>
@@ -101,15 +101,37 @@ const guideSteps=[
 {title:'Domain, kodomain, dan range',prompt:'Bandingkan domain real dengan lima masukan diskret. Apakah bentuk grafik dan range selalu sama dengan kodomain? Jelaskan menggunakan bukti dari tabel.',hint:'Saat domain hanya lima nilai, berapa banyak titik pada grafik? Bandingkan himpunan output yang muncul dengan kodomain ℝ yang dideklarasikan.'}
 ];
 let guideIndex=0;const guideNotes=['','',''];
+const guideFeedbackNotes=['','',''];
 function guideRender(){
 const step=guideSteps[guideIndex];$('guideProgress').textContent='Langkah '+(guideIndex+1)+' dari '+guideSteps.length;
 $('guideTitle').textContent=step.title;$('guidePrompt').textContent=step.prompt;
 $('guideAnswer').value=guideNotes[guideIndex];$('guideHintText').textContent=step.hint;
+$('guideFeedback').textContent=guideFeedbackNotes[guideIndex];$('guideFeedback').hidden=!guideFeedbackNotes[guideIndex];
 $('guideHintText').hidden=true;$('guideHint').setAttribute('aria-expanded','false');$('guideHint').textContent='Tampilkan petunjuk';
 $('guidePrev').disabled=guideIndex===0;$('guideNext').disabled=guideIndex===guideSteps.length-1;
-$('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Tidak ada penilaian otomatis.';
+$('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Umpan balik tidak menentukan benar atau salah.';
 }
-$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value});
+function guidedFeedback(step,text){
+const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID');
+if(!raw)return 'Tuliskan dulu pengamatan dan alasanmu. Bandingkan paling sedikit dua keadaan pada grafik atau tabel.';
+if(raw.length<18)return 'Penjelasanmu masih singkat. Tambahkan bukti dari grafik, tabel, atau nilai parameter; sistem belum dapat memeriksa kebenarannya.';
+if(step===0){
+if(/(atas|bawah)/.test(lower)&&/(minimum|maksimum|minimal|maksimal|terkecil|terbesar)/.test(lower))
+return 'Kamu sudah menyebut arah buka dan ekstrem. Periksa lagi apakah keduanya sesuai saat tanda a berubah, dan jelaskan bukti dari grafik. Ini bukan verifikasi jawaban.';
+if(/(atas|bawah)/.test(lower))return 'Kamu mengamati arah buka. Lanjutkan dengan membandingkan jenis ekstrem pada domain real.';
+return 'Bandingkan dua tanda a, lalu nyatakan arah buka dan apakah puncak menjadi minimum atau maksimum pada domain real.';
+}
+if(step===1){
+if(/(simetri|sumbu)/.test(lower)&&/(b|koefisien|geser|berubah|pindah)/.test(lower))
+return 'Kamu telah menghubungkan sumbu simetri dengan perubahan parameter. Uji dugaanmu dengan dua nilai b dan periksa x = −b/(2a). Ini bukan verifikasi jawaban.';
+return 'Tuliskan dua nilai b yang dicoba, lalu bandingkan posisi x pada sumbu simetri ketika a dan c tetap.';
+}
+if(/(domain|diskret|real|titik)/.test(lower)&&/(range|kodomain|keluaran|hasil)/.test(lower))
+return 'Kamu membahas domain dan keluaran. Periksa apakah range hanya berisi keluaran yang benar-benar muncul, dan apakah seluruh kodomain harus terpakai. Ini bukan verifikasi jawaban.';
+return 'Bandingkan banyak titik pada domain diskret dengan kurva domain real, lalu bedakan kodomain yang dideklarasikan dari range yang dihasilkan.';
+}
+$('guideCheck').addEventListener('click',()=>{const feedback=guidedFeedback(guideIndex,guideNotes[guideIndex]);guideFeedbackNotes[guideIndex]=feedback;$('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;});
+$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;guideFeedbackNotes[guideIndex]='';$('guideFeedback').textContent='';$('guideFeedback').hidden=true});
 $('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
 for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
 guideRender();
