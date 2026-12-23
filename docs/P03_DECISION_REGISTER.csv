@@ -1,0 +1,7 @@
+id,paket,keputusan,status,ketergantungan,kriteria_penutupan
+D-P03-01,P03-A,Baseline sumber resmi dan pemetaan subelemen,OPEN,P02-E,URL bagian tanggal akses dan bukti pemeriksaan
+D-P03-02,P03-A,Prioritas jenjang dan topik,OPEN,D-P03-01,Daftar prioritas disetujui
+D-P03-03,P03-B,Skema penilaian pilihan ganda kompleks,OPEN,D-P03-01,Aturan deterministik dan kasus uji disetujui
+D-P03-04,P03-C,Peran reviewer dan persetujuan publikasi,OPEN,P03-B,Alur review dengan audit trail disetujui
+D-P03-05,P03-D,Definisi mastery,OPEN,P03-C,Ambang dan remediasi dapat diuji
+D-P03-06,P03-G,Bukti pengujian lintas perangkat,OPEN,P03-F,Matriks browser dan bukti lulus tersedia
