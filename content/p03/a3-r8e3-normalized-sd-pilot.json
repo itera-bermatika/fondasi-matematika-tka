@@ -103,15 +103,15 @@
         "TP1",
         "TP3"
       ],
-      "problem": "Dari 20 kotak sama besar, 5 berwarna biru. Berapa persen yang biru?",
+      "problem": "Dalam satu kumpulan berisi 20 kotak berukuran sama, tepat 5 kotak diberi tanda biru. Tanpa memerlukan gambar, berapa persen kotak yang diberi tanda biru?",
       "steps": [
-        "Bagian biru adalah 5/20.",
+        "Dari 20 kotak, 5 diberi tanda biru, sehingga proporsinya 5/20.",
         "Sederhanakan 5/20 menjadi 1/4.",
         "Ubah 1/4 menjadi 25/100.",
         "Jadi bagian biru adalah 25%."
       ],
       "answer": "25%",
-      "verification": "25% dari 20 adalah 5.",
+      "verification": "25% × 20 kotak = 5 kotak; jumlah dan keseluruhan dinyatakan secara eksplisit dalam teks.",
       "visual_asset_ids": []
     }
   ],
@@ -319,7 +319,8 @@
     "independent_academic_signoff": false,
     "student_readability_tested": false,
     "browser_render_verified": false,
-    "diagnostic_access_blocking": false
+    "diagnostic_access_blocking": false,
+    "r8f2_text_only_example_clarified": true
   },
   "status": "NORMALIZED_AUTHOR_DRAFT_NOT_APPROVED",
   "source_artifact": "content/p03/a3-r8d4-pilot-unit-sd-fractions-complete-draft.json",
