@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "stage": "P03-A3-R6J",
+  "version": "0.6.0",
+  "stage": "P03-A3-R6P",
   "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
   "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
   "source_distinction": {
@@ -78,7 +78,7 @@
       "subelement_id": "sd-s03",
       "title": "Pengukuran",
       "learning_objective_draft": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
-      "content_scope_draft": "Satuan baku panjang, berat, volume, waktu dan hubungan antarsatuan; keliling/luas bangun datar, volume kubus/balok, besar sudut, kecepatan dan penaksiran sesuai tabel SD.",
+      "content_scope_draft": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
       "sequence_within_level": 3,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -109,7 +109,7 @@
       "subelement_id": "sd-s04",
       "title": "Penyajian dan Penggunaan Data",
       "learning_objective_draft": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
-      "content_scope_draft": "Penyajian, pembacaan dan penggunaan data pada gambar, piktogram, diagram batang dan tabel frekuensi sesuai tabel SD.",
+      "content_scope_draft": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
       "sequence_within_level": 4,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
