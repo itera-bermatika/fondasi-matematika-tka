@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R8D5",
+  "unit_id": "sd-s01-v2-u01",
+  "source": "content/p03/a3-r8d4-pilot-unit-sd-fractions-complete-draft.json",
+  "method": "Internal mathematical and pedagogical review of actual R8D4 authored content, including 3 worked examples, 5 exercises, one diagnostic and scoring rubric; not an external reviewer signoff.",
+  "coverage": {
+    "objectives": 3,
+    "worked_examples": 3,
+    "exercises": 5,
+    "diagnostics": 1,
+    "total_exercise_points": 12
+  },
+  "checks": {
+    "mathematical_answers": "PASS_INTERNAL_CHECK",
+    "worked_steps": "PASS_AFTER_MINOR_REFINEMENT",
+    "age_appropriate_wording": "CONDITIONAL",
+    "visual_objective_alignment": "FAIL_ASSET_MISSING",
+    "analytic_rubric": "PASS_AFTER_REVISION",
+    "diagnostic_key_and_distractors": "PASS_INTERNAL_CHECK",
+    "official_verbatim": "NOT_VERIFIED",
+    "independent_academic_review": "NOT_DONE",
+    "student_readability_pilot": "NOT_DONE"
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "MEDIUM",
+      "category": "assessment_alignment",
+      "location": "TP1, C1, L2",
+      "finding": "Tujuan TP1 mengharuskan interpretasi gambar tetapi C1/L2 hanya mendeskripsikan gambar dengan kata-kata; belum ada aset visual nyata.",
+      "action": "Tambahkan diagram petak sama luas yang benar-benar ditampilkan dan aksesibel sebelum publikasi.",
+      "status": "OPEN"
+    },
+    {
+      "id": "F02",
+      "severity": "MEDIUM",
+      "category": "rubric",
+      "location": "L1-L5",
+      "finding": "Hanya skor maksimum per soal; tidak ada pembagian skor langkah per soal sehingga penilaian parsial ambigu.",
+      "action": "Tambahkan rubrik analitik per soal.",
+      "status": "RESOLVED_IN_PILOT"
+    },
+    {
+      "id": "F03",
+      "severity": "LOW",
+      "category": "mathematical_precision",
+      "location": "konsep pecahan",
+      "finding": "Definisi bagian-keseluruhan menggunakan a bagian dari b tanpa menyatakan 0≤a≤b; model ini tidak langsung menjelaskan pecahan tidak wajar.",
+      "action": "Batasi model bagian-keseluruhan pada 0≤a≤b, lalu jelaskan pecahan lebih dari satu keseluruhan secara terpisah.",
+      "status": "RESOLVED_IN_PILOT"
+    },
+    {
+      "id": "F04",
+      "severity": "LOW",
+      "category": "pedagogy",
+      "location": "C1",
+      "finding": "Verifikasi perkalian silang benar, tetapi tidak diperlukan pada tahap pengantar SD dan dapat mengalihkan perhatian dari visual pecahan senilai.",
+      "action": "Gunakan verifikasi pembagian pembilang dan penyebut dengan faktor sama.",
+      "status": "RESOLVED_IN_PILOT"
+    },
+    {
+      "id": "F05",
+      "severity": "LOW",
+      "category": "assessment_design",
+      "location": "D1",
+      "finding": "Tipe single_choice_with_reason tidak meminta siswa menuliskan alasan, sehingga tidak mengukur penalaran secara langsung.",
+      "action": "Ganti tipe menjadi single_choice_with_feedback; tambahkan pertanyaan alasan terbuka sebagai opsi.",
+      "status": "RESOLVED_IN_PILOT"
+    },
+    {
+      "id": "F06",
+      "severity": "MEDIUM",
+      "category": "external_validation",
+      "location": "quality_checks",
+      "finding": "Belum ada verifikasi verbatim terhadap regulasi, uji keterbacaan siswa, atau penelaahan independen.",
+      "action": "Pertahankan status draf dan DO_NOT_FREEZE.",
+      "status": "OPEN"
+    }
+  ],
+  "counts": {
+    "findings": 6,
+    "resolved": 4,
+    "open": 2
+  },
+  "recommendation": "CONDITIONAL_INTERNAL_PASS_NOT_READY_FOR_PUBLICATION",
+  "required_before_freeze": [
+    "Supply actual accurate equal-area fraction diagrams with alt text",
+    "Verify official source terminology and scope",
+    "Independent mathematical review and pupil readability testing"
+  ],
+  "pilot_revision_commit": "b2bef2baac6124620f25b0c5b2eb82752b8c8c41",
+  "gate": {
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
