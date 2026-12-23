@@ -43,6 +43,7 @@
 <script src="assets/c45-rational-guided-steps.js"></script>
 <script src="assets/c46-rational-graph.js"></script>
 <script src="assets/c47-rational-parameters.js"></script>
+<script src="assets/c48-rational-inquiry.js"></script>
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id);
@@ -66,6 +67,8 @@ if(selected==='rational'){
  const note=document.createElement('p');note.id='rationalDomainNote';note.className='notice';
  $('example').appendChild(note);
  if(!window.FondasiRationalParameters||!FondasiRationalParameters.mount(parameterHost,graphHost,note)){fail();return;}
+ const inquiryHost=document.createElement('div');inquiryHost.id='rationalInquiryHost';$('example').appendChild(inquiryHost);
+ if(!window.FondasiRationalInquiry||!FondasiRationalInquiry.mount(inquiryHost)){fail();return;}
 }
 const table=document.createElement('table'),cap=document.createElement('caption');cap.textContent='Tabel contoh';table.appendChild(cap);
 const head=document.createElement('tr');for(const label of ['x','f(x)']){const th=document.createElement('th');th.scope='col';th.textContent=label;head.appendChild(th)}table.appendChild(head);
