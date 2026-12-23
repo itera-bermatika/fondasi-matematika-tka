@@ -41,7 +41,9 @@ if(!window.FondasiLearning||!Object.prototype.hasOwnProperty.call(registry,selec
 let config;
 try{config=FondasiLearning.configure(registry[selected]);}catch(e){$('loadError').hidden=false;return;}
 const unit=registry[selected];
-if(!unit.explore||!unit.guide||!Array.isArray(unit.hints)||!unit.hints.length||!Array.isArray(unit.example)||!unit.example.length){$('loadError').hidden=false;return;}
+const validText=value=>typeof value==='string'&&value.trim().length>0;
+const validExample=Array.isArray(unit.example)&&unit.example.length>0&&unit.example.every(pair=>Array.isArray(pair)&&pair.length===2&&pair.every(v=>typeof v==='number'&&Number.isFinite(v)));
+if(!validText(unit.title)||!validText(unit.explore)||!validText(unit.guide)||!Array.isArray(unit.hints)||unit.hints.length===0||!unit.hints.every(validText)||!validExample){$('loadError').hidden=false;return;}
 document.documentElement.dataset.unitId=config.id;
 $('unitTitle').textContent=unit.title;
 $('unitMeta').textContent='ID: '+config.id+' · Topik: '+config.topic+' · Contoh template internal';
@@ -49,7 +51,7 @@ $('exploreText').textContent=unit.explore;
 $('guidePrompt').textContent=unit.guide;
 const table=document.createElement('table'),cap=document.createElement('caption');cap.textContent='Tabel contoh';table.appendChild(cap);
 const head=document.createElement('tr');for(const label of ['x','f(x)']){const th=document.createElement('th');th.scope='col';th.textContent=label;head.appendChild(th)}table.appendChild(head);
-for(const pair of unit.example){if(!Array.isArray(pair)||pair.length!==2)continue;const tr=document.createElement('tr');for(const v of pair){const td=document.createElement('td');td.textContent=String(v);tr.appendChild(td)}table.appendChild(tr)}$('example').appendChild(table);
+for(const pair of unit.example){const tr=document.createElement('tr');for(const v of pair){const td=document.createElement('td');td.textContent=String(v);tr.appendChild(td)}table.appendChild(tr)}$('example').appendChild(table);
 document.querySelectorAll('[data-go]').forEach(btn=>btn.addEventListener('click',()=>{const target=$(btn.dataset.go);target.scrollIntoView({block:'start'});const input=target.querySelector('textarea,input,button');if(input)input.focus({preventScroll:true});else target.setAttribute('tabindex','-1'),target.focus({preventScroll:true});}));
 let attempts=0;$('guideNote').addEventListener('input',()=>{attempts=0;$('hintText').hidden=true;});
 $('hintButton').addEventListener('click',()=>{attempts++;$('hintText').textContent=$('guideNote').value.trim()?unit.hints[Math.min(attempts-1,unit.hints.length-1)]:'Tuliskan dulu pengamatanmu dan satu alasan.';$('hintText').hidden=false;});
