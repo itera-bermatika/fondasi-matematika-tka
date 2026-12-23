@@ -8,11 +8,11 @@
 *{box-sizing:border-box}body{margin:0}.skip{position:absolute;top:-100px;left:1rem;background:white;padding:.5rem;z-index:5}.skip:focus{top:0}
 main{max-width:1080px;margin:auto;padding:1.25rem}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}.panel{background:white;border:1px solid #d7dfe8;border-radius:12px;padding:1rem;margin:1rem 0}
 fieldset{border:1px solid #c6d2de;border-radius:8px;display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));padding:1rem}legend{font-weight:700}
-.control label{display:block;font-weight:650}.control input[type=range]{width:100%;accent-color:#155e9c}.control output{font-variant-numeric:tabular-nums}button,select{font:inherit;padding:.45rem .7rem;border-radius:6px;border:1px solid #60758a;background:white;color:inherit}
+.control label{display:block;font-weight:650}.control input[type=range]{width:100%;accent-color:#155e9c}.control output{font-variant-numeric:tabular-nums}button,select{font:inherit;padding:.45rem .7rem;border-radius:6px;border:1px solid #60758a;background:white;color:inherit;max-width:100%;min-width:0}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex='-1']:focus-visible{outline:3px solid #f29e38;outline-offset:2px}
 .layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:1rem}@media(max-width:760px){.layout{grid-template-columns:1fr}}
 svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radius:8px}#curve{fill:none;stroke:#1764a5;stroke-width:2.8;stroke-linejoin:round}#axisX,#axisY{stroke:#273a4c;stroke-width:1.3}#symmetry{stroke:#9a4b13;stroke-width:1.8;stroke-dasharray:5 4}.gridline{stroke:#e3e9ef;stroke-width:1}.tick{fill:#526477;font-size:10px}.point{fill:#c23e36;stroke:white;stroke-width:1.2}.note{color:#4b5b6c;font-size:.95rem}.warn{border-left:4px solid #a56b11;padding:.5rem .75rem;background:#fff9e9}.equation{font-weight:750;font-size:1.15rem;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c6d2de;padding:.4rem;text-align:center}th{background:#edf3f8}#announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}.meta{font-size:.9rem;color:#526477}
-.guide-card{border:1px solid #c6d2de;border-radius:8px;padding:1rem;background:#f9fbfe}.guide-card h3{margin:.1rem 0 .5rem}.guide-card textarea{display:block;width:100%;min-height:5rem;padding:.65rem;font:inherit;border:1px solid #60758a;border-radius:6px;resize:vertical}.guide-card .row{margin-top:.7rem}.guide-step{font-weight:700;color:#315b7d}.hint{border-left:3px solid #1764a5;padding:.6rem .8rem;margin-top:.6rem;background:#edf5fb}
+.guide-card{min-width:0;overflow-wrap:anywhere;border:1px solid #c6d2de;border-radius:8px;padding:1rem;background:#f9fbfe}.guide-card h3{margin:.1rem 0 .5rem}.guide-card textarea{display:block;width:100%;min-height:5rem;padding:.65rem;font:inherit;border:1px solid #60758a;border-radius:6px;resize:vertical}.guide-card .row{margin-top:.7rem}.guide-card .row button{white-space:normal;overflow-wrap:anywhere}.guide-card select{width:100%}@media(max-width:430px){main{padding:.65rem}.panel{padding:.7rem}.guide-card{padding:.7rem}fieldset{grid-template-columns:minmax(0,1fr);padding:.65rem}.row{gap:.4rem}.guide-card .row button{flex:1 1 100%}}.guide-step{font-weight:700;color:#315b7d}.hint{border-left:3px solid #1764a5;padding:.6rem .8rem;margin-top:.6rem;background:#edf5fb}
 </style>
 </head>
 <body>
@@ -72,6 +72,13 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <textarea id="formativeEvidence" rows="3" placeholder="Sebutkan nilai parameter dan hasil yang dapat diperiksa."></textarea>
 <label for="formativeRevision"><strong>3. Revisi kesimpulan setelah memeriksa bukti</strong></label>
 <textarea id="formativeRevision" rows="3" placeholder="Apakah dugaan awal dipertahankan atau diperbaiki? Mengapa?"></textarea>
+<fieldset id="formativeRubric"><legend>Rubrik refleksi diri (bukan nilai)</legend>
+<label><input type="checkbox" id="rubricClaim"> Dugaan saya menyatakan hubungan matematis yang dapat diuji.</label>
+<label><input type="checkbox" id="rubricEvidence"> Bukti saya relevan dan memuat contoh atau perhitungan yang dapat diperiksa.</label>
+<label><input type="checkbox" id="rubricLogic"> Saya menjelaskan hubungan antara bukti dan kesimpulan.</label>
+<label><input type="checkbox" id="rubricRevision"> Saya menjelaskan alasan mempertahankan atau memperbaiki dugaan.</label>
+</fieldset>
+<p class="note">Centang hanya sebagai refleksi diri; sistem tidak memverifikasi apakah pernyataanmu benar. Tidak ada nilai atau status lulus.</p>
 <div class="row"><button type="button" id="formativeCheck">Periksa kelengkapan proses</button><button type="button" id="formativeClear">Kosongkan jawaban tugas ini</button></div>
 <p id="formativeFeedback" class="hint" role="status" aria-live="polite" hidden></p>
 <p id="formativeStatus" class="note">Belum ada pemeriksaan. Semua catatan hanya tersimpan selama halaman terbuka.</p>
@@ -203,17 +210,20 @@ const formativePrompts=[
 'Pertahankan a dan c; bandingkan dua nilai b. Apa yang dapat disimpulkan tentang posisi sumbu simetri?',
 'Gunakan domain {0,1,2,3,4} dan kodomain ℝ. Apakah range selalu sama dengan kodomain? Buktikan dengan tabel.'
 ];
-const formativeNotes=Array.from({length:3},()=>({claim:'',evidence:'',revision:'',feedback:''}));
+const formativeNotes=Array.from({length:3},()=>({claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]}));
+const rubricIds=['rubricClaim','rubricEvidence','rubricLogic','rubricRevision'];
 let formativeIndex=0;
 const formativeFields=[['formativeClaim','claim'],['formativeEvidence','evidence'],['formativeRevision','revision']];
 function formativeRender(){
 const item=formativeNotes[formativeIndex];
 $('formativePrompt').textContent=formativePrompts[formativeIndex];
 for(const [id,key] of formativeFields)$(id).value=item[key];
+rubricIds.forEach((id,i)=>{$(id).checked=item.reflection[i]});
 $('formativeFeedback').textContent=item.feedback;
 $('formativeFeedback').hidden=!item.feedback;
 $('formativeStatus').textContent='Tugas '+(formativeIndex+1)+' dari 3. Belum ada penilaian kebenaran atau skor.';
 }
+rubricIds.forEach((id,i)=>$(id).addEventListener('change',()=>{const item=formativeNotes[formativeIndex];item.reflection[i]=$(id).checked;item.feedback='';$('formativeFeedback').textContent='';$('formativeFeedback').hidden=true;}));
 $('formativeTask').addEventListener('change',()=>{formativeIndex=Number($('formativeTask').value);formativeRender();});
 for(const [id,key] of formativeFields)$(id).addEventListener('input',()=>{
 const item=formativeNotes[formativeIndex];item[key]=$(id).value;item.feedback='';
@@ -230,9 +240,12 @@ if(missing.length)msg='Lengkapi bagian '+missing.join(', ')+'. Periksa hubungan 
 else if([item.claim,item.evidence,item.revision].some(v=>v.trim().length<18))
 msg='Ketiga bagian telah terisi, tetapi ada penjelasan yang masih singkat. Tambahkan nilai parameter, hasil pengamatan, dan alasan revisi.';
 else msg='Ketiga tahap proses sudah dituliskan. Bandingkan bukti dengan dugaan dan jelaskan mengapa kesimpulan dipertahankan atau direvisi. Sistem belum memverifikasi kebenaran matematisnya.';
+const unchecked=rubricIds.filter((id,i)=>!item.reflection[i]).length;
+if(unchecked)msg+=' Ada '+unchecked+' indikator refleksi diri yang belum dicentang; gunakan sebagai pengingat untuk meninjau kembali tulisanmu, bukan sebagai skor.';
+else msg+=' Semua indikator refleksi diri dicentang, tetapi ini bukan bukti jawaban benar.';
 item.feedback=msg;$('formativeFeedback').textContent=msg;$('formativeFeedback').hidden=false;
 });
-$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]={claim:'',evidence:'',revision:'',feedback:''};formativeRender();$('formativeClaim').focus();});
+$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]={claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]};formativeRender();$('formativeClaim').focus();});
 formativeRender();
 for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
 $('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
