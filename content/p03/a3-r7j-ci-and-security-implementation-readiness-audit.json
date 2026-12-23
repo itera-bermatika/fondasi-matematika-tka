@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7J",
+  "audited_commit": "fe953868a8d436d402e2121dc243cc332214a6d5",
+  "ci": {
+    "push": {
+      "run_id": 51249053509,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "run_id": 51249060772,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "meaning": "Workflow completed successfully; does not demonstrate deployed security controls or academic approval",
+    "individual_logs_inspected": false
+  },
+  "security_implementation_readiness": {
+    "gap_status": {
+      "G01": "OPEN_REQUIRES_INSTITUTIONAL_ACTION",
+      "G02": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING",
+      "G03": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING",
+      "G04": "OPEN_IMPLEMENTATION_AND_TESTING_PENDING",
+      "G05": "DESIGN_SPECIFIED_IMPLEMENTATION_PENDING"
+    },
+    "acceptance_criteria_defined": 10,
+    "acceptance_criteria_executed": 0,
+    "acceptance_criteria_passed": 0,
+    "real_intake_service_deployed": false,
+    "identity_provider_configured": false,
+    "private_evidence_store_verified": false,
+    "authorized_owners_appointed": false,
+    "production_security_approval": false,
+    "decision": "NOT_READY"
+  },
+  "deployment_decision": {
+    "status": "PENDING_HUMAN_DECISION",
+    "option_A": "Institutionally managed private review service; requires IT approval, SSO, protected storage, operations",
+    "option_B": "Controlled offline review with restricted institutional repository and signed register; requires accountable custodian and manual verification",
+    "recommendation": "Do not select or deploy without confirming institutional ownership, resources and data-protection requirements"
+  },
+  "next_actions": [
+    "Obtain formal choice of option A or B from accountable owner",
+    "Appoint academic process owner, technical owner, data custodian and security authority",
+    "Document operational requirements, threat model and retention policy",
+    "Implement selected controls in non-production environment",
+    "Execute AC01-AC10 with inspectable evidence and independent verification",
+    "Only then seek authorization for accepting real reviewer submissions"
+  ],
+  "academic_gate": {
+    "normative_signoffs": 0,
+    "prerequisite_signoffs": 0,
+    "real_review_intake": "BLOCKED",
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "main_changed": false
+}
