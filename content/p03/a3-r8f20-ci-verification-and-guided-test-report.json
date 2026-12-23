@@ -1,0 +1,51 @@
+{
+  "stage": "P03-A3-R8F20",
+  "title": "Verify accessible region-label regression CI and prepare guided manual test",
+  "verified_commit": "db5d0ffe3663e7a102294abd00fda8c17663cf5b",
+  "ci": {
+    "push": {
+      "run_id": 51265634151,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17633557949
+    },
+    "pull_request": {
+      "run_id": 51265640294,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17633688101
+    },
+    "source": "Inspected actual Chromium job log from push run",
+    "cases_passed": 3,
+    "cases_total": 3,
+    "failures": 0,
+    "eight_focus_positions": true,
+    "shift_tab": true,
+    "all_four_regions_bidirectional_pan": true,
+    "alternatives_visible": true,
+    "exercise_answer_leak": false,
+    "js_errors": 0,
+    "limitation": "Existing CI does not assert accessible names announced by real screen readers; screenshot artifacts inventoried but not visually re-inspected in R8F20."
+  },
+  "guided_manual_test": "content/p03/a3-r8f20-guided-manual-accessibility-test.md",
+  "manual_gate": {
+    "tests_total": 16,
+    "tests_executed": 0,
+    "native_browser_zoom": "NOT_TESTED",
+    "human_keyboard": "NOT_TESTED",
+    "screen_reader": "NOT_TESTED",
+    "student_testing": "NOT_TESTED"
+  },
+  "decision": {
+    "automated_regression": "PASS",
+    "manual_accessibility": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Assign tester and run guided Z01–Z06, K01–K05, S01–S05 on actual devices",
+    "Record anonymized evidence and address findings",
+    "Run learner formative sessions only after appropriate permissions and preparation"
+  ]
+}
