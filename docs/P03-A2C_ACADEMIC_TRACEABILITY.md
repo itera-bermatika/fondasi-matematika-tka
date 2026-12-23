@@ -50,3 +50,10 @@ Pemetaan **subelemen dan halaman** sudah diperiksa pada teks PDF. Kecocokan **ru
 - **101 indikator sisanya** (SD 30; SMP 30; SMA Wajib 20; SMA Lanjut 21) kini memiliki catatan individual pada `a2c1-remaining-101-review.json`: teks indikator dan kompetensi portal, kandidat elemen/subelemen normatif, rujukan halaman tercetak, serta pertanyaan pemeriksaan batasan materi yang spesifik menurut topik.
 - Pengujian `tests/test_p03_a2c1_remaining.py` memeriksa 9 + 101 = 110 identitas unik, tanpa duplikasi dan tanpa persetujuan akademik palsu.
 - **Belum selesai:** mengutip rumusan kompetensi normatif persis dari PDF untuk setiap baris, menentukan cocok/parsial/tidak cocok berdasarkan substansi, menyelesaikan pengecualian, mendapatkan sign-off akademik, dan memastikan CI lulus. Triase bukan sertifikasi kesesuaian.
+
+## P03-A2C-1B — Audit substansi SD (30 indikator)
+PDF Perkaban 47 yang diunggah telah diperiksa pada tabel **Matematika SD/MI**, halaman tercetak **13–15**. Hasil per indikator tersimpan dalam `content/p03/a2c1b-sd-competency-audit.json` dengan ringkasan: **22 sesuai, 7 sesuai sebagian, 1 perlu verifikasi, 0 tidak sesuai**. Keputusan adalah **provisional**, berdasar perbandingan teks indikator portal dengan cakupan tabel normatif; bukan pemeriksaan soal asli atau sign-off akademik.
+
+Pengecualian prioritas: indikator SD **#23** menyebut **lingkaran**, sedangkan batasan `Objek Geometri` dalam tabel halaman 14 secara eksplisit menyebut segitiga, segiempat, dan segibanyak. Perlu memeriksa apakah lingkaran digunakan sekadar objek pembanding atau menjadi kompetensi yang diujikan. Indikator **#8–11** menggunakan persamaan sederhana yang tidak tercantum sebagai subbutir eksplisit, sehingga kesesuaiannya dinilai parsial sampai model soal diperiksa. Indikator **#18** memakai neraca yang tidak disebut eksplisit, walaupun terkait berat benda.
+
+Pengujian integritas: `tests/test_p03_a2c1b_sd.py`. **SMP 30, SMA Wajib 25, dan SMA Lanjut 25 belum diaudit pada kedalaman yang sama dalam tahap 1B.** Seluruh hasil masih menunggu penelaahan independen dan CI.
