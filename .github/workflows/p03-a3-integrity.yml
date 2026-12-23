@@ -9,6 +9,7 @@ on:
       - 'scripts/check_p03_a3_integrity.py'
       - 'scripts/check_p03_a3_review_signoff.py'
       - 'scripts/check_p03_a3_review_forms.py'
+      - 'scripts/check_p03_a3_review_intake_design.py'
       - '.github/workflows/p03-a3-integrity.yml'
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - 'scripts/check_p03_a3_integrity.py'
       - 'scripts/check_p03_a3_review_signoff.py'
       - 'scripts/check_p03_a3_review_forms.py'
+      - 'scripts/check_p03_a3_review_intake_design.py'
       - '.github/workflows/p03-a3-integrity.yml'
   workflow_dispatch:
 
@@ -39,3 +41,5 @@ jobs:
         run: python scripts/check_p03_a3_review_signoff.py
       - name: Validate academic review CSV forms and import scenarios
         run: python scripts/check_p03_a3_review_forms.py
+      - name: Validate academic review intake and decision contract
+        run: python scripts/check_p03_a3_review_intake_design.py
