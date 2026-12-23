@@ -32,7 +32,7 @@ def locate_indicator_button(page, number):
     for i in range(rows.count()):
         row = rows.nth(i)
         text = row.inner_text(timeout=5000)
-        if re.search(r"\\(\\s*" + str(number) + r"\\s*\\)", text):
+        if re.search(r"\(\s*" + str(number) + r"\s*\)", text):
             matching.append(row)
     if len(matching) != 1:
         raise RuntimeError(f"Indicator {number}: expected exactly one matching row, found {len(matching)}")
