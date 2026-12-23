@@ -1,0 +1,51 @@
+{
+  "stage": "P03-A3-R8F12",
+  "title": "Responsive accessible semantic HTML alternatives for pilot mathematics diagrams",
+  "context": "R8F11 screenshot review found SVG labels not self-sufficiently legible at 200% CSS zoom.",
+  "implementation": {
+    "harness": "content/p03/a3-r8f5-visual-test-harness.html",
+    "commit": "6d4ba53ce62a3c80b2d5a6367ad0623e0b680470",
+    "alternatives": [
+      {
+        "unit": "SD",
+        "panel": "fraction equivalence",
+        "format": "HTML text equations 6/8=3/4 and 2/5=4/10"
+      },
+      {
+        "unit": "SD",
+        "panel": "worked example",
+        "format": "HTML description and equation 6/8=3/4"
+      },
+      {
+        "unit": "SD",
+        "panel": "exercise L2",
+        "format": "HTML text prompt and CSS grid with B/K labels, no worked solution"
+      },
+      {
+        "unit": "SMP",
+        "panel": "linear equation",
+        "format": "HTML ordered steps 2x+6=14 to x=4"
+      }
+    ]
+  },
+  "test": {
+    "script": "scripts/test-p03-a3-r8f6-browser.cjs",
+    "commit": "3688329be287a20a05f10609c13ecee76c6a21cf",
+    "added_assertions": [
+      "Four HTML alternatives exist and fit within viewport",
+      "Exercise HTML does not contain explicit 9/12=3/4 answer"
+    ],
+    "execution": "PENDING_CI_VERIFICATION"
+  },
+  "limits": [
+    "HTML alternatives exist in test harness, not yet integrated into student-facing unit renderer.",
+    "No native browser zoom or screen-reader manual test performed.",
+    "Student readability and independent academic signoff still pending."
+  ],
+  "decision": {
+    "finding_R8F9_F01": "MITIGATED_IN_HARNESS_PENDING_RENDER_VERIFICATION",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
