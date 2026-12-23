@@ -1,0 +1,40 @@
+{
+  "stage": "P03-A3-R8E4",
+  "version": "1.0.0",
+  "title": "CI integration and pilot data quality checks",
+  "workflow": ".github/workflows/p03-a3-r8e4-pilot-data-validation.yml",
+  "validator": "scripts/validate-p03-a3-r8e3.cjs",
+  "coverage": [
+    "Required normalized schema fields",
+    "Unique exercise and asset identifiers",
+    "Exercise-to-rubric mapping and score totals",
+    "SVG file existence, title and description, and simple active-content screening",
+    "Diagnostic answer key and nonblocking policy",
+    "Pending approval flags and DO_NOT_FREEZE"
+  ],
+  "github_commit": "75148172e463af265f4d9b9520fea5de4e7f8fcb",
+  "github_runs_checked": {
+    "push": 0,
+    "pull_request": 0,
+    "interpretation": "No workflow runs returned for the commit at check time; CI pass is not established."
+  },
+  "checks_not_covered": [
+    "Mathematical proof and solution correctness",
+    "Regulatory verbatim source verification",
+    "Independent academic review",
+    "Browser visual and screen reader testing",
+    "Student readability and usability"
+  ],
+  "status": "CI_WORKFLOW_COMMITTED_EXECUTION_NOT_VERIFIED",
+  "decision": {
+    "production": "CONTROLLED_DRAFT_ONLY",
+    "publish": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next_steps": [
+    "Observe or manually dispatch workflow and inspect its logs.",
+    "Fix any CI failures.",
+    "Conduct independent academic and regulatory verification before publishing."
+  ]
+}
