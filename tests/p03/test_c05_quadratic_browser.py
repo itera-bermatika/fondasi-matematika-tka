@@ -121,7 +121,7 @@ class QuadraticBrowserTests(unittest.TestCase):
     def test_adaptive_feedback_empty_and_partial(self):
         self.page.locator("#guideCheck").click()
         self.assertIn("Tuliskan dulu", self.page.locator("#guideFeedback").inner_text())
-        self.page.locator("#guideAnswer").fill("Atas dan bawah terlihat pada grafik, tetapi saya belum menjelaskan ekstrem.")
+        self.page.locator("#guideAnswer").fill("Arah buka atas dan bawah tampak berbeda, dan saya menyebut minimum serta maksimum.")
         self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
         self.page.locator("#guideCheck").click()
         self.assertIn("Ini bukan verifikasi jawaban", self.page.locator("#guideFeedback").inner_text())
