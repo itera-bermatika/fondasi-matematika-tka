@@ -21,6 +21,16 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <header><p class="meta">Fondasi Matematika TKA · SMA Matematika Wajib · Prototipe internal P03-C07 (berbasis C04)</p>
 <h1>Laboratorium interaktif fungsi kuadrat</h1>
 <p>Eksplorasi hubungan koefisien, grafik, tabel nilai, sumbu simetri, dan titik puncak. Ini <strong>bukan</strong> simulasi ujian atau materi yang telah disahkan untuk pilot.</p></header>
+<nav class="panel" aria-labelledby="alurTitle" id="alur"><h2 id="alurTitle">Alur pembelajaran terpadu</h2>
+<p>Pilih tahap untuk berpindah bagian. Urutan ini merupakan panduan belajar, bukan syarat kelulusan. Semua pekerjaan tetap dapat diperbaiki.</p>
+<ol id="learningStages">
+<li>Eksplorasi grafik dan tabel — <button type="button" id="flowExplore">Ke eksplorasi</button></li>
+<li>Susun dugaan dan minta bantuan bertahap — <button type="button" id="flowGuide">Ke eksplorasi terbimbing</button></li>
+<li>Catat dugaan, bukti, dan revisi — <button type="button" id="flowFormative">Ke evaluasi formatif</button></li>
+<li>Refleksikan empat indikator — <button type="button" id="flowReflect">Ke rubrik refleksi</button></li>
+</ol>
+<p id="learningProgress" class="note" role="status" aria-live="polite">Catatan pembelajaran belum dimulai. Tidak ada skor atau keputusan kelulusan.</p>
+</nav>
 <section class="panel" aria-labelledby="pengaturan"><h2 id="pengaturan">1. Ubah koefisien</h2>
 <fieldset><legend>Fungsi y = ax² + bx + c</legend>
 <div class="control"><label for="a">Koefisien a: <output id="oa" for="a">1</output></label><input id="a" type="range" min="-3" max="3" step="0.5" value="1" aria-describedby="aHelp"><span class="meta" id="aHelp">a tidak boleh 0 agar tetap fungsi kuadrat. Saat mencapai nol, slider kembali ke nilai bukan nol sebelumnya.</span></div>
@@ -201,10 +211,26 @@ guideDiagnosisNotes[step]='Diagnosis sementara: '+diagnosis.label+'. Tahap bantu
 $('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;
 $('guideDiagnosis').textContent=guideDiagnosisNotes[step];$('guideDiagnosis').hidden=false;
 });
-$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;guideFeedbackNotes[guideIndex]='';guideDiagnosisNotes[guideIndex]='';guideAttempts[guideIndex]=0;$('guideFeedback').textContent='';$('guideFeedback').hidden=true;$('guideDiagnosis').textContent='';$('guideDiagnosis').hidden=true});
+$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;learningProgress();guideFeedbackNotes[guideIndex]='';guideDiagnosisNotes[guideIndex]='';guideAttempts[guideIndex]=0;$('guideFeedback').textContent='';$('guideFeedback').hidden=true;$('guideDiagnosis').textContent='';$('guideDiagnosis').hidden=true});
 $('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
 for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
 guideRender();
+function learningProgress(){
+const guided=guideNotes.filter(v=>v.trim()).length;
+const item=formativeNotes[formativeIndex];
+const sections=[item.claim,item.evidence,item.revision].filter(v=>v.trim()).length;
+const reflection=item.reflection.filter(Boolean).length;
+$('learningProgress').textContent='Catatan sementara: '+guided+' dari 3 langkah eksplorasi terbimbing terisi; tugas formatif '+(formativeIndex+1)+': '+sections+' dari 3 bagian ditulis; '+reflection+' dari 4 indikator refleksi dicentang. Angka ini hanya jumlah isian, bukan skor atau bukti penguasaan.';
+}
+function goToLearning(target){
+const el=$(target);
+el.scrollIntoView({block:'start',behavior:'auto'});
+if(target==='refleksi')$('guideTitle').focus();
+else if(target==='formativeRubric')$('rubricClaim').focus();
+else if(target==='formatif')$('formativeTask').focus();
+else $('a').focus();
+}
+[['flowExplore','pengaturan'],['flowGuide','refleksi'],['flowFormative','formatif'],['flowReflect','formativeRubric']].forEach(([id,target])=>$(id).addEventListener('click',()=>goToLearning(target)));
 const formativePrompts=[
 'Bandingkan a positif dan negatif dengan b,c tetap. Apakah jenis ekstrem berubah? Sertakan contoh dari grafik.',
 'Pertahankan a dan c; bandingkan dua nilai b. Apa yang dapat disimpulkan tentang posisi sumbu simetri?',
@@ -219,14 +245,15 @@ const item=formativeNotes[formativeIndex];
 $('formativePrompt').textContent=formativePrompts[formativeIndex];
 for(const [id,key] of formativeFields)$(id).value=item[key];
 rubricIds.forEach((id,i)=>{$(id).checked=item.reflection[i]});
+learningProgress();
 $('formativeFeedback').textContent=item.feedback;
 $('formativeFeedback').hidden=!item.feedback;
 $('formativeStatus').textContent='Tugas '+(formativeIndex+1)+' dari 3. Belum ada penilaian kebenaran atau skor.';
 }
-rubricIds.forEach((id,i)=>$(id).addEventListener('change',()=>{const item=formativeNotes[formativeIndex];item.reflection[i]=$(id).checked;item.feedback='';$('formativeFeedback').textContent='';$('formativeFeedback').hidden=true;}));
+rubricIds.forEach((id,i)=>$(id).addEventListener('change',()=>{const item=formativeNotes[formativeIndex];item.reflection[i]=$(id).checked;learningProgress();item.feedback='';$('formativeFeedback').textContent='';$('formativeFeedback').hidden=true;}));
 $('formativeTask').addEventListener('change',()=>{formativeIndex=Number($('formativeTask').value);formativeRender();});
 for(const [id,key] of formativeFields)$(id).addEventListener('input',()=>{
-const item=formativeNotes[formativeIndex];item[key]=$(id).value;item.feedback='';
+const item=formativeNotes[formativeIndex];item[key]=$(id).value;learningProgress();item.feedback='';
 $('formativeFeedback').hidden=true;$('formativeFeedback').textContent='';
 });
 $('formativeCheck').addEventListener('click',()=>{
