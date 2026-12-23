@@ -258,6 +258,30 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertEqual(self.page.locator("#formativeClaim").input_value(), "")
         self.assertTrue(self.page.locator("#formativeFeedback").is_hidden())
 
+    def test_formative_rubric_reflection_not_scoring(self):
+        self.page.locator("#formativeCheck").click()
+        self.assertIn("4 indikator refleksi", self.page.locator("#formativeFeedback").inner_text())
+        for selector in ["#rubricClaim", "#rubricEvidence", "#rubricLogic", "#rubricRevision"]:
+            self.page.locator(selector).check()
+        self.page.locator("#formativeCheck").click()
+        self.assertIn("bukan bukti jawaban benar", self.page.locator("#formativeFeedback").inner_text())
+        self.assertNotIn("Lulus", self.page.locator("#formativeFeedback").inner_text())
+
+    def test_formative_rubric_isolated_and_reset(self):
+        self.page.locator("#rubricClaim").check()
+        self.page.locator("#formativeTask").select_option("1")
+        self.assertFalse(self.page.locator("#rubricClaim").is_checked())
+        self.page.locator("#rubricEvidence").check()
+        self.page.locator("#formativeTask").select_option("0")
+        self.assertTrue(self.page.locator("#rubricClaim").is_checked())
+        self.assertFalse(self.page.locator("#rubricEvidence").is_checked())
+        self.page.locator("#formativeClear").click()
+        self.assertFalse(self.page.locator("#rubricClaim").is_checked())
+        self.page.locator("#formativeTask").select_option("1")
+        self.assertTrue(self.page.locator("#rubricEvidence").is_checked())
+        self.page.reload()
+        self.assertFalse(self.page.locator("#rubricEvidence").is_checked())
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
