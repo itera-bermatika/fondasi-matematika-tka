@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P03-C04 — Laboratorium Fungsi Kuadrat SMA (Draf Internal)</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172638;background:#f6f8fb;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}.skip{position:absolute;top:-100px;left:1rem;background:white;padding:.5rem;z-index:5}.skip:focus{top:0}
+main{max-width:1080px;margin:auto;padding:1.25rem}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}.panel{background:white;border:1px solid #d7dfe8;border-radius:12px;padding:1rem;margin:1rem 0}
+fieldset{border:1px solid #c6d2de;border-radius:8px;display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));padding:1rem}legend{font-weight:700}
+.control label{display:block;font-weight:650}.control input[type=range]{width:100%;accent-color:#155e9c}.control output{font-variant-numeric:tabular-nums}button,select{font:inherit;padding:.45rem .7rem;border-radius:6px;border:1px solid #60758a;background:white;color:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f29e38;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:1rem}@media(max-width:760px){.layout{grid-template-columns:1fr}}
+svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radius:8px}#curve{fill:none;stroke:#1764a5;stroke-width:2.8;stroke-linejoin:round}#axisX,#axisY{stroke:#273a4c;stroke-width:1.3}#symmetry{stroke:#9a4b13;stroke-width:1.8;stroke-dasharray:5 4}.gridline{stroke:#e3e9ef;stroke-width:1}.tick{fill:#526477;font-size:10px}.point{fill:#c23e36;stroke:white;stroke-width:1.2}.note{color:#4b5b6c;font-size:.95rem}.warn{border-left:4px solid #a56b11;padding:.5rem .75rem;background:#fff9e9}.equation{font-weight:750;font-size:1.15rem;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c6d2de;padding:.4rem;text-align:center}th{background:#edf3f8}#announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}.meta{font-size:.9rem;color:#526477}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langsung ke materi</a>
+<main id="utama">
+<header><p class="meta">Fondasi Matematika TKA · SMA Matematika Wajib · Prototipe internal P03-C04</p>
+<h1>Laboratorium interaktif fungsi kuadrat</h1>
+<p>Eksplorasi hubungan koefisien, grafik, tabel nilai, sumbu simetri, dan titik puncak. Ini <strong>bukan</strong> simulasi ujian atau materi yang telah disahkan untuk pilot.</p></header>
+<section class="panel" aria-labelledby="pengaturan"><h2 id="pengaturan">1. Ubah koefisien</h2>
+<fieldset><legend>Fungsi y = ax² + bx + c</legend>
+<div class="control"><label for="a">Koefisien a: <output id="oa" for="a">1</output></label><input id="a" type="range" min="-3" max="3" step="0.5" value="1"><span class="meta">a tidak boleh 0 agar tetap fungsi kuadrat.</span></div>
+<div class="control"><label for="b">Koefisien b: <output id="ob" for="b">-4</output></label><input id="b" type="range" min="-6" max="6" step="0.5" value="-4"></div>
+<div class="control"><label for="c">Koefisien c: <output id="oc" for="c">3</output></label><input id="c" type="range" min="-6" max="6" step="0.5" value="3"></div>
+</fieldset>
+<div class="row" style="margin-top:.8rem"><button id="reset" type="button">Kembalikan contoh awal</button><label for="domain">Domain yang ditampilkan</label><select id="domain"><option value="real">Bilangan real (kurva)</option><option value="sample">Himpunan {0, 1, 2, 3, 4} (lima titik)</option></select></div>
+<p id="formula" class="equation" aria-live="off">f(x) = x² − 4x + 3</p>
+<p class="warn" id="clip">Jendela grafik dibatasi x dari −6 sampai 6 dan y dari −12 sampai 12. Bagian grafik di luar jendela tidak terlihat; ini bukan batas domain atau range.</p>
+</section>
+<div class="layout">
+<section class="panel" aria-labelledby="grafik"><h2 id="grafik">2. Grafik dan sumbu</h2>
+<svg id="plot" viewBox="0 0 600 450" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Grafik fungsi kuadrat</title><desc id="svgdesc">Grafik berubah saat koefisien diubah. Deskripsi numerik lengkap tersedia di panel sebelah dan tabel nilai.</desc>
+<defs><clipPath id="viewport"><rect x="46" y="18" width="528" height="396"/></clipPath></defs>
+<g id="grid"></g><g clip-path="url(#viewport)"><path id="axisX"></path><path id="axisY"></path><path id="symmetry"></path><path id="curve"></path><g id="samples"></g><circle id="vertexDot" class="point" r="5"/></g>
+<text x="580" y="237" text-anchor="end" class="tick">x</text><text x="54" y="14" class="tick">y</text>
+</svg>
+<p class="note">Garis putus-putus: sumbu simetri. Titik merah: titik puncak jika berada dalam jendela. Pada domain terbatas, hanya lima titik yang merupakan grafik fungsi.</p></section>
+<section class="panel" aria-labelledby="analisis"><h2 id="analisis">3. Baca hasilnya</h2>
+<dl><dt><strong>Sumbu simetri</strong></dt><dd id="symText"></dd><dt><strong>Titik puncak</strong></dt><dd id="vertexText"></dd><dt><strong>Arah buka</strong></dt><dd id="openingText"></dd><dt><strong>Domain</strong></dt><dd id="domainText"></dd><dt><strong>Kodomain yang dideklarasikan</strong></dt><dd id="codomainText"></dd><dt><strong>Range</strong></dt><dd id="rangeText"></dd></dl>
+<p class="note">Kodomain sengaja dinyatakan ℝ untuk kedua pilihan. Range bergantung pada domain dan koefisien.</p></section>
+</div>
+<section class="panel" aria-labelledby="tabel"><h2 id="tabel">4. Tabel nilai</h2><p>Nilai pada x = 0, 1, 2, 3, 4. Untuk domain real, ini hanya <em>sampel</em>, bukan seluruh grafik.</p>
+<table><caption id="tableCaption">Nilai fungsi untuk lima masukan</caption><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody id="values"></tbody></table></section>
+<section class="panel" aria-labelledby="refleksi"><h2 id="refleksi">5. Pertanyaan terbimbing</h2>
+<ol><li>Ubah a menjadi negatif. Bagaimana arah buka dan jenis ekstrem berubah?</li><li>Ubah b sambil mempertahankan a dan c. Apa yang terjadi pada posisi sumbu simetri?</li><li>Bandingkan domain real dengan himpunan lima bilangan. Mengapa grafiknya berbeda?</li><li>Apakah kodomain selalu sama dengan range? Jelaskan menggunakan contoh pada layar.</li></ol>
+<p class="note">Tidak ada penilaian otomatis atau penyimpanan jawaban. Diskusikan alasan matematis, bukan sekadar posisi kurva.</p></section>
+<p class="meta">Status: DRAFT · UNREVIEWED · NOT_FOR_STUDENT_PILOT · DO_NOT_FREEZE / NO_GO. Berkas mandiri, tanpa pustaka eksternal, pelacakan, atau koneksi server.</p>
+<div id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+</main>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), ns='http://www.w3.org/2000/svg', xs=[0,1,2,3,4], bounds={xmin:-6,xmax:6,ymin:-12,ymax:12}, W=528,H=396,L=46,T=18;
+const n=v=>Math.abs(v)<1e-9?0:Number(v.toFixed(4)),fmt=v=>String(n(v)).replace('-', '−'),xy=(x,y)=>[L+(x-bounds.xmin)/12*W,T+(bounds.ymax-y)/24*H];
+const val=(a,b,c,x)=>a*x*x+b*x+c;
+const node=(tag,attrs,parent)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));parent.appendChild(e);return e};
+function render(){
+let a=Number($('a').value),b=Number($('b').value),c=Number($('c').value),mode=$('domain').value;
+if(a===0){a=Number($('a').dataset.lastNonzero||1);$('a').value=String(a)}else $('a').dataset.lastNonzero=String(a);
+for(const [id,v] of [['oa',a],['ob',b],['oc',c]])$(id).textContent=fmt(v);
+const vX=-b/(2*a),vY=val(a,b,c,vX),up=a>0;
+$('formula').textContent='f(x) = '+fmt(a)+'x² '+(b<0?'− ':'+ ')+fmt(Math.abs(b))+'x '+(c<0?'− ':'+ ')+fmt(Math.abs(c));
+$('symText').textContent='x = '+fmt(vX);$('vertexText').textContent='('+fmt(vX)+', '+fmt(vY)+')';
+$('openingText').textContent=up?'Ke atas; titik puncak adalah minimum.':'Ke bawah; titik puncak adalah maksimum.';
+$('domainText').textContent=mode==='real'?'ℝ':'{0, 1, 2, 3, 4}';
+$('codomainText').textContent='ℝ';
+const outputs=xs.map(x=>n(val(a,b,c,x)));
+const unique=[...new Set(outputs)].sort((x,y)=>x-y);
+$('rangeText').textContent=mode==='real'?(up?'['+fmt(vY)+', ∞)':'(−∞, '+fmt(vY)+']'):'{'+unique.map(fmt).join(', ')+'}';
+$('values').replaceChildren(...xs.map((x,i)=>{const tr=document.createElement('tr');for(const v of [x,outputs[i]]){const td=document.createElement('td');td.textContent=fmt(v);tr.appendChild(td)}return tr}));
+const grid=$('grid');grid.replaceChildren();for(let x=-6;x<=6;x+=2){let p=xy(x,0);node('line',{x1:p[0],x2:p[0],y1:T,y2:T+H,class:'gridline'},grid);let t=node('text',{x:p[0],y:T+H+15,'text-anchor':'middle',class:'tick'},grid);t.textContent=fmt(x)}
+for(let y=-12;y<=12;y+=4){let p=xy(0,y);node('line',{x1:L,x2:L+W,y1:p[1],y2:p[1],class:'gridline'},grid);let t=node('text',{x:L-7,y:p[1]+3,'text-anchor':'end',class:'tick'},grid);t.textContent=fmt(y)}
+const p0=xy(0,0);$('axisX').setAttribute('d','M '+L+' '+p0[1]+' H '+(L+W));$('axisY').setAttribute('d','M '+p0[0]+' '+T+' V '+(T+H));
+$('symmetry').setAttribute('d',vX>=-6&&vX<=6?'M '+xy(vX,0)[0]+' '+T+' V '+(T+H):'');
+$('curve').setAttribute('d',mode==='real'?Array.from({length:481},(_,i)=>{const x=-6+i/40,p=xy(x,val(a,b,c,x));return(i?'L':'M')+p[0].toFixed(2)+' '+p[1].toFixed(2)}).join(' '):'');
+const samples=$('samples');samples.replaceChildren();if(mode==='sample')xs.forEach(x=>{const p=xy(x,val(a,b,c,x));node('circle',{cx:p[0],cy:p[1],r:5,class:'point'},samples)});
+const vertexVisible=mode==='real'&&vX>=-6&&vX<=6&&vY>=-12&&vY<=12;
+$('vertexDot').setAttribute('visibility',vertexVisible?'visible':'hidden');if(vertexVisible){const p=xy(vX,vY);$('vertexDot').setAttribute('cx',p[0]);$('vertexDot').setAttribute('cy',p[1])}
+$('svgdesc').textContent='Fungsi '+$('formula').textContent+'. Domain '+$('domainText').textContent+'. Sumbu simetri x = '+fmt(vX)+'. Puncak ('+fmt(vX)+', '+fmt(vY)+'). '+(mode==='real'?'Kurva parabola.':'Grafik hanya lima titik diskret.')+' Tabel nilai tersedia setelah grafik.';
+$('announcer').textContent='Grafik diperbarui. '+$('symText').textContent+', titik puncak '+$('vertexText').textContent+', range '+$('rangeText').textContent+'.';
+}
+for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
+render();
+})();
+</script>
+</body></html>
