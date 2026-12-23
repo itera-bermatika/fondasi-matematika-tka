@@ -1,0 +1,691 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R8B3",
+  "scope": "Complete targeted bullet and limitation comparison of 23 pending R8B2 rows",
+  "source_method": "Official Perkaban 47/2025 PDF mathematics tables printed pp13-15,21-25 and Perkaban 45/2025 PDF mathematics tables printed pp14-18 read in local PDF text layout. This is semantic bullet-topic comparison, not verbatim transcription or independent signoff.",
+  "rows": [
+    {
+      "id": "sd-s01",
+      "level": "SD",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "pecahan senilai dengan gambar/simbol",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "membandingkan dan mengurutkan pecahan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "pecahan sederhana/desimal/persen",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "empat operasi bilangan cacah",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "tambah-kurang pecahan; kali-bagi pecahan dengan bilangan asli",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "kelipatan/faktor/KPK/FPB",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sd-s02",
+      "level": "SD",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "bentuk bangun datar",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "konstruksi bangun ruang dan visualisasi spasial tampak depan/atas/samping",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "batasan segitiga/segiempat/segibanyak",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "batasan kubus/balok/gabungan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sd-s03",
+      "level": "SD",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        15
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "panjang dan konversi satuan baku",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "volume dan konversi satuan baku",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "berat dan konversi satuan baku",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "waktu dan konversi satuan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "kecepatan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "keliling/luas segitiga-segiempat-segibanyak",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "volume kubus/balok/gabungan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "besar sudut",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "penaksiran ukuran",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sd-s04",
+      "level": "SD",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "penyajian gambar/piktogram/diagram batang/tabel frekuensi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "pengambilan informasi dan penggunaan data",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s02",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "persamaan linear satu variabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "pertidaksamaan linear satu variabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "sistem persamaan linear dua variabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s03",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "bentuk aljabar",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "komutatif/asosiatif/distributif",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s04",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "relasi dan fungsi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "domain/kodomain/range",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "penyajian relasi dan fungsi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s05",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "barisan berhingga bilangan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "deret berhingga bilangan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s06",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "hubungan sudut dua garis berpotongan dan garis sejajar dipotong transversal",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "besar sudut segitiga",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "Pythagoras",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "kekongruenan/kesebangunan bangun datar",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "jaring-jaring prisma/tabung/limas/kerucut",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s07",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "transformasi tunggal refleksi/translasi/rotasi/dilatasi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "objek titik/garis/bangun datar pada bidang",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s08",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "keliling/luas daerah segibanyak/lingkaran/gabungan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "volume prisma/limas/bola",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "tidak memperluas cakupan menjadi luas permukaan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s09",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "merumuskan pertanyaan, menyajikan dan menafsirkan data",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "mean/median/modus/jangkauan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "membandingkan ukuran pemusatan/penyebaran kelompok",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "batasan diagram batang/garis/lingkaran/tabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "smp-s10",
+      "level": "SMP",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        25,
+        25
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "peluang kejadian tunggal",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "frekuensi relatif kejadian tunggal",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "jenis dan sifat bilangan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "empat operasi dan sifat komutatif/asosiatif/distributif",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "bilangan real termasuk bilangan asli berpangkat bulat/pecahan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "sistem persamaan linear multivariabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "sistem pertidaksamaan linear multivariabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "program linear",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "maksimum tiga variabel",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "domain/kodomain/range/representasi fungsi linear/kuadrat/rasional",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "invers fungsi dan representasi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "komposisi fungsi dan representasi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "identifikasi analitis dan grafis",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "barisan/deret aritmetika",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "barisan/deret geometri",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "pertumbuhan/peluruhan/bunga tunggal/majemuk",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "hubungan sudut/garis/bidang",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "hubungan objek geometri pada bangun datar/ruang",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "kesebangunan/kekongruenan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "Pythagoras",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "batasan bangun datar/ruang",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "translasi/refleksi/rotasi/dilatasi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "komposisi transformasi dari titik",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "keliling dan luas bangun datar",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "volume dan luas permukaan bangun ruang",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "jarak antar objek geometri",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "sinus/kosinus/tangen",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "kotangen/sekan/kosekan",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "diagram batang/garis/lingkaran, grafik, tabel dan bentuk visual",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "ukuran pemusatan/penyebaran data tunggal dan kelompok",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "aturan penjumlahan/perkalian/permutasi/kombinasi",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": "Editorial says diagram/grafik/tabel but does not explicitly enumerate official 'bentuk visual' and the three named diagram types; add explicit wording for traceability.",
+      "classification": "MINOR_EDITORIAL_SPECIFICITY",
+      "verbatim_verified": false
+    },
+    {
+      "id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        18,
+        18
+      ],
+      "official_bullet_topic_checklist": [
+        {
+          "topic": "peluang kejadian tunggal",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        },
+        {
+          "topic": "peluang kejadian majemuk",
+          "editorial_coverage": "PRESENT_OR_EQUIVALENT"
+        }
+      ],
+      "limitation_status": "ALIGNED_WITH_OFFICIAL_TABLE",
+      "editorial_discrepancy": null,
+      "classification": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "verbatim_verified": false
+    }
+  ],
+  "counts": {
+    "rows_checked": 23,
+    "topic_checks": 78,
+    "no_substantive_discrepancy": 22,
+    "minor_editorial_specificity": 1,
+    "verbatim_verified": 0,
+    "independent_signoffs": 0
+  },
+  "findings": [
+    {
+      "id": "sma_wajib-s09",
+      "severity": "LOW",
+      "type": "EDITORIAL_SPECIFICITY",
+      "recommendation": "Explicitly list diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual in editorial scope. No expansion of official coverage."
+    }
+  ],
+  "remaining_work": [
+    "Cross-check official exact wording and source limitations with a verbatim evidence register before normative freeze",
+    "Reconcile 8 R8B2 rows at the same bullet-level evidence granularity",
+    "Review any future editorial edits against source PDF"
+  ],
+  "gate": {
+    "academic_freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true,
+    "real_review_service": "PAUSED"
+  }
+}
