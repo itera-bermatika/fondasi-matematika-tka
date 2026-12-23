@@ -124,7 +124,7 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.page.locator("#guideAnswer").fill("Arah buka atas dan bawah tampak berbeda, dan saya menyebut minimum serta maksimum.")
         self.assertTrue(self.page.locator("#guideFeedback").is_hidden())
         self.page.locator("#guideCheck").click()
-        self.assertIn("Ini bukan verifikasi jawaban", self.page.locator("#guideFeedback").inner_text())
+        self.assertIn("bukan verifikasi jawaban", self.page.locator("#guideFeedback").inner_text())
         self.assertNotIn("Jawaban benar", self.page.locator("#guideFeedback").inner_text())
 
     def test_feedback_per_step_and_no_persistence(self):
@@ -165,6 +165,37 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.page.locator("#guideAnswer").fill("Saya mencoba mengamati sumbu dan sebab lain yang mungkin terjadi.")
         self.page.locator("#guideCheck").click()
         self.assertIn("Tuliskan dua nilai b", self.page.locator("#guideFeedback").inner_text())
+
+    def test_diagnostic_levels_incomplete_and_misconception(self):
+        self.page.locator("#guideCheck").click()
+        self.assertIn("belum cukup", self.page.locator("#guideDiagnosis").inner_text())
+        self.page.locator("#guideAnswer").fill("Ketika a positif, parabola membuka ke bawah dan puncak maksimum.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("indikasi miskonsepsi", self.page.locator("#guideDiagnosis").inner_text())
+        self.assertIn("Tahap bantuan 1", self.page.locator("#guideDiagnosis").inner_text())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Tahap bantuan 2", self.page.locator("#guideDiagnosis").inner_text())
+        self.assertIn("Bandingkan contoh a=1", self.page.locator("#guideFeedback").inner_text())
+
+    def test_diagnostic_clarification_and_reset_on_edit(self):
+        self.page.locator("#guideAnswer").fill("Saya tidak yakin apakah puncak minimum ketika a positif.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Perlu klarifikasi", self.page.locator("#guideDiagnosis").inner_text())
+        self.page.locator("#guideAnswer").fill("Saat a positif grafik membuka ke atas dan puncak minimum.")
+        self.assertTrue(self.page.locator("#guideDiagnosis").is_hidden())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Tahap bantuan 1", self.page.locator("#guideDiagnosis").inner_text())
+        self.assertIn("belum dinilai", self.page.locator("#guideDiagnosis").inner_text())
+
+    def test_diagnostic_state_separate_by_step_and_reload(self):
+        self.page.locator("#guideAnswer").fill("Ketika a positif, parabola membuka ke bawah dan puncak maksimum.")
+        self.page.locator("#guideCheck").click()
+        self.page.locator("#guideNext").click()
+        self.assertTrue(self.page.locator("#guideDiagnosis").is_hidden())
+        self.page.locator("#guidePrev").click()
+        self.assertIn("indikasi miskonsepsi", self.page.locator("#guideDiagnosis").inner_text())
+        self.page.reload()
+        self.assertTrue(self.page.locator("#guideDiagnosis").is_hidden())
 
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
