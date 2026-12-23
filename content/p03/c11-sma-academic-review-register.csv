@@ -1,0 +1,11 @@
+review_id,aspect,reviewer_id,reviewer_role,review_date,evidence_reference,finding,severity,recommendation,decision,remediation_reference,verification_reference,verified_by,verified_date
+AR-01,"Kesesuaian matriks TKA SMA Wajib",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-02,"Kebenaran matematika",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-03,"Representasi aljabar tabel grafik",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-04,"Urutan Guided Learning",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-05,"Kualitas petunjuk",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-06,"Kualitas butir inti",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-07,"Cakupan pengayaan",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-08,"Rubrik analitik",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-09,"Aksesibilitas matematis",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
+AR-10,"Kesiapan pilot",,,,,,NOT_ASSESSED,,NOT_REVIEWED,,,,
