@@ -39,7 +39,7 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <g id="grid"></g><g clip-path="url(#viewport)"><path id="axisX"></path><path id="axisY"></path><path id="symmetry"></path><path id="curve"></path><g id="samples"></g><circle id="vertexDot" class="point" r="5"/></g>
 <text x="580" y="237" text-anchor="end" class="tick">x</text><text x="54" y="14" class="tick">y</text>
 </svg>
-<p class="note">Garis putus-putus: sumbu simetri. Titik merah: titik puncak jika berada dalam jendela. Pada domain terbatas, hanya lima titik yang merupakan grafik fungsi.</p></section>
+<p class="note">Garis putus-putus: sumbu simetri parabola pada domain real. Titik merah: titik puncak jika berada dalam jendela dan domain real. Pada domain diskret, hanya lima titik yang merupakan grafik; puncak parabola perpanjangan tidak harus termasuk domain.</p></section>
 <section class="panel" aria-labelledby="analisis"><h2 id="analisis">3. Baca hasilnya</h2>
 <dl><dt><strong>Sumbu simetri</strong></dt><dd id="symText"></dd><dt><strong>Titik puncak</strong></dt><dd id="vertexText"></dd><dt><strong>Arah buka</strong></dt><dd id="openingText"></dd><dt><strong>Domain</strong></dt><dd id="domainText"></dd><dt><strong>Kodomain yang dideklarasikan</strong></dt><dd id="codomainText"></dd><dt><strong>Range</strong></dt><dd id="rangeText"></dd></dl>
 <p class="note">Kodomain sengaja dinyatakan ℝ untuk kedua pilihan. Range bergantung pada domain dan koefisien.</p></section>
@@ -75,8 +75,9 @@ if(a===0){a=Number($('a').dataset.lastNonzero||1);$('a').value=String(a)}else $(
 for(const [id,v] of [['oa',a],['ob',b],['oc',c]])$(id).textContent=fmt(v);
 const vX=-b/(2*a),vY=val(a,b,c,vX),up=a>0;
 $('formula').textContent='f(x) = '+fmt(a)+'x² '+(b<0?'− ':'+ ')+fmt(Math.abs(b))+'x '+(c<0?'− ':'+ ')+fmt(Math.abs(c));
-$('symText').textContent='x = '+fmt(vX);$('vertexText').textContent='('+fmt(vX)+', '+fmt(vY)+')';
-$('openingText').textContent=up?'Ke atas; titik puncak adalah minimum.':'Ke bawah; titik puncak adalah maksimum.';
+$('symText').textContent='x = '+fmt(vX)+(mode==='sample'?' (sumbu parabola perpanjangan pada ℝ)':'');$('vertexText').textContent='('+fmt(vX)+', '+fmt(vY)+')'+(mode==='sample'?' (puncak parabola perpanjangan pada ℝ; mungkin bukan titik domain)':'');
+const discreteValues=xs.map(x=>val(a,b,c,x));
+$('openingText').textContent=mode==='real'?(up?'Ke atas; titik puncak adalah minimum.':'Ke bawah; titik puncak adalah maksimum.'):'Bentuk parabola perpanjangan '+(up?'membuka ke atas.':'membuka ke bawah.')+' Pada domain diskret, nilai minimum = '+fmt(Math.min(...discreteValues))+' dan maksimum = '+fmt(Math.max(...discreteValues))+'.';
 $('domainText').textContent=mode==='real'?'ℝ':'{0, 1, 2, 3, 4}';
 $('codomainText').textContent='ℝ';
 const outputs=xs.map(x=>n(val(a,b,c,x)));
