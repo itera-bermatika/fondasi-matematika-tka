@@ -43,7 +43,7 @@
 <div class="row"><button type="button" id="linearFormCheck">Periksa kelengkapan</button><button type="button" id="linearFormClear">Kosongkan evaluasi</button></div><p id="linearFormFeedback" role="status" hidden></p>
 </section>
 <p class="note">Semua isian hanya ada dalam memori halaman. Tidak ada pengiriman, penyimpanan permanen, skor, ataupun keputusan benar/salah.</p>
-</main><script>
+</main><script src="assets/c28-shared-learning.js"></script><script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
 const flowTargets=[['linearFlowExplore','m'],['linearFlowGuide','linearGuideAnswer'],['linearFlowFormative','linearClaim'],['linearFlowReflect','linearReflectClaim']];
@@ -78,8 +78,9 @@ $('linearGuideClear').addEventListener('click',()=>{$('linearGuideAnswer').value
 const fields=['linearClaim','linearEvidence','linearRevision'],checks=['linearReflectClaim','linearReflectEvidence','linearReflectLogic','linearReflectRevision'];
 [...fields,...checks].forEach(id=>$(id).addEventListener('input',()=>{$('linearFormFeedback').hidden=true}));
 $('linearFormCheck').addEventListener('click',()=>{
-const missing=fields.filter(id=>!$(id).value.trim()).map(id=>({linearClaim:'dugaan',linearEvidence:'bukti',linearRevision:'revisi'})[id]);
-const count=checks.filter(id=>$(id).checked).length;
+const inspection=FondasiLearning.inspect(fields.map(id=>$(id).value),checks.map(id=>$(id).checked),0);
+const missing=inspection.missing;
+const count=inspection.checked;
 $('linearFormFeedback').textContent=missing.length?'Lengkapi bagian '+missing.join(', ')+'.':'Ketiga bagian telah diisi; periksa hubungan logis antara dugaan, bukti, dan revisi.';
 $('linearFormFeedback').textContent+=' Refleksi diri: '+count+' dari 4 indikator dicentang. Ini bukan skor atau verifikasi kebenaran.';
 $('linearFormFeedback').hidden=false;
