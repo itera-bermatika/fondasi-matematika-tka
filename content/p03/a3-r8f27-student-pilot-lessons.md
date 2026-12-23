@@ -36,6 +36,11 @@ Satu persegi panjang dibagi menjadi **12 petak sama luas**, disusun dalam 3 bari
 ### 5. Latihan transfer — SD-T1
 Satu persegi panjang dibagi menjadi 10 petak sama luas. Sebanyak 4 petak diarsir. Sebutkan banyak petak diarsir dan jumlah seluruh petak dengan kata-kata. Tuliskan pecahan bagian yang diarsir, lalu sederhanakan. Jelaskan alasan penyederhanaanmu.
 
+### 6. Pertanyaan pengayaan konseptual — SD-P03 (opsional, belum diskor)
+Dua persegi panjang dibagi menjadi 4 petak sama luas dan masing-masing memiliki 2 petak diarsir. Persegi panjang pertama berukuran lebih besar daripada yang kedua. Apakah **luas daerah diarsir** pada kedua gambar pasti sama? Apakah **pecahan dari masing-masing keseluruhan** sama? Jelaskan perbedaan kedua pertanyaan itu dengan kata-katamu.
+
+**Catatan pedagogis:** pengayaan ini membedakan nilai pecahan dari luas absolut. Tidak menjadi syarat penyelesaian L2/T1 dan belum memiliki skor sampai divalidasi ahli.
+
 ## Unit SMP — Persamaan linear satu variabel
 
 ### Tujuan belajar
@@ -61,6 +66,11 @@ Selesaikan `3x + 5 = 20`. Tunjukkan operasi pada kedua ruas di setiap langkah da
 
 ### 5. Latihan transfer — SMP-T1
 Suatu bilangan dikalikan 4, kemudian ditambah 7, menghasilkan 31. Nyatakan situasi tersebut sebagai persamaan linear satu variabel, selesaikan, dan periksa hasilnya.
+
+### 6. Pertanyaan pengayaan penalaran — SMP-P02 (opsional, belum diskor)
+Seorang siswa mengatakan bahwa persamaan `2(x + 3) = x + 11` dapat diselesaikan dengan mengurangi `x` pada **kedua ruas**, kemudian menyederhanakan. Jelaskan apakah operasi tersebut sah, dan tunjukkan urutan operasi setara yang dapat digunakan. Periksa nilai variabel yang kamu peroleh dengan substitusi.
+
+**Catatan pedagogis:** ini adalah variasi dengan variabel pada kedua ruas dan penggunaan distributivitas. Reviewer perlu memastikan kesesuaian jenjang dan cakupan sebelum menjadikannya asesmen wajib.
 
 ## Batas publikasi
 - Draf ini belum diintegrasikan sebagai unit final di renderer siswa; harness R8F5 tetap dipertahankan untuk audit visual.
