@@ -10,7 +10,7 @@
     "printed_page": 13,
     "editorial_not_verbatim": true
   },
-  "status": "COMPLETE_AUTHOR_DRAFT_PENDING_INDEPENDENT_ACADEMIC_REVIEW",
+  "status": "REVISED_AUTHOR_DRAFT_PENDING_VISUAL_ASSET_SOURCE_AND_INDEPENDENT_REVIEW",
   "objectives": [
     {
       "id": "TP1",
@@ -36,7 +36,7 @@
   "concepts": [
     {
       "name": "Pecahan bagian dari keseluruhan",
-      "text": "a/b menyatakan a bagian dari b bagian yang sama besar, dengan b bilangan asli positif. Model bagian-keseluruhan memerlukan satu keseluruhan acuan yang sama.",
+      "text": "Dalam model satu keseluruhan yang dibagi menjadi b bagian sama besar, a/b menyatakan a bagian yang dipilih, dengan b bilangan asli positif dan 0 ≤ a ≤ b. Pecahan lebih dari 1 dapat dimodelkan dengan lebih dari satu keseluruhan berukuran sama.",
       "notation": "a/b; b ≠ 0"
     },
     {
@@ -69,7 +69,7 @@
         "Artinya, 6 dari 8 petak sama dengan 3 dari 4 bagian sama luas."
       ],
       "answer": "6/8 = 3/4",
-      "verification": "3×8 = 4×6 = 24; kedua pecahan senilai."
+      "verification": "6/8 dan 3/4 sama nilainya karena pembilang dan penyebut 6/8 sama-sama dibagi 2."
     },
     {
       "id": "C2",
@@ -148,7 +148,7 @@
   ],
   "diagnostic": {
     "id": "D1",
-    "type": "single_choice_with_reason",
+    "type": "single_choice_with_feedback",
     "question": "Manakah yang senilai dengan 2/5?",
     "choices": [
       {
@@ -176,19 +176,103 @@
     "explanation": "2/5 = (2×2)/(5×2) = 4/10.",
     "remediation": "Gunakan dua persegi panjang berukuran sama, masing-masing dibagi 5 dan 10 bagian sama luas, lalu arsir 2 dan 4 bagian. Periksa bahwa luas arsiran sama.",
     "access_blocking": false,
-    "psychometric_validation": "NOT_DONE"
+    "psychometric_validation": "NOT_DONE",
+    "optional_reason_prompt": "Jelaskan mengapa pilihanmu senilai dengan 2/5 menggunakan perkalian pembilang dan penyebut dengan faktor yang sama."
   },
   "assessment_rubric": {
     "exercise_total_points": 12,
     "criteria": "Skor penuh jika jawaban benar dan alasan atau langkah sah; skor parsial jika representasi benar tetapi penyederhanaan atau penjelasan belum lengkap.",
-    "diagnostic_not_for_gate": true
+    "diagnostic_not_for_gate": true,
+    "item_criteria": [
+      {
+        "id": "L1",
+        "max": 2,
+        "points": [
+          {
+            "score": 1,
+            "criterion": "Menyatakan kedua pecahan senilai."
+          },
+          {
+            "score": 1,
+            "criterion": "Memberikan alasan perkalian pembilang dan penyebut dengan faktor sama."
+          }
+        ]
+      },
+      {
+        "id": "L2",
+        "max": 2,
+        "points": [
+          {
+            "score": 1,
+            "criterion": "Menuliskan 9/12 dari bagian diarsir."
+          },
+          {
+            "score": 1,
+            "criterion": "Menyederhanakan dengan benar menjadi 3/4."
+          }
+        ]
+      },
+      {
+        "id": "L3",
+        "max": 2,
+        "points": [
+          {
+            "score": 1,
+            "criterion": "Desimal 0,7 benar."
+          },
+          {
+            "score": 1,
+            "criterion": "Persen 70% benar."
+          }
+        ]
+      },
+      {
+        "id": "L4",
+        "max": 3,
+        "points": [
+          {
+            "score": 1,
+            "criterion": "Menuliskan proporsi 15/25."
+          },
+          {
+            "score": 1,
+            "criterion": "Menyederhanakan menjadi 3/5."
+          },
+          {
+            "score": 1,
+            "criterion": "Mengubah menjadi 60%."
+          }
+        ]
+      },
+      {
+        "id": "L5",
+        "max": 3,
+        "points": [
+          {
+            "score": 1,
+            "criterion": "Menolak klaim bahwa 3/6 lebih besar."
+          },
+          {
+            "score": 1,
+            "criterion": "Menunjukkan 3/6=1/2 dengan cara sah."
+          },
+          {
+            "score": 1,
+            "criterion": "Menjelaskan bahwa pembilang harus ditafsirkan bersama penyebut."
+          }
+        ]
+      }
+    ]
   },
   "quality_checks": {
     "arithmetic_manually_checked": true,
     "official_verbatim_checked": false,
     "independent_reviewer_signed": false,
     "student_pilot_tested": false,
-    "website_published": false
+    "website_published": false,
+    "internal_content_audit": "P03-A3-R8D5_COMPLETED_WITH_OPEN_FINDINGS",
+    "visual_asset_ready": false,
+    "item_level_rubric_ready": true
   },
   "next_steps": [
     "Audit bahasa dan notasi pada materi percontohan",
