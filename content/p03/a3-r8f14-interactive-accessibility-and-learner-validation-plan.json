@@ -1,0 +1,73 @@
+{
+  "stage": "P03-A3-R8F14",
+  "title": "Interactive keyboard accessibility test and formative learner validation readiness",
+  "automated_scope": {
+    "script": "scripts/test-p03-a3-r8f6-browser.cjs",
+    "commit": "898b4fc9befa3fed2a11e5cd085c7b8eade923d2",
+    "checks": [
+      "Keyboard Tab focus starts on first scrollable diagram",
+      "ArrowRight pans focused diagram on mobile and CSS zoom 200%",
+      "Seven consecutive focus stops alternate image region and standalone image link",
+      "Existing responsive and semantic HTML checks preserved"
+    ],
+    "status": "PENDING_WORKFLOW_RESULT"
+  },
+  "manual_accessibility_protocol": {
+    "environment": [
+      "Chromium/Firefox browser native zoom 100%, 200%, 400% at 360px and 1280px",
+      "Windows NVDA with Firefox or Chrome, or macOS VoiceOver with Safari",
+      "Keyboard-only navigation with Tab, Shift+Tab, ArrowRight, ArrowLeft"
+    ],
+    "steps": [
+      "At each zoom level verify every HTML math step and 12-cell exercise remain readable without document-level horizontal scrolling.",
+      "With keyboard only, visit four image regions and their links in visual order; pan each region both directions and ensure focus never gets trapped.",
+      "With screen reader, read four section headings, four math alternatives, exercise prompt, grid labels, and standalone image links; note repeated or misleading descriptions.",
+      "Confirm the L2 exercise gives sufficient information but does not reveal the simplified answer.",
+      "Record actual browser/device/assistive technology versions and anonymized issues; no claim of pass without a human result."
+    ],
+    "status": "NOT_EXECUTED"
+  },
+  "learner_validation": {
+    "source_protocol": "content/p03/a3-r8f3-student-readability-and-accessibility-test-protocol.json",
+    "units": [
+      "sd-s01-v2-u01",
+      "smp-s02-v2-u01"
+    ],
+    "suggested_participants": "At least 3 consenting representative learners per level, formative not statistically representative",
+    "tasks": [
+      "SD-T1",
+      "SD-T2",
+      "SD-T3",
+      "SMP-T1",
+      "SMP-T2",
+      "SMP-T3"
+    ],
+    "capture": [
+      "anonymous learner code",
+      "task and device",
+      "time",
+      "correctness",
+      "instruction clarity",
+      "visual clarity",
+      "confusion and revisions"
+    ],
+    "safeguards": [
+      "No names or contact details in GitHub artifacts",
+      "Consent and age-appropriate permissions",
+      "No public student material until approval"
+    ],
+    "status": "NOT_RECRUITED_NOT_EXECUTED"
+  },
+  "academic_signoff": {
+    "independent_reviewer": null,
+    "status": "PENDING"
+  },
+  "decision": {
+    "screen_reader": "NOT_TESTED",
+    "native_zoom": "NOT_TESTED",
+    "student_testing": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
