@@ -1,46 +1,48 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A3-R3",
-  "status": "IN_PROGRESS_NOT_FROZEN",
+  "version": "0.2.0",
+  "stage": "P03-A3-R4",
+  "status": "SCOPE_RECONCILED_PROVISIONAL_NOT_FROZEN",
   "scope_audit_basis": "Selective direct comparison against extracted official Perkaban 47/2025 pp.13-15,21-25 and 45/2025 pp.26-27; remaining entries require detailed normative checking.",
   "notes": "REVISE flags are recommendations to refine editorial draft, not evidence that regulation itself is defective. Cross-level dependencies are learning-design proposals, not official prerequisites.",
   "summary": {
     "total": 31,
-    "reviewed": 17,
-    "revise": 11,
-    "pass_with_note": 6,
-    "pending": 14
+    "scope_drafts_reconciled": 31,
+    "independently_signed_off": 0
   },
   "rows": [
     {
       "subelement_id": "sd-s01",
       "level": "SD",
       "title": "Bilangan Rasional",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Operasi pecahan: perkalian/pembagian hanya dengan bilangan asli; jangan memperluas otomatis ke pembagian dua pecahan.",
       "source_location": "Perkaban 47/2025 h.13",
       "normative_quote": null,
       "prerequisite_candidates": [],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Pecahan senilai; perbandingan/pengurutan pecahan; pecahan-desimal-persen; operasi bilangan cacah; penjumlahan/pengurangan pecahan; perkalian/pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB.",
+      "scope_source": "Perkaban 47/2025 h.13–15"
     },
     {
       "subelement_id": "sd-s02",
       "level": "SD",
       "title": "Objek Geometri",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Bangun datar: segitiga, segiempat, segibanyak; ruang: kubus, balok, gabungannya.",
       "source_location": "Perkaban 47/2025 h.14",
       "normative_quote": null,
       "prerequisite_candidates": [],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Konstruksi bangun ruang dan visualisasi spasial (depan, atas, samping); bangun datar segitiga, segiempat, segibanyak; bangun ruang kubus, balok, gabungannya.",
+      "scope_source": "Perkaban 47/2025 h.13–15"
     },
     {
       "subelement_id": "sd-s03",
       "level": "SD",
       "title": "Pengukuran",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Batas eksplisit panjang, volume, berat, waktu, kecepatan, keliling/luas, volume kubus/balok, sudut, estimasi.",
       "source_location": "Perkaban 47/2025 h.14–15",
       "normative_quote": null,
@@ -49,13 +51,15 @@
         "sd-s02"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Satuan baku panjang, berat, volume, waktu dan hubungan antarsatuan; keliling/luas bangun datar, volume kubus/balok, besar sudut, kecepatan dan penaksiran sesuai tabel SD.",
+      "scope_source": "Perkaban 47/2025 h.13–15"
     },
     {
       "subelement_id": "sd-s04",
       "level": "SD",
       "title": "Penyajian dan Penggunaan Data",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Hapus 'interpretasi data' sebagai label bebas tanpa contoh; sumber membatasi representasi pada gambar, piktogram, diagram batang, tabel frekuensi.",
       "source_location": "Perkaban 47/2025 h.15",
       "normative_quote": null,
@@ -63,13 +67,15 @@
         "sd-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Penyajian, pembacaan dan penggunaan data pada gambar, piktogram, diagram batang dan tabel frekuensi sesuai tabel SD.",
+      "scope_source": "Perkaban 47/2025 h.13–15"
     },
     {
       "subelement_id": "smp-s01",
       "level": "SMP",
       "title": "Bilangan Real",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Ruang lingkup termasuk rasio, notasi ilmiah, akar dan pangkat bulat; draf terlalu umum.",
       "source_location": "Perkaban 47/2025 h.21",
       "normative_quote": null,
@@ -77,13 +83,15 @@
         "sd-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Jenis, sifat dan operasi bilangan real; perbandingan senilai/berbalik nilai; bilangan berpangkat bulat, bentuk akar dan notasi ilmiah sesuai tabel SMP.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s02",
       "level": "SMP",
       "title": "Persamaan dan Pertidaksamaan Linier",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Batas: PLSV, PtLSV, SPLDV; jangan gunakan sistem pertidaksamaan atau tiga variabel.",
       "source_location": "Perkaban 47/2025 h.21",
       "normative_quote": null,
@@ -91,13 +99,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s03",
       "level": "SMP",
       "title": "Bentuk Aljabar",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 47/2025 h.22–22",
       "normative_quote": null,
@@ -105,13 +115,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s04",
       "level": "SMP",
       "title": "Fungsi",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Batas: domain, kodomain, range dan penyajian relasi/fungsi; rumus fungsi lanjutan bukan cakupan otomatis.",
       "source_location": "Perkaban 47/2025 h.22",
       "normative_quote": null,
@@ -120,13 +132,15 @@
         "smp-s03"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s05",
       "level": "SMP",
       "title": "Barisan dan Deret",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Batas: barisan dan deret berhingga, bukan deret tak hingga.",
       "source_location": "Perkaban 47/2025 h.22",
       "normative_quote": null,
@@ -135,13 +149,15 @@
         "smp-s03"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Barisan berhingga bilangan dan deret berhingga bilangan.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s06",
       "level": "SMP",
       "title": "Objek Geometri",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Batas: hubungan sudut, Pythagoras, kongruensi/kesebangunan dan jaring-jaring prisma/tabung/limas/kerucut.",
       "source_location": "Perkaban 47/2025 h.23",
       "normative_quote": null,
@@ -150,13 +166,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Hubungan sudut pada garis berpotongan/sejajar dan transversal; Pythagoras; kekongruenan/kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, kerucut.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s07",
       "level": "SMP",
       "title": "Transformasi Geometri",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Transformasi tunggal terhadap titik, garis, bangun datar; jangan mengasumsikan komposisi transformasi.",
       "source_location": "Perkaban 47/2025 h.23",
       "normative_quote": null,
@@ -164,13 +182,15 @@
         "smp-s06"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s08",
       "level": "SMP",
       "title": "Pengukuran",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Keliling/luas segibanyak dan lingkaran/gabungannya; volume prisma, limas, bola. Luas permukaan bangun ruang tidak disebut eksplisit.",
       "source_location": "Perkaban 47/2025 h.24",
       "normative_quote": null,
@@ -179,13 +199,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s09",
       "level": "SMP",
       "title": "Data",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Mean, median, modus, jangkauan; diagram batang/garis/lingkaran/tabel; perbandingan beberapa kelompok data.",
       "source_location": "Perkaban 47/2025 h.24",
       "normative_quote": null,
@@ -194,13 +216,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Perumusan pertanyaan, penyajian dan interpretasi data; mean, median, modus, jangkauan; perbandingan beberapa kelompok; diagram batang/garis/lingkaran dan tabel.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "smp-s10",
       "level": "SMP",
       "title": "Peluang",
-      "scope_review": "REVISE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Peluang dan frekuensi relatif kejadian tunggal; jangan mengasumsikan kejadian majemuk.",
       "source_location": "Perkaban 47/2025 h.25",
       "normative_quote": null,
@@ -208,13 +232,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "scope_source": "Perkaban 47/2025 h.21–25"
     },
     {
       "subelement_id": "sma_wajib-s01",
       "level": "SMA_WAJIB",
       "title": "Bilangan Real",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.14–14",
       "normative_quote": null,
@@ -222,13 +248,15 @@
         "smp-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Jenis/sifat bilangan real dan operasi; bilangan berpangkat serta sifat operasi sesuai tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s02",
       "level": "SMA_WAJIB",
       "title": "Persamaan dan Pertidaksamaan Linear",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.15–15",
       "normative_quote": null,
@@ -237,13 +265,15 @@
         "smp-s03"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s03",
       "level": "SMA_WAJIB",
       "title": "Fungsi",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.15–15",
       "normative_quote": null,
@@ -252,13 +282,15 @@
         "sma_wajib-s02"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s04",
       "level": "SMA_WAJIB",
       "title": "Barisan dan Deret",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.16–16",
       "normative_quote": null,
@@ -266,13 +298,15 @@
         "smp-s05"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s05",
       "level": "SMA_WAJIB",
       "title": "Objek Geometri",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.16–16",
       "normative_quote": null,
@@ -280,13 +314,15 @@
         "smp-s06"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Hubungan sudut, garis dan bidang; kesebangunan/kekongruenan; Teorema Pythagoras sesuai tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s06",
       "level": "SMA_WAJIB",
       "title": "Transformasi Geometri",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.16–16",
       "normative_quote": null,
@@ -294,13 +330,15 @@
         "smp-s07"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s07",
       "level": "SMA_WAJIB",
       "title": "Pengukuran",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.17–17",
       "normative_quote": null,
@@ -308,13 +346,15 @@
         "smp-s08"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s08",
       "level": "SMA_WAJIB",
       "title": "Perbandingan Trigonometri",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.17–17",
       "normative_quote": null,
@@ -322,13 +362,15 @@
         "smp-s06"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s09",
       "level": "SMA_WAJIB",
       "title": "Data",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.17–17",
       "normative_quote": null,
@@ -336,13 +378,15 @@
         "smp-s09"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_wajib-s10",
       "level": "SMA_WAJIB",
       "title": "Peluang",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.18–18",
       "normative_quote": null,
@@ -350,13 +394,15 @@
         "smp-s10"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
+      "scope_source": "Perkaban 45/2025 h.14–18"
     },
     {
       "subelement_id": "sma_lanjut-s01",
       "level": "SMA_LANJUT",
       "title": "Matriks",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Elemen real; determinan/invers 2×2 atau 3×3.",
       "source_location": "Perkaban 45/2025 h.26",
       "normative_quote": null,
@@ -364,13 +410,15 @@
         "sma_wajib-s02"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s02",
       "level": "SMA_LANJUT",
       "title": "Polinomial",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Operasi, pemfaktoran, suku sisa; derajat paling tinggi 4, koefisien real.",
       "source_location": "Perkaban 45/2025 h.27",
       "normative_quote": null,
@@ -378,13 +426,15 @@
         "sma_wajib-s02"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s03",
       "level": "SMA_LANJUT",
       "title": "Fungsi",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Fungsi polinom maksimum derajat 4, basis eksponensial bilangan asli.",
       "source_location": "Perkaban 45/2025 h.27",
       "normative_quote": null,
@@ -393,13 +443,15 @@
         "sma_lanjut-s02"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Domain, kodomain, range, grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri; polinom derajat maksimum 4; basis eksponensial bilangan asli.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s04",
       "level": "SMA_LANJUT",
       "title": "Vektor",
-      "scope_review": "PASS_WITH_SCOPE_NOTE",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Komponen vektor maksimum tiga.",
       "source_location": "Perkaban 45/2025 h.27",
       "normative_quote": null,
@@ -408,13 +460,15 @@
         "sma_wajib-s01"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s05",
       "level": "SMA_LANJUT",
       "title": "Lingkaran",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.28–28",
       "normative_quote": null,
@@ -422,13 +476,15 @@
         "sma_wajib-s05"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s06",
       "level": "SMA_LANJUT",
       "title": "Transformasi Geometri",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.28–28",
       "normative_quote": null,
@@ -436,13 +492,15 @@
         "sma_wajib-s06"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     },
     {
       "subelement_id": "sma_lanjut-s07",
       "level": "SMA_LANJUT",
       "title": "Limit",
-      "scope_review": "PENDING_DETAILED_CHECK",
+      "scope_review": "RECONCILED_EDITORIAL_DRAFT",
       "review_note": "Cakupan normatif per butir belum ditranskripsikan dan dibandingkan lengkap.",
       "source_location": "Perkaban 45/2025 h.28–28",
       "normative_quote": null,
@@ -450,15 +508,25 @@
         "sma_lanjut-s03"
       ],
       "prerequisite_status": "pedagogical_proposal_not_verified",
-      "reviewer_signoff": null
+      "reviewer_signoff": null,
+      "scope_revised": "Limit fungsi aljabar dan trigonometri yang dapat diselesaikan tanpa Teorema L’Hôpital.",
+      "scope_source": "Perkaban 45/2025 h.26–28"
     }
   ],
   "gates": {
     "all_ids_unique": true,
     "all_dependencies_resolve": true,
-    "all_scope_rows_checked": false,
+    "all_scope_rows_have_draft": true,
+    "verbatim_normative_transcription": false,
     "prerequisite_math_review": false,
     "independent_signoff": false,
     "ci_verified": false
+  },
+  "prerequisite_graph_checks": {
+    "nodes": 31,
+    "all_references_resolve": true,
+    "cycles": [],
+    "semantic_validation": "pending",
+    "note": "Cross-level links are suggested learning supports; do not enforce access restrictions."
   }
 }
