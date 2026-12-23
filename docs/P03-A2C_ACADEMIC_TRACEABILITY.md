@@ -37,3 +37,10 @@ Status: **WORK IN PROGRESS; tidak boleh FROZEN atau digunakan sebagai klaim kese
 - **Perkaban 47:** bagian Matematika SD dan SMP beserta tabelnya tersedia dari unggahan pengguna. Pencocokan per baris kompetensi dan batasan belum selesai.
 
 **Batas verifikasi:** ini adalah verifikasi cakupan umum dan sejumlah batasan eksplisit, bukan konfirmasi kesesuaian normatif seluruh 110 indikator. Status indikator tetap unverified sampai rujukan halaman, rumusan, dan telaah akademik tercatat.
+
+## Pemetaan tabel normatif v0.2
+Berkas `content/p03/a2c-normative-subelement-rules.json` menyimpan aturan pemetaan berdasarkan pasangan ID dataset dan subelemen portal. Aturan tersebut mencakup keempat dataset (30+30+25+25 indikator) dan menyimpan **halaman tercetak** lampiran Perkaban 47/45 sebagai titik rujukan. Pengujian cakupan ada pada `tests/test_p03_a2c_normative_rules.py`.
+
+**Temuan penting:** label portal `Perbandingan Trigonometri` berada di bawah `Geometri dan Pengukuran`, tetapi pada Perkaban 45 Matematika Wajib termasuk elemen normatif **Trigonometri** (halaman 17). Label `Data dan Ketidakpastian` pada portal SD mengarah ke elemen normatif **Data** (Perkaban 47 halaman 15). SMP `Bilangan real` dan `Bilangan Real` sama-sama merujuk ke tabel `Bilangan Real` (halaman 21), tanpa mengubah label mentah.
+
+Pemetaan **subelemen dan halaman** sudah diperiksa pada teks PDF. Kecocokan **rumusan kompetensi spesifik dan batasan** untuk setiap indikator belum disahkan. Ketersediaan rujukan halaman tidak berarti bahwa seluruh 110 indikator sudah tervalidasi pada tingkat kompetensi. Pengujian otomatis belum menjadi pengganti penelaahan akademik.
