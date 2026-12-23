@@ -1,0 +1,58 @@
+{
+  "stage": "P03-A3-R8F18",
+  "title": "Manual accessibility audit preparation and formative learner session readiness",
+  "artifact": "content/p03/a3-r8f18-manual-accessibility-execution-checklist.md",
+  "coverage": {
+    "native_browser_zoom": [
+      "100%",
+      "200%",
+      "400%"
+    ],
+    "screen_reader": [
+      "NVDA with Chrome/Firefox",
+      "VoiceOver with Safari"
+    ],
+    "keyboard": [
+      "8 focus stops",
+      "Shift+Tab",
+      "ArrowRight and ArrowLeft on all 4 regions",
+      "visible focus and links"
+    ],
+    "pedagogy": [
+      "SD fractions and 12-cell L2 exercise",
+      "SMP equation transformations",
+      "no exercise solution disclosure"
+    ],
+    "formative": [
+      "facilitator assignment",
+      "consent/assent",
+      "SD-T1 to SD-T3",
+      "SMP-T1 to SMP-T3",
+      "anonymous observation",
+      "independent academic review"
+    ]
+  },
+  "actual_results": {
+    "manual_zoom": "NOT_TESTED",
+    "screen_reader": "NOT_TESTED",
+    "human_keyboard": "NOT_TESTED",
+    "facilitator": "NOT_ASSIGNED",
+    "participants": 0,
+    "sessions": 0,
+    "academic_signoff": "PENDING"
+  },
+  "evidence": "R8F17 automated Chromium keyboard gate passed; this stage prepares manual execution but does not represent a human test.",
+  "decision": {
+    "ready_for_facilitator_review": true,
+    "ready_for_student_testing_without_permissions": false,
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Assign local facilitator and accessibility tester",
+    "Execute manual checklist with recorded browser/device evidence",
+    "Obtain appropriate permissions and recruit participants",
+    "Perform and privately store formative observations, publish only anonymized aggregate findings"
+  ]
+}
