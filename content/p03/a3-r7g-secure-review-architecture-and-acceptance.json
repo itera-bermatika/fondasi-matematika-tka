@@ -1,0 +1,238 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7G",
+  "status": "PROPOSED_ARCHITECTURE_NOT_DEPLOYED",
+  "principles": [
+    "Public GitHub Pages remains read-only educational content; never accepts or stores signed academic reviews",
+    "Review intake is a separate private authenticated service; no credentials or reviewer PII in public repo",
+    "Deny by default; server-side authorization, independent verification and explicit human academic decision",
+    "No automatic publication, blocking prerequisites or freeze"
+  ],
+  "deployment_options": [
+    {
+      "id": "A",
+      "name": "Institutionally managed private service",
+      "preferred": true,
+      "dependencies": [
+        "ITERA IT/security approval",
+        "Approved institutional SSO or managed identity",
+        "Institutionally managed encrypted evidence store",
+        "Server-side API with protected database and backups"
+      ],
+      "notes": "Preferred if institution supports provisioning and maintenance"
+    },
+    {
+      "id": "B",
+      "name": "Controlled offline review workflow",
+      "preferred": false,
+      "dependencies": [
+        "Designated academic custodian",
+        "Restricted institutional file repository",
+        "Documented manual identity checks and signoff",
+        "Versioned signed decision register"
+      ],
+      "notes": "Interim alternative, no public upload endpoint; still requires privacy and role controls"
+    }
+  ],
+  "roles": [
+    {
+      "role": "PUBLIC_VISITOR",
+      "permissions": [
+        "read_published_content"
+      ]
+    },
+    {
+      "role": "REVIEWER",
+      "permissions": [
+        "read_assigned_scope",
+        "submit_own_review",
+        "view_own_submission_status"
+      ]
+    },
+    {
+      "role": "EVIDENCE_VERIFIER",
+      "permissions": [
+        "verify_source_and_evidence",
+        "record_discrepancies"
+      ]
+    },
+    {
+      "role": "IDENTITY_VERIFIER",
+      "permissions": [
+        "verify_reviewer_identity"
+      ]
+    },
+    {
+      "role": "ACADEMIC_APPROVER",
+      "permissions": [
+        "approve_or_revise_or_reject_verified_review"
+      ]
+    },
+    {
+      "role": "PUBLICATION_MAINTAINER",
+      "permissions": [
+        "propose_approved_non_sensitive_content_changes"
+      ]
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permissions": [
+        "manage_access_and_operations"
+      ],
+      "restrictions": [
+        "cannot self-grant academic approval",
+        "cannot silently alter decision history"
+      ]
+    }
+  ],
+  "authorization_constraints": [
+    "Server checks user identity and per-record assignment on every request",
+    "Approver must differ from submitting reviewer and evidence verifier",
+    "No review may reach academic decision without evidence and identity verification",
+    "Publication maintainer cannot treat approval as permission to merge or freeze",
+    "No global prerequisite access blocking from reviewer decision alone",
+    "Revoked accounts lose access immediately; log all access changes"
+  ],
+  "data_classes": [
+    {
+      "class": "PUBLIC",
+      "examples": [
+        "Blank templates",
+        "Non-sensitive aggregate review status",
+        "Approved editorial text"
+      ]
+    },
+    {
+      "class": "RESTRICTED",
+      "examples": [
+        "Review payload",
+        "Evidence and discrepancy detail",
+        "Reviewer assignment",
+        "Signed decision"
+      ]
+    },
+    {
+      "class": "CONFIDENTIAL",
+      "examples": [
+        "Reviewer identity mapping",
+        "Authentication metadata",
+        "Personal signatures"
+      ]
+    }
+  ],
+  "storage_controls": [
+    "Encryption in transit and at rest",
+    "Least-privilege object and record permissions",
+    "No sensitive payloads in GitHub, Actions logs or Pages",
+    "Append-only audit events with cryptographic digest and protected backup",
+    "Retention schedule and deletion procedure require institutional approval",
+    "Use opaque IDs in public crosswalk"
+  ],
+  "threats": [
+    {
+      "id": "T01",
+      "risk": "Forged reviewer signature",
+      "mitigation": "SSO plus independent identity verification and evidence binding"
+    },
+    {
+      "id": "T02",
+      "risk": "Privilege escalation or self-approval",
+      "mitigation": "Role separation, authorization tests, dual-control decision"
+    },
+    {
+      "id": "T03",
+      "risk": "Replay or duplicate submission",
+      "mitigation": "Idempotency key, nonce, immutable submission revision"
+    },
+    {
+      "id": "T04",
+      "risk": "Evidence substitution",
+      "mitigation": "Digest of exact artifact and versioned source reference"
+    },
+    {
+      "id": "T05",
+      "risk": "Personal data leakage",
+      "mitigation": "Private storage, access logs, retention policy, no public payload"
+    },
+    {
+      "id": "T06",
+      "risk": "Audit alteration",
+      "mitigation": "Append-only events, protected backups and periodic integrity checks"
+    }
+  ],
+  "security_acceptance_criteria": [
+    {
+      "id": "AC01",
+      "requirement": "No public review write endpoint",
+      "test": "Unauthenticated requests cannot create/read restricted submissions"
+    },
+    {
+      "id": "AC02",
+      "requirement": "Server-side role and assignment checks",
+      "test": "Cross-user and cross-role access denied"
+    },
+    {
+      "id": "AC03",
+      "requirement": "No self-approval",
+      "test": "Reviewer/approver identity equality rejected"
+    },
+    {
+      "id": "AC04",
+      "requirement": "Evidence provenance",
+      "test": "Altered artifact digest fails verification"
+    },
+    {
+      "id": "AC05",
+      "requirement": "Replay protection",
+      "test": "Duplicate idempotency key does not create second decision"
+    },
+    {
+      "id": "AC06",
+      "requirement": "Sensitive-data isolation",
+      "test": "No reviewer PII in Pages, public repo, CI artifacts or logs"
+    },
+    {
+      "id": "AC07",
+      "requirement": "Revocation and recovery",
+      "test": "Revoked access denied; restore preserves decision/audit integrity"
+    },
+    {
+      "id": "AC08",
+      "requirement": "No automatic academic approval",
+      "test": "CI and synthetic data never create valid signoff or freeze"
+    },
+    {
+      "id": "AC09",
+      "requirement": "Audit integrity",
+      "test": "Tampering with decision event detected"
+    },
+    {
+      "id": "AC10",
+      "requirement": "Independent human acceptance",
+      "test": "Named authorized owner signs security and academic operational readiness separately"
+    }
+  ],
+  "ownership_decisions_pending": [
+    "Institutional technical owner",
+    "Academic process owner",
+    "Authorized reviewer roster",
+    "Evidence and identity verifiers",
+    "Academic approver and substitute",
+    "Data custodian and retention period",
+    "Deployment choice and budget"
+  ],
+  "release_gates": {
+    "design_review": "PENDING",
+    "institutional_security_approval": "PENDING",
+    "access_control_implementation": "PENDING",
+    "security_test_evidence": "PENDING",
+    "operational_owner_signoff": "PENDING",
+    "real_review_intake": "BLOCKED",
+    "academic_freeze": "DO_NOT_FREEZE"
+  },
+  "counts": {
+    "normative": 31,
+    "edges": 39,
+    "independent_signoffs": 0
+  }
+}
