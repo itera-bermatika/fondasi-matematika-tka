@@ -225,6 +225,39 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.page.locator("#guideCheck").click()
         self.assertIn("Pertahankan a=1", self.page.locator("#guideFeedback").inner_text())
 
+    def test_formative_requires_claim_evidence_revision(self):
+        self.page.locator("#formativeCheck").click()
+        self.assertIn("dugaan, bukti, revisi", self.page.locator("#formativeFeedback").inner_text())
+        self.page.locator("#formativeClaim").fill("Jika a positif, titik puncak adalah minimum pada domain real.")
+        self.page.locator("#formativeCheck").click()
+        self.assertIn("bukti, revisi", self.page.locator("#formativeFeedback").inner_text())
+        self.page.locator("#formativeEvidence").fill("Pada a=1, b=0, c=0, nilai f(0)=0 dan f(1)=1.")
+        self.page.locator("#formativeRevision").fill("Dugaan dipertahankan setelah dibandingkan dengan a negatif.")
+        self.page.locator("#formativeCheck").click()
+        self.assertIn("belum memverifikasi kebenaran", self.page.locator("#formativeFeedback").inner_text())
+
+    def test_formative_task_isolation_and_clear(self):
+        self.page.locator("#formativeClaim").fill("Dugaan untuk koefisien a")
+        self.page.locator("#formativeTask").select_option("2")
+        self.assertEqual(self.page.locator("#formativeClaim").input_value(), "")
+        self.assertIn("kodomain", self.page.locator("#formativePrompt").inner_text())
+        self.page.locator("#formativeClaim").fill("Dugaan khusus domain diskret")
+        self.page.locator("#formativeTask").select_option("0")
+        self.assertEqual(self.page.locator("#formativeClaim").input_value(), "Dugaan untuk koefisien a")
+        self.page.locator("#formativeClear").click()
+        self.assertEqual(self.page.locator("#formativeClaim").input_value(), "")
+        self.page.locator("#formativeTask").select_option("2")
+        self.assertEqual(self.page.locator("#formativeClaim").input_value(), "Dugaan khusus domain diskret")
+
+    def test_formative_edit_invalidates_feedback_and_reload_clears(self):
+        self.page.locator("#formativeCheck").click()
+        self.assertFalse(self.page.locator("#formativeFeedback").is_hidden())
+        self.page.locator("#formativeClaim").fill("Dugaan baru untuk diuji")
+        self.assertTrue(self.page.locator("#formativeFeedback").is_hidden())
+        self.page.reload()
+        self.assertEqual(self.page.locator("#formativeClaim").input_value(), "")
+        self.assertTrue(self.page.locator("#formativeFeedback").is_hidden())
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
