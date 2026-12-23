@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A3-R6G",
-  "status": "EVIDENCE_CROSSWALK_PREPARED_VERBATIM_OPEN",
+  "version": "0.2.0",
+  "stage": "P03-A3-R6H",
+  "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
       "document": "Perkaban 47/2025",
@@ -12,7 +12,7 @@
       "printed_pages": "14–18,26–28"
     }
   ],
-  "warning": "These are editorial source-linked summaries, NOT official verbatim quotations. Do not certify academic conformity from this register.",
+  "warning": "This pass adds actionable discrepancy triage. It does not claim row-level verbatim transcription or PDF-to-editorial exact comparison.",
   "rows": [
     {
       "id": "sd-s01",
@@ -26,7 +26,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify pictorial representation for equivalent fractions explicitly retained in learning objectives.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sd-s02",
@@ -40,7 +47,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify construction and three orthographic views, not only identifying shapes.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sd-s03",
@@ -54,7 +68,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sd-s04",
@@ -68,7 +89,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s01",
@@ -82,7 +110,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify estimation, prime factorization, and ratio against full source row; editorial coverage may omit details.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s02",
@@ -96,7 +131,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s03",
@@ -110,7 +152,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s04",
@@ -124,7 +173,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s05",
@@ -138,7 +194,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s06",
@@ -152,7 +215,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s07",
@@ -166,7 +236,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s08",
@@ -180,7 +257,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s09",
@@ -194,7 +278,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "smp-s10",
@@ -208,7 +299,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s01",
@@ -222,7 +320,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Check exact restriction on powers and real-number types.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s02",
@@ -236,7 +341,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s03",
@@ -250,7 +362,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s04",
@@ -264,7 +383,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s05",
@@ -278,7 +404,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Retain geometry object restrictions in official limitation column.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s06",
@@ -292,7 +425,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Geometric transformation composition is explicitly included in the official table; previous omission was corrected.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s07",
@@ -306,7 +446,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s08",
@@ -320,7 +467,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s09",
@@ -334,7 +488,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Counting principles, permutations, combinations belong to Data subelement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_wajib-s10",
@@ -348,7 +509,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Both simple and compound events belong to Probability.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s01",
@@ -362,7 +530,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s02",
@@ -376,7 +551,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s03",
@@ -390,7 +572,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify exact seven function classes and natural-number exponential bases.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s04",
@@ -404,7 +593,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s05",
@@ -418,7 +614,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s06",
@@ -432,7 +635,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     },
     {
       "id": "sma_lanjut-s07",
@@ -446,7 +656,14 @@
       "normative_exact_limitations": null,
       "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
       "reviewer": null,
-      "approval": null
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Confirm exact form of limits and exclusions; no L'Hopital.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
     }
   ],
   "integrity": {
@@ -465,5 +682,13 @@
     "Record explicit differences and corrections for 31 entries.",
     "Independent reviewer decision for each entry and 39 prerequisite links.",
     "GitHub Actions CI evidence and green result."
-  ]
+  ],
+  "discrepancy_triage": {
+    "rows": 31,
+    "explicit_check_detail": 7,
+    "known_editorial_corrections": 3,
+    "unflagged_rows": 21,
+    "verbatim_verified": 0,
+    "open_signoff": 31
+  }
 }
