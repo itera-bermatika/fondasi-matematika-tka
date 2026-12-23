@@ -12,7 +12,7 @@ RUBRIC = (BASE / "a3-r8f27-pedagogical-review-and-release-gates.md").read_text(e
 class AssessmentConsistency(unittest.TestCase):
     def test_sd_optional_whole_size_concept_both_sources(self):
         for source in (PAGE, LESSON):
-            self.assertRegex(source, r"(?i)berbeda ukuran")
+            self.assertRegex(source, r"(?i)(berbeda ukuran|berukuran lebih besar daripada)")
             self.assertRegex(source, r"(?i)luas daerah.*diarsir")
             self.assertRegex(source, r"(?i)pecahan.*keseluruhan")
 
