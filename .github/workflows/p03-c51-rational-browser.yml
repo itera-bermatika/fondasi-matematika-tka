@@ -1,0 +1,44 @@
+name: P03-C51 rational integrated browser tests
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_c51_rational_browser_integration.py'
+      - 'tests/p03/test_c57_rational_regression.py'
+      - 'tests/p03/test_c58_cross_model_isolation.py'
+      - 'tests/p03/test_c62_rational_accessibility_regression.py'
+      - '.github/workflows/p03-c51-rational-browser.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_c51_rational_browser_integration.py'
+      - 'tests/p03/test_c57_rational_regression.py'
+      - 'tests/p03/test_c58_cross_model_isolation.py'
+      - 'tests/p03/test_c62_rational_accessibility_regression.py'
+      - '.github/workflows/p03-c51-rational-browser.yml'
+  workflow_dispatch:
+jobs:
+  chromium:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Playwright Chromium
+        run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: C47, C51, C57, C58 and C62 browser regression
+        run: |
+          python -m unittest discover -s tests/p03 -p 'test_c47_rational_parameters.py' -v
+          python -m unittest discover -s tests/p03 -p 'test_c51_rational_browser_integration.py' -v
+          python -m unittest discover -s tests/p03 -p 'test_c57_rational_regression.py' -v
+          python -m unittest discover -s tests/p03 -p 'test_c58_cross_model_isolation.py' -v
+          python -m unittest discover -s tests/p03 -p 'test_c62_rational_accessibility_regression.py' -v
+      - name: C50 structural and deterministic gate
+        run: node scripts/p03/c50-consolidated-gate.cjs

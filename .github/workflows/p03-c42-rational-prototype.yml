@@ -1,0 +1,23 @@
+name: P03 C42 rational prototype math checks
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'tests/p03/test_c42_rational_prototype.cjs'
+      - '.github/workflows/p03-c42-rational-prototype.yml'
+  pull_request:
+    paths:
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'tests/p03/test_c42_rational_prototype.cjs'
+      - '.github/workflows/p03-c42-rational-prototype.yml'
+jobs:
+  rational-math:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/p03/test_c42_rational_prototype.cjs

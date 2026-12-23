@@ -1,0 +1,55 @@
+{
+  "stage": "P03-A3-R8E3",
+  "version": "1.0.0",
+  "title": "Normalized pilot schema and automated structural validation",
+  "normalized_files": [
+    "content/p03/a3-r8e3-normalized-sd-pilot.json",
+    "content/p03/a3-r8e3-normalized-smp-pilot.json"
+  ],
+  "validator": "scripts/validate-p03-a3-r8e3.cjs",
+  "run_command": "node scripts/validate-p03-a3-r8e3.cjs",
+  "in_memory_checks": {
+    "units_checked": 2,
+    "unit_ids": [
+      "sd-s01-v2-u01",
+      "smp-s02-v2-u01"
+    ],
+    "rubric_totals": [
+      12,
+      16
+    ],
+    "rubric_item_counts": [
+      5,
+      5
+    ],
+    "assets_counts": [
+      3,
+      1
+    ],
+    "invalid_rubrics": 0,
+    "invalid_asset_references": 0,
+    "blocking_diagnostics": 0,
+    "result": "PASS"
+  },
+  "execution_status": {
+    "github_ci": "NOT_VERIFIED",
+    "node_script_runtime": "NOT_EXECUTED_IN_THIS_TURN",
+    "source_verbatim": "PENDING",
+    "independent_review": "PENDING",
+    "browser_visual_test": "PENDING"
+  },
+  "scope": "Structural checks only; no mathematical or pedagogical independent signoff.",
+  "decision": {
+    "controlled_draft_authoring": "GO_WITH_REVIEW",
+    "bulk_generation": "NO_GO",
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Run committed Node validator in CI or local clone.",
+    "Review the two normalized files for mathematical and pedagogical quality.",
+    "Verify SVG rendering and accessibility.",
+    "Obtain source verification and independent academic signoff."
+  ]
+}

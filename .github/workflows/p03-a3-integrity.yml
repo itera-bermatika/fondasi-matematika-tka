@@ -1,0 +1,57 @@
+name: P03-A3 academic data integrity
+
+on:
+  push:
+    branches:
+      - feature/p03-a2c-academic-traceability
+    paths:
+      - 'content/p03/**'
+      - 'scripts/check_p03_a3_integrity.py'
+      - 'scripts/check_p03_a3_review_signoff.py'
+      - 'scripts/check_p03_a3_review_forms.py'
+      - 'scripts/check_p03_a3_review_intake_design.py'
+      - 'scripts/check_p03_a3_review_e2e_synthetic.py'
+      - 'scripts/check_p03_a3_review_architecture.py'
+      - 'scripts/check_p03_a3_review_security_matrix.py'
+      - '.github/workflows/p03-a3-integrity.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'scripts/check_p03_a3_integrity.py'
+      - 'scripts/check_p03_a3_review_signoff.py'
+      - 'scripts/check_p03_a3_review_forms.py'
+      - 'scripts/check_p03_a3_review_intake_design.py'
+      - 'scripts/check_p03_a3_review_e2e_synthetic.py'
+      - 'scripts/check_p03_a3_review_architecture.py'
+      - 'scripts/check_p03_a3_review_security_matrix.py'
+      - '.github/workflows/p03-a3-integrity.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  crosswalk-and-graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate P03-A3 data
+        run: python scripts/check_p03_a3_integrity.py
+      - name: Validate academic review signoff safeguards
+        run: python scripts/check_p03_a3_review_signoff.py
+      - name: Validate academic review CSV forms and import scenarios
+        run: python scripts/check_p03_a3_review_forms.py
+      - name: Validate academic review intake and decision contract
+        run: python scripts/check_p03_a3_review_intake_design.py
+      - name: Run synthetic academic review end-to-end scenario
+        run: python scripts/check_p03_a3_review_e2e_synthetic.py
+      - name: Validate private review architecture acceptance contract
+        run: python scripts/check_p03_a3_review_architecture.py
+      - name: Validate review gap remediation and security verification matrix
+        run: python scripts/check_p03_a3_review_security_matrix.py

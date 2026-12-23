@@ -1,0 +1,543 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R8B4",
+  "title": "Consolidated academic scope findings and proposed editorial refinement",
+  "sources": [
+    "content/p03/a3-r8b2-structured-scope-limitation-audit.json",
+    "content/p03/a3-r8b3-remaining-23-official-bullet-audit.json",
+    "content/p03/a3-r6u-independent-academic-review-packet.json"
+  ],
+  "method": "Consolidation of R8B2 and R8B3 repository audit records, not an independent rereading of official regulation PDFs in this stage.",
+  "summary": {
+    "total_subelements": 31,
+    "r8b2_targeted": 8,
+    "r8b3_semantic_bullet_review": 23,
+    "r8b3_topic_checks": 78,
+    "proposed_editorial_changes": 1,
+    "verbatim_verified": 0,
+    "independent_signoffs": 0
+  },
+  "reconciliation": [
+    {
+      "id": "sma_lanjut-s03",
+      "prior_r8b": "POTENTIAL_EDITORIAL_OMISSION",
+      "r8b2_resolution": "FALSE_POSITIVE_ALREADY_PRESENT",
+      "action": "NO_CHANGE",
+      "note": "R6U already includes maximum polynomial order 4 and natural-number exponential base."
+    },
+    {
+      "id": "sma_wajib-s09",
+      "prior_r8b3": "MINOR_EDITORIAL_SPECIFICITY",
+      "action": "PROPOSE_ONLY_NOT_APPLIED",
+      "old_editorial_scope": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
+      "proposed_editorial_scope": "Penyajian data melalui diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual sesuai cakupan regulasi; ukuran pemusatan dan penyebaran data tunggal dan kelompok; aturan pencacahan (aturan penjumlahan, aturan perkalian, permutasi, kombinasi).",
+      "reason": "Make diagram types and counting-rule names explicit while retaining source-bounded scope.",
+      "verification_needed": "Check exact official visual-form terminology before applying to canonical editorial content."
+    }
+  ],
+  "rows": [
+    {
+      "id": "sd-s01",
+      "level": "SD",
+      "subelement": "Bilangan Rasional",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sd-s02",
+      "level": "SD",
+      "subelement": "Objek Geometri",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sd-s03",
+      "level": "SD",
+      "subelement": "Pengukuran",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        15
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sd-s04",
+      "level": "SD",
+      "subelement": "Penyajian dan Penggunaan Data",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s01",
+      "level": "SMP",
+      "subelement": "Bilangan Real",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s02",
+      "level": "SMP",
+      "subelement": "Persamaan dan Pertidaksamaan Linier",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s03",
+      "level": "SMP",
+      "subelement": "Bentuk Aljabar",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s04",
+      "level": "SMP",
+      "subelement": "Fungsi",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s05",
+      "level": "SMP",
+      "subelement": "Barisan dan Deret",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Barisan berhingga bilangan dan deret berhingga bilangan.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s06",
+      "level": "SMP",
+      "subelement": "Objek Geometri",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s07",
+      "level": "SMP",
+      "subelement": "Transformasi Geometri",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s08",
+      "level": "SMP",
+      "subelement": "Pengukuran",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s09",
+      "level": "SMP",
+      "subelement": "Data",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "smp-s10",
+      "level": "SMP",
+      "subelement": "Peluang",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        25,
+        25
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "subelement": "Bilangan Real",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "subelement": "Persamaan dan Pertidaksamaan Linear",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Sistem persamaan linear multivariabel, sistem pertidaksamaan linear multivariabel, dan program linear; maksimum tiga variabel.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "subelement": "Fungsi",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers dan komposisi fungsi beserta representasinya; identifikasi analitis dan grafis.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "subelement": "Barisan dan Deret",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Barisan/deret aritmetika dan geometri; penerapan termasuk pertumbuhan, peluruhan, bunga tunggal, bunga majemuk.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "subelement": "Objek Geometri",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "subelement": "Transformasi Geometri",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik. Komposisi transformasi termasuk cakupan resmi.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "subelement": "Pengukuran",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Keliling/luas bangun datar; volume/luas permukaan bangun ruang; jarak dua objek geometri (dua titik, dua garis, dua bidang, titik-garis, titik-bidang).",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "subelement": "Perbandingan Trigonometri",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Perbandingan trigonometri: sinus, kosinus, tangen, kotangen, sekan dan kosekan.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "subelement": "Data",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "MINOR_EDITORIAL_SPECIFICITY",
+      "editorial_scope_current": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
+      "editorial_change_status": "PROPOSED_PENDING_SOURCE_WORDING_RECHECK",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "subelement": "Peluang",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        18,
+        18
+      ],
+      "review_origin": "R8B3",
+      "semantic_scope_status": "NO_SUBSTANTIVE_SCOPE_DISCREPANCY_OBSERVED",
+      "editorial_scope_current": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "subelement": "Matriks",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        26,
+        26
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "subelement": "Polinomial",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "subelement": "Fungsi",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "CONFIRMED_ALREADY_PRESENT",
+      "editorial_scope_current": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "subelement": "Vektor",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "subelement": "Lingkaran",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "subelement": "Transformasi Geometri",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "subelement": "Limit",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_origin": "R8B2",
+      "semantic_scope_status": "SCOPE_CONFIRMED",
+      "editorial_scope_current": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
+      "editorial_change_status": "NO_CHANGE_PROPOSED",
+      "verbatim_verified": false,
+      "independent_signoff": false
+    }
+  ],
+  "publication_boundary": {
+    "canonical_r6u_modified": false,
+    "student_facing_material_modified": false,
+    "main_modified": false,
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "next_stage": "R8C: independently examine 39 mathematical prerequisite/support relations and whether any should be globally mandatory"
+}

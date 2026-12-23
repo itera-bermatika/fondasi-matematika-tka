@@ -1,0 +1,1818 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R6S",
+  "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
+  "source_basis": [
+    {
+      "document": "Perkaban 47/2025",
+      "printed_pages": "13–15,21–25"
+    },
+    {
+      "document": "Perkaban 45/2025",
+      "printed_pages": "14–18,26–28"
+    }
+  ],
+  "warning": "Page fingerprints are reproducibility evidence for primary-PDF page extraction, not a substitute for verbatim row comparison.",
+  "rows": [
+    {
+      "id": "sd-s01",
+      "source": "Perkaban 47/2025 halaman tercetak 13",
+      "editorial_competency": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
+      "editorial_scope": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
+      "source_scope_summary": "Pecahan senilai, urutan, bentuk pecahan, operasi cacah dan pecahan, kelipatan/faktor/KPK/FPB.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify pictorial representation for equivalent fractions explicitly retained in learning objectives.",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 47/2025 halaman tercetak 13: representasi pecahan senilai secara gambar dan simbol dinyatakan eksplisit.",
+        "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 13,
+        "extracted_page_sha256_prefix_16": "ef6b3d5bcceec4c6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          13
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "pecahan senilai: gambar dan simbol",
+          "perbandingan dan pengurutan pecahan",
+          "pecahan sederhana, desimal, persen",
+          "empat operasi bilangan cacah",
+          "penjumlahan/pengurangan pecahan dan perkalian/pembagian pecahan dengan bilangan asli",
+          "kelipatan, faktor, KPK, FPB"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
+      }
+    },
+    {
+      "id": "sd-s02",
+      "source": "Perkaban 47/2025 halaman tercetak 14",
+      "editorial_competency": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
+      "editorial_scope": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
+      "source_scope_summary": "Bentuk bangun datar; konstruksi bangun ruang dan tampak depan/atas/samping; batas bentuk pada kolom catatan.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify construction and three orthographic views, not only identifying shapes.",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 47/2025 halaman tercetak 14: bentuk objek dan tiga arah tampak harus dipertahankan.",
+        "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "9fe72ab8b7960c08",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "bentuk bangun datar",
+          "konstruksi bangun ruang",
+          "tampak depan, atas, samping",
+          "batas bangun datar: segitiga, segiempat, segibanyak",
+          "batas bangun ruang: kubus, balok, gabungannya"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "Segitiga, segiempat, segibanyak; kubus, balok, gabungannya",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
+      }
+    },
+    {
+      "id": "sd-s03",
+      "source": "Perkaban 47/2025 halaman tercetak 14–15",
+      "editorial_competency": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
+      "editorial_scope": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
+      "source_scope_summary": "Panjang, volume, berat, waktu, kecepatan, keliling/luas, volume kubus/balok/gabungan, sudut, penaksiran.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "9fe72ab8b7960c08",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "panjang dan konversi satuan baku",
+          "volume benda dan konversi satuan baku",
+          "berat dan konversi satuan baku",
+          "waktu dan konversi satuan",
+          "kecepatan",
+          "keliling/luas segitiga, segiempat, segibanyak",
+          "volume kubus, balok, gabungan",
+          "besar sudut",
+          "penaksiran ukuran"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
+      }
+    },
+    {
+      "id": "sd-s04",
+      "source": "Perkaban 47/2025 halaman tercetak 15",
+      "editorial_competency": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
+      "editorial_scope": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
+      "source_scope_summary": "Penyajian data gambar/piktogram/diagram batang/tabel frekuensi dan penggunaan informasi data.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "e2d9d813dda7fd2e",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6p_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          15
+        ],
+        "source_column": "Kompetensi; Batasan/Catatan",
+        "source_competency_structure": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen",
+        "normative_coverage_checklist": [
+          "penyajian gambar",
+          "piktogram",
+          "diagram batang",
+          "tabel frekuensi",
+          "pengambilan informasi dan penggunaan data"
+        ],
+        "editorial_scope_coverage": "ALL_LISTED_ITEMS_ACCOUNTED_FOR",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "source_limitations": "No separate restriction text in Batasan/Catatan cell for this subelement",
+        "reviewer_signoff": null,
+        "comparison_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_COVERAGE_MATCHES_PENDING_INDEPENDENT_SIGNOFF",
+        "method": "visual table check on rendered PDF pages 13–15 plus pdftotext -layout",
+        "full_verbatim_transcription": false
+      }
+    },
+    {
+      "id": "smp-s01",
+      "source": "Perkaban 47/2025 halaman tercetak 21",
+      "editorial_competency": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
+      "editorial_scope": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
+      "source_scope_summary": "Perbandingan dan operasi bilangan, estimasi, faktorisasi prima, rasio, senilai/berbalik nilai; catatan jenis bilangan.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify estimation, prime factorization, and ratio against full source row; editorial coverage may omit details.",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "extracted_page_sha256_prefix_16": "fbbf5a3acb3d008d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "Bilangan bulat, rasional, irasional, berpangkat bulat, bentuk akar, notasi ilmiah",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s02",
+      "source": "Perkaban 47/2025 halaman tercetak 21",
+      "editorial_competency": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
+      "editorial_scope": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
+      "source_scope_summary": "Persamaan dan pertidaksamaan linear satu variabel; sistem persamaan linear dua variabel.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "extracted_page_sha256_prefix_16": "fbbf5a3acb3d008d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s03",
+      "source": "Perkaban 47/2025 halaman tercetak 22",
+      "editorial_competency": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
+      "editorial_scope": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
+      "source_scope_summary": "Bentuk aljabar; sifat komutatif, asosiatif dan distributif.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s04",
+      "source": "Perkaban 47/2025 halaman tercetak 22",
+      "editorial_competency": "Menafsirkan fungsi dan berbagai representasinya.",
+      "editorial_scope": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
+      "source_scope_summary": "Relasi/fungsi, domain, kodomain, range, penyajian.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s05",
+      "source": "Perkaban 47/2025 halaman tercetak 22",
+      "editorial_competency": "Menganalisis pola bilangan, barisan, dan deret.",
+      "editorial_scope": "Barisan berhingga bilangan dan deret berhingga bilangan.",
+      "source_scope_summary": "Barisan bilangan berhingga dan deret bilangan berhingga.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s06",
+      "source": "Perkaban 47/2025 halaman tercetak 23",
+      "editorial_competency": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
+      "editorial_scope": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
+      "source_scope_summary": "Hubungan sudut, Pythagoras, kongruensi/kesebangunan, jaring-jaring prisma/tabung/limas/kerucut.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 23,
+        "extracted_page_sha256_prefix_16": "8c02d3d00ffcf1d6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s07",
+      "source": "Perkaban 47/2025 halaman tercetak 23",
+      "editorial_competency": "Menganalisis hasil transformasi geometri.",
+      "editorial_scope": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
+      "source_scope_summary": "Transformasi tunggal: refleksi, translasi, rotasi, dilatasi; objek titik/garis/bangun datar.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 23,
+        "extracted_page_sha256_prefix_16": "8c02d3d00ffcf1d6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s08",
+      "source": "Perkaban 47/2025 halaman tercetak 24",
+      "editorial_competency": "Menghitung dan menafsirkan besaran geometri.",
+      "editorial_scope": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
+      "source_scope_summary": "Keliling/luas bangun datar dan gabungan; volume prisma, limas, bola.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 24,
+        "extracted_page_sha256_prefix_16": "b62611b2364f6b8a",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s09",
+      "source": "Perkaban 47/2025 halaman tercetak 24",
+      "editorial_competency": "Menyajikan dan menafsirkan data serta ukuran statistik.",
+      "editorial_scope": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
+      "source_scope_summary": "Perumusan pertanyaan dan interpretasi data; mean/median/modus/jangkauan; perbandingan kelompok; jenis diagram.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 24,
+        "extracted_page_sha256_prefix_16": "b62611b2364f6b8a",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "Diagram batang, diagram garis, diagram lingkaran, dan tabel",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "smp-s10",
+      "source": "Perkaban 47/2025 halaman tercetak 25",
+      "editorial_competency": "Menentukan dan menafsirkan peluang kejadian.",
+      "editorial_scope": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "source_scope_summary": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 25,
+        "extracted_page_sha256_prefix_16": "f1f5bd6e607b90cc",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          25
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s01",
+      "source": "Perkaban 45/2025 halaman tercetak 14",
+      "editorial_competency": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
+      "editorial_scope": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "source_scope_summary": "Jenis dan sifat bilangan; operasi bilangan dan sifat komutatif, asosiatif, distributif.",
+      "source_boundary_summary": "bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Check exact restriction on powers and real-number types.",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 14,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "3882db4c5f8919ed",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "jenis dan sifat bilangan",
+          "empat operasi dan sifat-sifatnya"
+        ],
+        "source_limitations_or_notes": "Bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s02",
+      "source": "Perkaban 45/2025 halaman tercetak 15",
+      "editorial_competency": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
+      "editorial_scope": "Sistem persamaan linear multivariabel, sistem pertidaksamaan linear multivariabel, dan program linear; maksimum tiga variabel.",
+      "source_scope_summary": "Sistem persamaan linear multivariabel; sistem pertidaksamaan linear multivariabel; program linear.",
+      "source_boundary_summary": "Maksimum tiga variabel.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "4f32b4f4933a2e49",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "sistem persamaan linear multivariabel",
+          "sistem pertidaksamaan linear multivariabel",
+          "program linear"
+        ],
+        "source_limitations_or_notes": "Maksimum tiga variabel",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s03",
+      "source": "Perkaban 45/2025 halaman tercetak 15",
+      "editorial_competency": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
+      "editorial_scope": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers dan komposisi fungsi beserta representasinya; identifikasi analitis dan grafis.",
+      "source_scope_summary": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers fungsi dan representasinya; komposisi fungsi dan representasinya.",
+      "source_boundary_summary": "Identifikasi fungsi secara analitis dan grafis.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "4f32b4f4933a2e49",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          15
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional",
+          "invers fungsi dan representasi",
+          "komposisi fungsi dan representasi"
+        ],
+        "source_limitations_or_notes": "Identifikasi secara analitis dan grafis",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s04",
+      "source": "Perkaban 45/2025 halaman tercetak 16",
+      "editorial_competency": "Menggunakan barisan dan deret untuk memodelkan masalah.",
+      "editorial_scope": "Barisan/deret aritmetika dan geometri; penerapan termasuk pertumbuhan, peluruhan, bunga tunggal, bunga majemuk.",
+      "source_scope_summary": "Barisan dan deret aritmetika; barisan dan deret geometri.",
+      "source_boundary_summary": "Penerapan termasuk pertumbuhan, peluruhan, bunga tunggal dan bunga majemuk.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "barisan dan deret aritmetika",
+          "barisan dan deret geometri"
+        ],
+        "source_limitations_or_notes": "Aplikasi pertumbuhan, peluruhan, bunga tunggal dan majemuk",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s05",
+      "source": "Perkaban 45/2025 halaman tercetak 16",
+      "editorial_competency": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
+      "editorial_scope": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
+      "source_scope_summary": "Hubungan dua sudut, dua garis dan dua bidang; hubungan objek geometri pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; Pythagoras.",
+      "source_boundary_summary": "Bangun datar segitiga, segiempat, lingkaran, gabungan segitiga dan lingkaran; bangun ruang beraturan sisi datar/lengkung.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Retain geometry object restrictions in official limitation column.",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 45/2025 halaman tercetak 16: kolom batasan menentukan kelas bangun datar dan ruang.",
+        "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "hubungan dua sudut, dua garis, dua bidang",
+          "hubungan objek geometri datar dan ruang",
+          "kesebangunan atau kekongruenan bangun datar",
+          "Pythagoras"
+        ],
+        "source_limitations_or_notes": "Bangun datar segitiga, segiempat, lingkaran dan gabungan segitiga-lingkaran; bangun ruang beraturan bersisi datar dan lengkung",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s06",
+      "source": "Perkaban 45/2025 halaman tercetak 16",
+      "editorial_competency": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
+      "editorial_scope": "Translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik. Komposisi transformasi termasuk cakupan resmi.",
+      "source_scope_summary": "Transformasi geometri translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik.",
+      "source_boundary_summary": "Komposisi termasuk dalam cakupan resmi; jangan menghapusnya.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Geometric transformation composition is explicitly included in the official table; previous omission was corrected.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          16
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "translasi, refleksi, rotasi, dilatasi dan komposisinya dari titik"
+        ],
+        "source_limitations_or_notes": "Objek yang ditransformasi adalah titik; komposisi termasuk",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s07",
+      "source": "Perkaban 45/2025 halaman tercetak 17",
+      "editorial_competency": "Menggunakan pengukuran geometri untuk menentukan besaran.",
+      "editorial_scope": "Keliling/luas bangun datar; volume/luas permukaan bangun ruang; jarak dua objek geometri (dua titik, dua garis, dua bidang, titik-garis, titik-bidang).",
+      "source_scope_summary": "Keliling dan luas bangun datar; volume dan luas permukaan bangun ruang; jarak dua objek geometri.",
+      "source_boundary_summary": "Jarak dua titik, dua garis, dua bidang, titik-garis, dan titik-bidang.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "keliling dan luas bangun datar",
+          "volume dan luas permukaan bangun ruang",
+          "jarak dua objek geometri"
+        ],
+        "source_limitations_or_notes": "Jarak dua titik, dua garis, dua bidang, titik-garis, titik-bidang (catatan tabel halaman 16)",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s08",
+      "source": "Perkaban 45/2025 halaman tercetak 17",
+      "editorial_competency": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
+      "editorial_scope": "Perbandingan trigonometri: sinus, kosinus, tangen, kotangen, sekan dan kosekan.",
+      "source_scope_summary": "Perbandingan trigonometri sinus, kosinus, tangen, kotangen, sekan, kosekan.",
+      "source_boundary_summary": "Keenam rasio disebut eksplisit.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "sinus, kosinus, tangen, kotangen, sekan, kosekan"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s09",
+      "source": "Perkaban 45/2025 halaman tercetak 17",
+      "editorial_competency": "Menganalisis penyajian data dan ukuran statistik.",
+      "editorial_scope": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
+      "source_scope_summary": "Penyajian data (batang, garis, lingkaran, grafik, tabel, visual); ukuran pemusatan/penyebaran data tunggal/kelompok; aturan pencacahan penjumlahan, perkalian, permutasi, kombinasi.",
+      "source_boundary_summary": "Aturan pencacahan berada di sub-elemen Data, bukan dipindah ke Peluang.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Counting principles, permutations, combinations belong to Data subelement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          17,
+          18
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "diagram batang, garis, lingkaran, grafik, tabel dan bentuk visual",
+          "pemusatan dan penyebaran data tunggal dan kelompok",
+          "aturan pencacahan: penjumlahan, perkalian, permutasi, kombinasi"
+        ],
+        "source_limitations_or_notes": "Aturan pencacahan berada di sub-elemen Data, bukan Peluang",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_wajib-s10",
+      "source": "Perkaban 45/2025 halaman tercetak 18",
+      "editorial_competency": "Menggunakan konsep peluang untuk menalar kejadian.",
+      "editorial_scope": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
+      "source_scope_summary": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
+      "source_boundary_summary": "Kejadian majemuk eksplisit dalam cakupan.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CONFIRMED_EDITORIAL_CORRECTION",
+        "note": "Both simple and compound events belong to Probability.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 18,
+        "extracted_page_sha256_prefix_16": "bc4604bc6cf5791d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6r_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          18
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "peluang kejadian tunggal",
+          "peluang kejadian majemuk"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah",
+        "editorial_scope_coverage": "MATCHES_SOURCE_CHECKLIST",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct comparison with pdftotext -layout of supplied official PDF printed pages 14–18",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s01",
+      "source": "Perkaban 45/2025 halaman tercetak 26",
+      "editorial_competency": "Menggunakan operasi, determinan, dan invers matriks.",
+      "editorial_scope": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
+      "source_scope_summary": "Determinan, invers, operasi matriks; elemen real, determinan/invers ukuran 2×2 atau 3×3.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 26,
+        "extracted_page_sha256_prefix_16": "e43c43bf6153f96c",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          26
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "determinan matriks",
+          "invers matriks",
+          "operasi matriks"
+        ],
+        "source_limitations_or_notes": "Elemen matriks bilangan real; determinan dan invers matriks 2×2 atau 3×3.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "source": "Perkaban 45/2025 halaman tercetak 27",
+      "editorial_competency": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
+      "editorial_scope": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
+      "source_scope_summary": "Operasi, pemfaktoran, suku sisa polinomial; orde maksimum 4, koefisien real.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "operasi polinomial",
+          "pemfaktoran polinomial",
+          "suku sisa"
+        ],
+        "source_limitations_or_notes": "Orde polinomial maksimum 4; semua koefisien real.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "source": "Perkaban 45/2025 halaman tercetak 27",
+      "editorial_competency": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
+      "editorial_scope": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
+      "source_scope_summary": "Domain/kodomain/range/grafik tujuh keluarga fungsi; polinom orde maksimal 4, basis eksponensial bilangan asli.",
+      "source_boundary_summary": "fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Verify exact seven function classes and natural-number exponential bases.",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "domain, kodomain, range dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri"
+        ],
+        "source_limitations_or_notes": "Fungsi polinom orde maksimum 4; basis eksponensial bilangan asli.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s04",
+      "source": "Perkaban 45/2025 halaman tercetak 27",
+      "editorial_competency": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
+      "editorial_scope": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
+      "source_scope_summary": "Vektor bidang/ruang, panjang, operasi; maksimal tiga komponen.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "vektor bidang dan ruang",
+          "panjang vektor",
+          "operasi vektor"
+        ],
+        "source_limitations_or_notes": "Komponen vektor maksimum tiga.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "source": "Perkaban 45/2025 halaman tercetak 28",
+      "editorial_competency": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
+      "editorial_scope": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "source_scope_summary": "Persamaan lingkaran dan garis singgung; luas/keliling lingkaran atau bagiannya.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "persamaan lingkaran",
+          "persamaan garis singgung lingkaran",
+          "luas dan keliling lingkaran atau bagian lingkaran"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah pada kolom catatan.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s06",
+      "source": "Perkaban 45/2025 halaman tercetak 28",
+      "editorial_competency": "Menganalisis transformasi geometri pada objek yang sesuai.",
+      "editorial_scope": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
+      "source_scope_summary": "Transformasi translasi/refleksi/rotasi/dilatasi dan komposisi; titik/garis/bangun datar; matriks transformasi.",
+      "source_boundary_summary": null,
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "NO_SPECIFIC_DISCREPANCY_FLAGGED",
+        "note": "No targeted discrepancy flagged by this pass; this does not establish verbatim agreement.",
+        "resolution": "REVIEW_REQUIRED",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "translasi, refleksi, rotasi, dilatasi dan komposisi",
+          "matriks transformasi"
+        ],
+        "source_limitations_or_notes": "Objek geometri titik, garis, bangun datar.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "source": "Perkaban 45/2025 halaman tercetak 28",
+      "editorial_competency": "Menggunakan konsep limit dalam penyelesaian masalah.",
+      "editorial_scope": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
+      "source_scope_summary": "Limit fungsi aljabar/trigonometri; tanpa Teorema L’Hôpital.",
+      "source_boundary_summary": "limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
+      "source_page_checked": true,
+      "normative_exact_competency": null,
+      "normative_exact_limitations": null,
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "reviewer": null,
+      "approval": null,
+      "r6h_discrepancy": {
+        "category": "CHECK_DETAIL",
+        "note": "Confirm exact form of limits and exclusions; no L'Hopital.",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
+        "normative_text_compared_verbatim": false
+      },
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "limit fungsi aljabar",
+          "limit fungsi trigonometri"
+        ],
+        "source_limitations_or_notes": "Hanya limit yang dapat diselesaikan tanpa Teorema L’Hôpital.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
+      }
+    }
+  ],
+  "integrity": {
+    "matrix_rows": 31,
+    "unit_rows": 31,
+    "evidence_rows": 31,
+    "ids_match": true,
+    "unit_scope_matches_matrix": true,
+    "source_scope_summaries": 31,
+    "full_verbatim_competency_verified": 0,
+    "full_verbatim_limitations_verified": 0
+  },
+  "freeze_decision": "DO_NOT_FREEZE",
+  "required_for_freeze": [
+    "Capture exact official competency text and limitation text per row from PDF with page-specific evidence.",
+    "Record explicit differences and corrections for 31 entries.",
+    "Independent reviewer decision for each entry and 39 prerequisite links.",
+    "GitHub Actions CI evidence and green result."
+  ],
+  "discrepancy_triage": {
+    "rows": 31,
+    "explicit_check_detail": 7,
+    "known_editorial_corrections": 3,
+    "unflagged_rows": 21,
+    "verbatim_verified": 0,
+    "open_signoff": 31
+  },
+  "r6i_summary": {
+    "source_grounded_scope_corrections": [
+      "sd-s01",
+      "sd-s02",
+      "sma_wajib-s05"
+    ],
+    "corrected_count": 3,
+    "remaining_explicit_detail_checks": 4,
+    "verbatim_verified": 0,
+    "academic_signoff": 0
+  },
+  "r6j_summary": {
+    "remaining_four_detail_issues_source_checked_and_corrected": 4,
+    "full_verbatim_rows_verified": 0,
+    "independent_signoff": 0,
+    "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "r6l_evidence_sync": {
+    "fixed_ids": [
+      "sma_wajib-s02",
+      "sma_wajib-s03",
+      "sma_wajib-s04",
+      "sma_wajib-s06",
+      "sma_wajib-s07",
+      "sma_wajib-s08",
+      "sma_wajib-s09",
+      "sma_wajib-s10"
+    ],
+    "count": 8,
+    "method": "exact JSON comparison against current GitHub competency map",
+    "normative_verbatim_verified": 0,
+    "academic_signoff": 0
+  },
+  "r6o_summary": {
+    "page_evidence_rows": 31,
+    "missing_source_page_hashes": [],
+    "verified_complete_normative_rows": 0,
+    "extracted_source_pages_fingerprinted": 16,
+    "source_page_fingerprints_truncated_sha256": true,
+    "academic_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "r6p_summary": {
+    "sd_rows_content_checked": 4,
+    "sd_rows_editorial_coverage_match": 4,
+    "sd_scope_corrections": [
+      "sd-s03",
+      "sd-s04"
+    ],
+    "remaining_rows_to_content_review": 27,
+    "independent_signoff": 0,
+    "verbatim_full_row_transcribed": 0,
+    "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "r6q_summary": {
+    "smp_rows_checked": 10,
+    "smp_rows_coverage_match_after_corrections": 10,
+    "corrected_ids": [
+      "smp-s06",
+      "smp-s09"
+    ],
+    "cumulative_source_content_checked": 14,
+    "remaining_source_rows": 17,
+    "independent_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "r6r_summary": {
+    "sma_wajib_rows_content_checked": 10,
+    "editorial_scope_corrections": 0,
+    "cumulative_source_content_checked": 24,
+    "remaining_source_rows": 7,
+    "academic_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "r6s_summary": {
+    "sma_lanjut_rows_checked": 7,
+    "editorial_scope_corrections": 0,
+    "cumulative_source_content_checked": 31,
+    "remaining_source_rows": 0,
+    "full_verbatim_transcribed": 0,
+    "independent_academic_signoff": 0,
+    "prerequisite_edges_approved": 0,
+    "decision": "DO_NOT_FREEZE"
+  }
+}

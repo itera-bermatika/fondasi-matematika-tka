@@ -1,0 +1,81 @@
+{
+  "stage": "P03-A3-R8F4",
+  "title": "Technical SVG accessibility and visual presentation readiness",
+  "scope": "Static source inspection and automated metadata checks; no actual browser or assistive technology session",
+  "assets_reviewed": 4,
+  "findings": [
+    {
+      "id": "R8F4-F01",
+      "severity": "HIGH",
+      "status": "FIXED",
+      "asset": "content/p03/assets/r8d7-exercise-l2-nine-of-twelve.svg",
+      "description": "Exercise graphic previously disclosed 9/12=3/4 in visible SVG text and screen-reader description; replaced with neutral task instruction."
+    },
+    {
+      "id": "R8F4-F02",
+      "severity": "MEDIUM",
+      "status": "AUTOMATED_GATE_ADDED",
+      "description": "New Node static checks verify viewBox, role=img, aria-labelledby references, title/desc, alt text, disallowed SVG features, and exercise answer disclosure."
+    },
+    {
+      "id": "R8F4-F03",
+      "severity": "HIGH",
+      "status": "OPEN",
+      "description": "No real 360px/1280px browser rendering, 200% zoom, screen-reader announcement, or keyboard-only testing conducted."
+    },
+    {
+      "id": "R8F4-F04",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "description": "No student readability testing; static SVG properties alone cannot establish accessible experience."
+    }
+  ],
+  "changes": [
+    "content/p03/assets/r8d7-exercise-l2-nine-of-twelve.svg",
+    "scripts/validate-p03-a3-r8f4-svg-accessibility.cjs",
+    ".github/workflows/p03-a3-r8e4-pilot-data-validation.yml"
+  ],
+  "ci": {
+    "last_checked_commit": "c712cf89d63462c6fcaa2c082ab792b7a28d08dc",
+    "push_runs": 0,
+    "pull_request_runs": 0,
+    "conclusion": "NOT_YET_VERIFIED"
+  },
+  "manual_browser_matrix": [
+    {
+      "viewport": "360px",
+      "device": "mobile",
+      "status": "NOT_TESTED"
+    },
+    {
+      "viewport": "1280px",
+      "device": "desktop",
+      "status": "NOT_TESTED"
+    },
+    {
+      "zoom": "200%",
+      "status": "NOT_TESTED"
+    },
+    {
+      "screen_reader": "NVDA or VoiceOver",
+      "status": "NOT_TESTED"
+    },
+    {
+      "keyboard": "tab order and focus",
+      "status": "NOT_TESTED"
+    }
+  ],
+  "decision": {
+    "static_gate": "IMPLEMENTED_NOT_YET_RUN_VERIFIED",
+    "visual_accessibility": "PENDING_MANUAL_TEST",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Inspect latest CI workflow execution and logs.",
+    "Render four SVGs in mobile and desktop contexts and inspect clipping.",
+    "Test screen-reader SVG descriptions and zoom/keyboard behavior.",
+    "Conduct learner formative testing and independent academic review."
+  ]
+}

@@ -1,0 +1,22 @@
+name: P03 C13 reviewer handoff integrity
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/c13-sma-reviewer-handoff-tracker.csv'
+      - 'tests/p03/test_c13_reviewer_handoff.py'
+      - '.github/workflows/p03-c13-reviewer-handoff.yml'
+  pull_request:
+    paths:
+      - 'content/p03/c13-sma-reviewer-handoff-tracker.csv'
+      - 'tests/p03/test_c13_reviewer_handoff.py'
+      - '.github/workflows/p03-c13-reviewer-handoff.yml'
+jobs:
+  handoff-integrity:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests/p03 -p 'test_c13_reviewer_handoff.py' -v

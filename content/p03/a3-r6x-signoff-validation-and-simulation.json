@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R6X",
+  "validation_scope": [
+    "R6U review packet",
+    "R6V internal screening",
+    "R6W operational decisions"
+  ],
+  "checks": {
+    "normative_rows": 31,
+    "prerequisite_edges": 39,
+    "unique_ids": true,
+    "cross_file_ids_match": true,
+    "all_signoffs_null": true,
+    "all_edges_nonblocking": true,
+    "freeze_gate": "DO_NOT_FREEZE"
+  },
+  "synthetic_simulations": [
+    {
+      "case": "empty_review",
+      "expected": "REJECT",
+      "result": "REJECT"
+    },
+    {
+      "case": "partial_review",
+      "expected": "REJECT",
+      "result": "REJECT"
+    },
+    {
+      "case": "fake_test_signoff",
+      "expected": "REJECT",
+      "result": "REJECT"
+    }
+  ],
+  "execution": {
+    "javascript_connector_data_checks": "PASSED",
+    "python_script_added": "scripts/check_p03_a3_review_signoff.py",
+    "python_script_ci_run": "NOT_YET_VERIFIED",
+    "note": "Simulation uses synthetic records only; no real reviewer decisions or approvals generated."
+  },
+  "pending": [
+    "Independent reviewer verification of 31 official rows",
+    "Independent decisions on 39 edges",
+    "CI execution of new Python validator"
+  ],
+  "freeze_decision": "DO_NOT_FREEZE"
+}

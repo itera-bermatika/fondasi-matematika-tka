@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "stage": "P03-A3-R5",
+  "status": "FREEZE_GATE_BLOCKED",
+  "evaluated_at": "2026-12-23",
+  "scope": "Read-only gate audit of three existing P03-A3 artifacts. No academic signoff implied.",
+  "inputs": [
+    "content/p03/a3-r3-scope-prerequisite-audit.json",
+    "content/p03/a3-learning-competency-map.json",
+    "content/p03/a3-r2-learning-units.json"
+  ],
+  "checks": {
+    "matrix_entries": 31,
+    "unit_entries": 31,
+    "audit_entries": 31,
+    "unique_matrix_ids": true,
+    "linked_ids_match": true,
+    "dependency_graph_acyclic": true,
+    "all_scope_text_present": true,
+    "all_competency_text_present": true,
+    "unit_scope_synchronized": true,
+    "unit_scope_stale_count": 0,
+    "verbatim_normative_review": false,
+    "prerequisite_semantic_review": false,
+    "independent_academic_signoff": false,
+    "github_ci_verified": false
+  },
+  "stale_unit_ids": [],
+  "errors": [],
+  "decision": "DO_NOT_FREEZE",
+  "required_actions": [
+    "Perform exact primary-PDF row-by-row comparison and record reviewer evidence for each subelement.",
+    "Review pedagogical prerequisite edges individually, distinguishing necessary from recommended prerequisites.",
+    "Obtain independent academic approval and verify CI/test run before freeze."
+  ],
+  "remediation": {
+    "scope_sync": "completed",
+    "commit": "60c3cdb4b2477a9d1f488fd1f8efd7e0fc369b60",
+    "note": "Remaining gates are academic and CI evidence, not structural synchronization."
+  }
+}

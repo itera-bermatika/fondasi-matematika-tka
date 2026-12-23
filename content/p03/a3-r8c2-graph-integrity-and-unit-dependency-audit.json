@@ -1,0 +1,529 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R8C2",
+  "title": "Graph integrity and unit-specific dependency boundary audit",
+  "method": "Graph computed directly from R8C 39 edges and R6U 31 subelements; compare full proposed network with 34 optional recommendations after removing 5 globally rejected links.",
+  "node_count": 31,
+  "full_graph": {
+    "edge_count": 39,
+    "cycles": false,
+    "isolated": [],
+    "roots": [
+      "sd-s01",
+      "sd-s02"
+    ],
+    "sinks": [
+      "sd-s03",
+      "sma_wajib-s04",
+      "sma_wajib-s07",
+      "sma_wajib-s08",
+      "sma_wajib-s09",
+      "sma_wajib-s10",
+      "sma_lanjut-s01",
+      "sma_lanjut-s04",
+      "sma_lanjut-s05",
+      "sma_lanjut-s06",
+      "sma_lanjut-s07"
+    ],
+    "topological_order": [
+      "sd-s01",
+      "sd-s02",
+      "sd-s04",
+      "smp-s01",
+      "sd-s03",
+      "smp-s02",
+      "smp-s03",
+      "smp-s06",
+      "smp-s09",
+      "smp-s10",
+      "sma_wajib-s01",
+      "smp-s04",
+      "smp-s05",
+      "sma_wajib-s02",
+      "smp-s07",
+      "smp-s08",
+      "sma_wajib-s05",
+      "sma_wajib-s08",
+      "sma_wajib-s09",
+      "sma_wajib-s10",
+      "sma_lanjut-s04",
+      "sma_wajib-s04",
+      "sma_wajib-s03",
+      "sma_lanjut-s01",
+      "sma_lanjut-s02",
+      "sma_wajib-s06",
+      "sma_wajib-s07",
+      "sma_lanjut-s05",
+      "sma_lanjut-s03",
+      "sma_lanjut-s06",
+      "sma_lanjut-s07"
+    ]
+  },
+  "optional_graph_without_five_removed_global_links": {
+    "edge_count": 34,
+    "cycles": false,
+    "isolated": [
+      "sma_lanjut-s05"
+    ],
+    "roots": [
+      "sd-s01",
+      "sd-s02",
+      "smp-s07"
+    ],
+    "sinks": [
+      "sd-s03",
+      "sma_wajib-s01",
+      "sma_wajib-s04",
+      "sma_wajib-s05",
+      "sma_wajib-s07",
+      "sma_wajib-s08",
+      "sma_wajib-s09",
+      "sma_wajib-s10",
+      "sma_lanjut-s01",
+      "sma_lanjut-s02",
+      "sma_lanjut-s04",
+      "sma_lanjut-s06",
+      "sma_lanjut-s07"
+    ],
+    "topological_order": [
+      "sd-s01",
+      "sd-s02",
+      "smp-s07",
+      "sma_lanjut-s05",
+      "sd-s04",
+      "smp-s01",
+      "sd-s03",
+      "sma_wajib-s06",
+      "smp-s02",
+      "smp-s03",
+      "smp-s06",
+      "smp-s09",
+      "smp-s10",
+      "sma_wajib-s01",
+      "sma_lanjut-s06",
+      "smp-s04",
+      "smp-s05",
+      "sma_wajib-s02",
+      "smp-s08",
+      "sma_wajib-s05",
+      "sma_wajib-s08",
+      "sma_lanjut-s04",
+      "sma_wajib-s09",
+      "sma_wajib-s10",
+      "sma_wajib-s03",
+      "sma_wajib-s04",
+      "sma_lanjut-s01",
+      "sma_lanjut-s02",
+      "sma_wajib-s07",
+      "sma_lanjut-s03",
+      "sma_lanjut-s07"
+    ]
+  },
+  "removed_global_edge_ids": [
+    "E13",
+    "E23",
+    "E34",
+    "E36",
+    "E37"
+  ],
+  "cross_level": {
+    "count": 21,
+    "edge_ids": [
+      "E04",
+      "E11",
+      "E16",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E35",
+      "E36",
+      "E37",
+      "E38"
+    ],
+    "skipped_level_edge_ids": [
+      "E35"
+    ],
+    "backward_edge_ids": []
+  },
+  "unit_dependency_templates": [
+    {
+      "edge_id": "E01",
+      "source": "sd-s01",
+      "target": "sd-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengukur panjang benda dengan satuan bulat.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E02",
+      "source": "sd-s02",
+      "target": "sd-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Membaca jam dan menimbang benda.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E03",
+      "source": "sd-s01",
+      "target": "sd-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengelompokkan warna favorit.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E04",
+      "source": "sd-s01",
+      "target": "smp-s01",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Membandingkan √2 dengan 1 dan 2.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E05",
+      "source": "smp-s01",
+      "target": "smp-s02",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menyelesaikan x+2=5 dengan benda konkret.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E06",
+      "source": "smp-s01",
+      "target": "smp-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menulis 3a+2a sebagai 5a.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E07",
+      "source": "smp-s02",
+      "target": "smp-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Memetakan nama siswa ke nomor absen.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E08",
+      "source": "smp-s03",
+      "target": "smp-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Tabel x ke x+1.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E09",
+      "source": "smp-s01",
+      "target": "smp-s05",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Pola titik 1,3,5.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E10",
+      "source": "smp-s03",
+      "target": "smp-s05",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengurutkan 2,4,6,8.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E11",
+      "source": "sd-s02",
+      "target": "smp-s06",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menentukan sudut berpelurus.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E12",
+      "source": "smp-s01",
+      "target": "smp-s06",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengenali garis sejajar.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E13",
+      "source": "smp-s06",
+      "target": "smp-s07",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "SHOW_ONLY_WHEN_SPECIFIC_UNIT_NEEDS_IT",
+      "diagnostic_prompt": "Translasi titik (1,2) ke (3,2) tanpa Pythagoras.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E14",
+      "source": "smp-s06",
+      "target": "smp-s08",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengukur keliling persegi dengan mistar.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E15",
+      "source": "smp-s01",
+      "target": "smp-s08",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menghitung banyak petak satuan.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E16",
+      "source": "sd-s04",
+      "target": "smp-s09",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Rata-rata 2,4,6.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E17",
+      "source": "smp-s01",
+      "target": "smp-s09",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Membaca diagram batang frekuensi.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E18",
+      "source": "smp-s01",
+      "target": "smp-s10",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Membedakan mustahil dan pasti.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E19",
+      "source": "smp-s01",
+      "target": "sma_wajib-s01",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menghitung 2^3 sebagai perkalian berulang.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E20",
+      "source": "smp-s02",
+      "target": "sma_wajib-s02",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengembangkan SPL dua variabel menjadi tiga.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E21",
+      "source": "smp-s03",
+      "target": "sma_wajib-s02",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mencari perpotongan dua garis pada grafik.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E22",
+      "source": "smp-s04",
+      "target": "sma_wajib-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menentukan domain f(x)=1/x.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E23",
+      "source": "sma_wajib-s02",
+      "target": "sma_wajib-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "SHOW_ONLY_WHEN_SPECIFIC_UNIT_NEEDS_IT",
+      "diagnostic_prompt": "Grafik y=2x+1 dari pasangan nilai.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E24",
+      "source": "smp-s05",
+      "target": "sma_wajib-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mencari suku berikutnya 3,6,9.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E25",
+      "source": "smp-s06",
+      "target": "sma_wajib-s05",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengidentifikasi garis sejajar pada kubus.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E26",
+      "source": "smp-s07",
+      "target": "sma_wajib-s06",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Translasi lalu refleksi titik.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E27",
+      "source": "smp-s08",
+      "target": "sma_wajib-s07",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Jarak dua titik pada garis bilangan.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E28",
+      "source": "smp-s06",
+      "target": "sma_wajib-s08",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Sinus pada segitiga siku-siku sederhana.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E29",
+      "source": "smp-s09",
+      "target": "sma_wajib-s09",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menghitung rerata data kelompok.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E30",
+      "source": "smp-s10",
+      "target": "sma_wajib-s10",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Peluang dua pelemparan koin.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E31",
+      "source": "sma_wajib-s02",
+      "target": "sma_lanjut-s01",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menjumlah dua matriks 2x2.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E32",
+      "source": "sma_wajib-s02",
+      "target": "sma_lanjut-s02",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menjumlah (x²+1)+(2x+3).",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E33",
+      "source": "sma_wajib-s03",
+      "target": "sma_lanjut-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Domain fungsi akar.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E34",
+      "source": "sma_lanjut-s02",
+      "target": "sma_lanjut-s03",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "SHOW_ONLY_WHEN_SPECIFIC_UNIT_NEEDS_IT",
+      "diagnostic_prompt": "Grafik y=log₂x tanpa pembagian polinomial.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E35",
+      "source": "smp-s06",
+      "target": "sma_lanjut-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Menjumlah dua vektor perpindahan.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E36",
+      "source": "sma_wajib-s01",
+      "target": "sma_lanjut-s04",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "SHOW_ONLY_WHEN_SPECIFIC_UNIT_NEEDS_IT",
+      "diagnostic_prompt": "Menjumlah (1,2)+(3,4) tanpa eksponen pecahan.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E37",
+      "source": "sma_wajib-s05",
+      "target": "sma_lanjut-s05",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "SHOW_ONLY_WHEN_SPECIFIC_UNIT_NEEDS_IT",
+      "diagnostic_prompt": "(x−1)²+(y−2)²=9 tanpa bahasan bidang ruang.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E38",
+      "source": "sma_wajib-s06",
+      "target": "sma_lanjut-s06",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Matriks refleksi terhadap sumbu-x.",
+      "mastery_gate": false
+    },
+    {
+      "edge_id": "E39",
+      "source": "sma_lanjut-s03",
+      "target": "sma_lanjut-s07",
+      "unit_level_dependency": "NOT_SPECIFIED_AT_SUBELEMENT_GRAIN",
+      "recommended_use": "OPTIONAL_DIAGNOSTIC_OR_REVIEW_LINK",
+      "diagnostic_prompt": "Mengamati (x²−1)/(x−1) saat x mendekati 1.",
+      "mastery_gate": false
+    }
+  ],
+  "interpretation": [
+    "Acyclic graph supports suggested learning order but is not proof of mathematical necessity.",
+    "Roots/sinks are normal in a directed recommendation graph; only zero-degree nodes would be isolated.",
+    "A subelement-level edge is too coarse to justify a universal mastery gate; unit-level diagnostics need actual units, objectives, and assessment items.",
+    "Counterexample examples in R8C are pedagogical illustrations, not validated diagnostic items."
+  ],
+  "required_followup": [
+    "Define concrete unit identifiers and learning outcomes before assigning actual unit-level dependencies.",
+    "Inspect whether E13/E23/E34/E36/E37 should appear as context-only links in specific lessons.",
+    "Test suggested navigation with students; no access blocking.",
+    "Academic signoff remains pending."
+  ],
+  "gate": {
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true,
+    "global_blocking_edges": 0
+  }
+}

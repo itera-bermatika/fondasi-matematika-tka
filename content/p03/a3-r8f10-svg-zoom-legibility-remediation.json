@@ -1,0 +1,47 @@
+{
+  "stage": "P03-A3-R8F10",
+  "title": "SVG zoom legibility mitigation and Chromium retest",
+  "finding": "R8F9-F01",
+  "problem": "SVG text becomes too small when responsive image shrinks within mobile/200% zoom layout",
+  "implemented": {
+    "harness": "content/p03/a3-r8f5-visual-test-harness.html",
+    "changes": [
+      "Keyboard-focusable horizontally scrollable viewport around each SVG",
+      "At narrow CSS viewport (<=500px), SVG retains 440px CSS width instead of shrinking to card width",
+      "Visible text descriptions retained as equivalent mathematical information",
+      "Instructions describe horizontal navigation and standalone image access"
+    ],
+    "commit": "1063c4aef843f7accfac0f1be7dae46ac7681654"
+  },
+  "automated_test": {
+    "script": "scripts/test-p03-a3-r8f6-browser.cjs",
+    "assertions_added": [
+      "Four keyboard-focusable image regions",
+      "Each image region horizontally scrollable on narrow viewports",
+      "Document remains without horizontal overflow"
+    ],
+    "commit": "17f81298ef56532f9c7aa0b7f87a64786ee10aa6",
+    "push_run_id": 51261967044,
+    "pull_request_run_id": 51261975460,
+    "status_at_last_check": "IN_PROGRESS_OR_QUEUED",
+    "conclusion": null
+  },
+  "limitations": [
+    "No direct visual review of new 200% zoom screenshots yet",
+    "Actual browser native zoom differs from CSS zoom emulation",
+    "Full keyboard scroll interaction and screen reader not manually tested",
+    "Original SVG font sizes remain unchanged; solution provides internal panning rather than redesigned SVG"
+  ],
+  "decision": {
+    "fix": "IMPLEMENTED_PENDING_VISUAL_VERIFICATION",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Confirm both workflow conclusions and inspect screenshot artifact at 200% zoom",
+    "Test horizontal keyboard panning and screen reader region announcements",
+    "Consider SVG layout redesign if labels still difficult to read",
+    "Student readability testing and independent academic approval remain required"
+  ]
+}

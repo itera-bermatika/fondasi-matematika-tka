@@ -1,0 +1,33 @@
+name: P03 R8F30 browser integration
+on:
+  push:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f30_browser_integration.py'
+      - '.github/workflows/p03-r8f30-browser-integration.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f30_browser_integration.py'
+      - '.github/workflows/p03-r8f30-browser-integration.yml'
+  workflow_dispatch:
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: |
+          python -m pip install pytest playwright
+          python -m playwright install --with-deps chromium
+      - name: Start static server
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/r8f30-server.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/content/p03/a3-r8f28-student-learning-preview.html >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Run browser integration tests
+        run: python -m pytest tests/p03/test_r8f30_browser_integration.py -v

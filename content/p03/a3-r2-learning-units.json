@@ -1,0 +1,990 @@
+{
+  "version": "0.7.0",
+  "stage": "P03-A3-R6Q",
+  "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
+  "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
+  "source_distinction": {
+    "normative": "Perkaban 45/2025 and 47/2025",
+    "editorial": "learning_objective_draft and content_scope_draft are authored paraphrases, not verbatim normative competencies",
+    "official_sample_items": "reference_only_not_public_question_bank"
+  },
+  "units": [
+    {
+      "unit_id": "unit-sd-s01",
+      "level": "SD",
+      "element": "Bilangan",
+      "subelement_id": "sd-s01",
+      "title": "Bilangan Rasional",
+      "learning_objective_draft": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
+      "content_scope_draft": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
+      "sequence_within_level": 1,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          13,
+          13
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sd-s02",
+      "level": "SD",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sd-s02",
+      "title": "Objek Geometri",
+      "learning_objective_draft": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
+      "content_scope_draft": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
+      "sequence_within_level": 2,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sd-s03",
+      "level": "SD",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sd-s03",
+      "title": "Pengukuran",
+      "learning_objective_draft": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
+      "content_scope_draft": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
+      "sequence_within_level": 3,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          15
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sd-s04",
+      "level": "SD",
+      "element": "Data",
+      "subelement_id": "sd-s04",
+      "title": "Penyajian dan Penggunaan Data",
+      "learning_objective_draft": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
+      "content_scope_draft": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
+      "sequence_within_level": 4,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s01",
+      "level": "SMP",
+      "element": "Bilangan",
+      "subelement_id": "smp-s01",
+      "title": "Bilangan Real",
+      "learning_objective_draft": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
+      "content_scope_draft": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
+      "sequence_within_level": 5,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s02",
+      "level": "SMP",
+      "element": "Aljabar",
+      "subelement_id": "smp-s02",
+      "title": "Persamaan dan Pertidaksamaan Linier",
+      "learning_objective_draft": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
+      "content_scope_draft": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
+      "sequence_within_level": 6,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s03",
+      "level": "SMP",
+      "element": "Aljabar",
+      "subelement_id": "smp-s03",
+      "title": "Bentuk Aljabar",
+      "learning_objective_draft": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
+      "content_scope_draft": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
+      "sequence_within_level": 7,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s04",
+      "level": "SMP",
+      "element": "Aljabar",
+      "subelement_id": "smp-s04",
+      "title": "Fungsi",
+      "learning_objective_draft": "Menafsirkan fungsi dan berbagai representasinya.",
+      "content_scope_draft": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
+      "sequence_within_level": 8,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s05",
+      "level": "SMP",
+      "element": "Aljabar",
+      "subelement_id": "smp-s05",
+      "title": "Barisan dan Deret",
+      "learning_objective_draft": "Menganalisis pola bilangan, barisan, dan deret.",
+      "content_scope_draft": "Barisan berhingga bilangan dan deret berhingga bilangan.",
+      "sequence_within_level": 9,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s06",
+      "level": "SMP",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "smp-s06",
+      "title": "Objek Geometri",
+      "learning_objective_draft": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
+      "content_scope_draft": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
+      "sequence_within_level": 10,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s07",
+      "level": "SMP",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "smp-s07",
+      "title": "Transformasi Geometri",
+      "learning_objective_draft": "Menganalisis hasil transformasi geometri.",
+      "content_scope_draft": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
+      "sequence_within_level": 11,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s08",
+      "level": "SMP",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "smp-s08",
+      "title": "Pengukuran",
+      "learning_objective_draft": "Menghitung dan menafsirkan besaran geometri.",
+      "content_scope_draft": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
+      "sequence_within_level": 12,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s09",
+      "level": "SMP",
+      "element": "Data dan Peluang",
+      "subelement_id": "smp-s09",
+      "title": "Data",
+      "learning_objective_draft": "Menyajikan dan menafsirkan data serta ukuran statistik.",
+      "content_scope_draft": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
+      "sequence_within_level": 13,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-smp-s10",
+      "level": "SMP",
+      "element": "Data dan Peluang",
+      "subelement_id": "smp-s10",
+      "title": "Peluang",
+      "learning_objective_draft": "Menentukan dan menafsirkan peluang kejadian.",
+      "content_scope_draft": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "sequence_within_level": 14,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          25,
+          25
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "element": "Bilangan",
+      "subelement_id": "sma_wajib-s01",
+      "title": "Bilangan Real",
+      "learning_objective_draft": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
+      "content_scope_draft": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "sequence_within_level": 15,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "element": "Aljabar",
+      "subelement_id": "sma_wajib-s02",
+      "title": "Persamaan dan Pertidaksamaan Linear",
+      "learning_objective_draft": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
+      "content_scope_draft": "Sistem persamaan linear multivariabel, sistem pertidaksamaan linear multivariabel, dan program linear; maksimum tiga variabel.",
+      "sequence_within_level": 16,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "element": "Aljabar",
+      "subelement_id": "sma_wajib-s03",
+      "title": "Fungsi",
+      "learning_objective_draft": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
+      "content_scope_draft": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers dan komposisi fungsi beserta representasinya; identifikasi analitis dan grafis.",
+      "sequence_within_level": 17,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "element": "Aljabar",
+      "subelement_id": "sma_wajib-s04",
+      "title": "Barisan dan Deret",
+      "learning_objective_draft": "Menggunakan barisan dan deret untuk memodelkan masalah.",
+      "content_scope_draft": "Barisan/deret aritmetika dan geometri; penerapan termasuk pertumbuhan, peluruhan, bunga tunggal, bunga majemuk.",
+      "sequence_within_level": 18,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_wajib-s05",
+      "title": "Objek Geometri",
+      "learning_objective_draft": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
+      "content_scope_draft": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
+      "sequence_within_level": 19,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_wajib-s06",
+      "title": "Transformasi Geometri",
+      "learning_objective_draft": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
+      "content_scope_draft": "Translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik. Komposisi transformasi termasuk cakupan resmi.",
+      "sequence_within_level": 20,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_wajib-s07",
+      "title": "Pengukuran",
+      "learning_objective_draft": "Menggunakan pengukuran geometri untuk menentukan besaran.",
+      "content_scope_draft": "Keliling/luas bangun datar; volume/luas permukaan bangun ruang; jarak dua objek geometri (dua titik, dua garis, dua bidang, titik-garis, titik-bidang).",
+      "sequence_within_level": 21,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "element": "Trigonometri",
+      "subelement_id": "sma_wajib-s08",
+      "title": "Perbandingan Trigonometri",
+      "learning_objective_draft": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
+      "content_scope_draft": "Perbandingan trigonometri: sinus, kosinus, tangen, kotangen, sekan dan kosekan.",
+      "sequence_within_level": 22,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "element": "Data dan Peluang",
+      "subelement_id": "sma_wajib-s09",
+      "title": "Data",
+      "learning_objective_draft": "Menganalisis penyajian data dan ukuran statistik.",
+      "content_scope_draft": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
+      "sequence_within_level": 23,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "element": "Data dan Peluang",
+      "subelement_id": "sma_wajib-s10",
+      "title": "Peluang",
+      "learning_objective_draft": "Menggunakan konsep peluang untuk menalar kejadian.",
+      "content_scope_draft": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
+      "sequence_within_level": 24,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          18,
+          18
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.5.0",
+      "scope_validation": "r6c-primary-source-scoped-editorial-pending-signoff"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "element": "Aljabar",
+      "subelement_id": "sma_lanjut-s01",
+      "title": "Matriks",
+      "learning_objective_draft": "Menggunakan operasi, determinan, dan invers matriks.",
+      "content_scope_draft": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
+      "sequence_within_level": 25,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          26,
+          26
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "element": "Aljabar",
+      "subelement_id": "sma_lanjut-s02",
+      "title": "Polinomial",
+      "learning_objective_draft": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
+      "content_scope_draft": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
+      "sequence_within_level": 26,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "element": "Aljabar",
+      "subelement_id": "sma_lanjut-s03",
+      "title": "Fungsi",
+      "learning_objective_draft": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
+      "content_scope_draft": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
+      "sequence_within_level": 27,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_lanjut-s04",
+      "title": "Vektor",
+      "learning_objective_draft": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
+      "content_scope_draft": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
+      "sequence_within_level": 28,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_lanjut-s05",
+      "title": "Lingkaran",
+      "learning_objective_draft": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
+      "content_scope_draft": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "sequence_within_level": 29,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "element": "Geometri dan Pengukuran",
+      "subelement_id": "sma_lanjut-s06",
+      "title": "Transformasi Geometri",
+      "learning_objective_draft": "Menganalisis transformasi geometri pada objek yang sesuai.",
+      "content_scope_draft": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
+      "sequence_within_level": 30,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    },
+    {
+      "unit_id": "unit-sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "element": "Kalkulus",
+      "subelement_id": "sma_lanjut-s07",
+      "title": "Limit",
+      "learning_objective_draft": "Menggunakan konsep limit dalam penyelesaian masalah.",
+      "content_scope_draft": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
+      "sequence_within_level": 31,
+      "sequence_status": "catalog-order-not-prerequisite-validated",
+      "module_parts": [
+        "diagnostik awal",
+        "fondasi konsep",
+        "contoh terbimbing",
+        "latihan bertingkat",
+        "refleksi dan asesmen"
+      ],
+      "original_content_required": true,
+      "official_examples_role": "reference_only",
+      "source": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "normative_row_verified": false,
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
+    }
+  ],
+  "coverage": {
+    "SD": 4,
+    "SMP": 10,
+    "SMA_WAJIB": 10,
+    "SMA_LANJUT": 7
+  },
+  "gates": {
+    "unit_count": 31,
+    "all_have_source_page": true,
+    "unique_unit_ids": true,
+    "verbatim_normative_row_check": false,
+    "prerequisite_sequence_validated": false,
+    "academic_signoff": false,
+    "ci_verified": false,
+    "scope_synchronized_with_matrix": true
+  }
+}

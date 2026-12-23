@@ -1,0 +1,35 @@
+name: P03-A3 R8E4 pilot data validation
+on:
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'scripts/validate-p03-a3-r8e3.cjs'
+      - 'scripts/validate-p03-a3-r8f4-svg-accessibility.cjs'
+      - '.github/workflows/p03-a3-r8e4-pilot-data-validation.yml'
+  push:
+    branches:
+      - feature/p03-a2c-academic-traceability
+    paths:
+      - 'content/p03/**'
+      - 'scripts/validate-p03-a3-r8e3.cjs'
+      - 'scripts/validate-p03-a3-r8f4-svg-accessibility.cjs'
+      - '.github/workflows/p03-a3-r8e4-pilot-data-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-pilots:
+    name: Validate two normalized pilot units
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate data, rubric, assets and SVG metadata
+        run: node scripts/validate-p03-a3-r8e3.cjs
+      - name: Validate SVG accessibility metadata and answer confidentiality
+        run: node scripts/validate-p03-a3-r8f4-svg-accessibility.cjs

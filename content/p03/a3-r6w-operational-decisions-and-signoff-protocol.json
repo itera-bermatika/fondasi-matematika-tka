@@ -1,0 +1,986 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R6W",
+  "classification": "INTERNAL_OPERATIONAL_PROPOSALS_NOT_INDEPENDENT_APPROVAL",
+  "source_packet": "content/p03/a3-r6u-independent-academic-review-packet.json",
+  "normative_signoff_protocol": {
+    "review_unit": "one official subelement table row",
+    "source_required": "official PDF regulation, printed page, complete competency and Batasan/Catatan cells",
+    "steps": [
+      "Identify reviewer and source document/version",
+      "Transcribe or attach verifiable full normative competency and limitation text",
+      "Compare exact text with editorial competency and scope, recording omissions and overreach",
+      "Record approve/revise/reject decision and specific corrections",
+      "Date and sign each row; second checker resolves discrepancies"
+    ],
+    "required_fields": [
+      "reviewer_identity",
+      "reviewer_role",
+      "review_date",
+      "source_page",
+      "official_competency_text",
+      "official_limitations_text_or_explicit_none",
+      "scope_coverage",
+      "discrepancies",
+      "decision",
+      "evidence_reference",
+      "signoff"
+    ],
+    "allowed_decisions": [
+      "APPROVE",
+      "REVISE",
+      "REJECT"
+    ],
+    "signoff_authorized": false
+  },
+  "prerequisite_decision_protocol": {
+    "review_unit": "one directed edge",
+    "allowed_decisions": [
+      "KEEP_AS_OPTIONAL_CONCEPTUAL_BRIDGE",
+      "KEEP_AS_OPTIONAL_SUPPORT",
+      "REMOVE_GLOBAL_EDGE",
+      "REVISE_RELATION"
+    ],
+    "required_fields": [
+      "reviewer_identity",
+      "review_date",
+      "decision",
+      "mathematical_justification",
+      "learning_objective_specificity",
+      "universal_necessity",
+      "signoff"
+    ],
+    "mandatory_requires_separate_explicit_approval": true
+  },
+  "operational_edge_proposals": [
+    {
+      "edge_id": "E01",
+      "from": "sd-s01",
+      "to": "sd-s03",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E02",
+      "from": "sd-s02",
+      "to": "sd-s03",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E03",
+      "from": "sd-s01",
+      "to": "sd-s04",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E04",
+      "from": "sd-s01",
+      "to": "smp-s01",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E05",
+      "from": "smp-s01",
+      "to": "smp-s02",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E06",
+      "from": "smp-s01",
+      "to": "smp-s03",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E07",
+      "from": "smp-s02",
+      "to": "smp-s04",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E08",
+      "from": "smp-s03",
+      "to": "smp-s04",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E09",
+      "from": "smp-s01",
+      "to": "smp-s05",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E10",
+      "from": "smp-s03",
+      "to": "smp-s05",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E11",
+      "from": "sd-s02",
+      "to": "smp-s06",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E12",
+      "from": "smp-s01",
+      "to": "smp-s06",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E13",
+      "from": "smp-s06",
+      "to": "smp-s07",
+      "classification": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "proposed_behavior": "EXCLUDE_FROM_GLOBAL_PREREQUISITE_GATE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "specific_review_note": "Check individual transformation objectives rather than requiring the entire geometry subelement.",
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E14",
+      "from": "smp-s06",
+      "to": "smp-s08",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E15",
+      "from": "smp-s01",
+      "to": "smp-s08",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E16",
+      "from": "sd-s04",
+      "to": "smp-s09",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E17",
+      "from": "smp-s01",
+      "to": "smp-s09",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E18",
+      "from": "smp-s01",
+      "to": "smp-s10",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E19",
+      "from": "smp-s01",
+      "to": "sma_wajib-s01",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E20",
+      "from": "smp-s02",
+      "to": "sma_wajib-s02",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E21",
+      "from": "smp-s03",
+      "to": "sma_wajib-s02",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E22",
+      "from": "smp-s04",
+      "to": "sma_wajib-s03",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E23",
+      "from": "sma_wajib-s02",
+      "to": "sma_wajib-s03",
+      "classification": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "proposed_behavior": "EXCLUDE_FROM_GLOBAL_PREREQUISITE_GATE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "specific_review_note": "Use diagnostic checks for equations only where the specific function objective requires them.",
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E24",
+      "from": "smp-s05",
+      "to": "sma_wajib-s04",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E25",
+      "from": "smp-s06",
+      "to": "sma_wajib-s05",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E26",
+      "from": "smp-s07",
+      "to": "sma_wajib-s06",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E27",
+      "from": "smp-s08",
+      "to": "sma_wajib-s07",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E28",
+      "from": "smp-s06",
+      "to": "sma_wajib-s08",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E29",
+      "from": "smp-s09",
+      "to": "sma_wajib-s09",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E30",
+      "from": "smp-s10",
+      "to": "sma_wajib-s10",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E31",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s01",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E32",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s02",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E33",
+      "from": "sma_wajib-s03",
+      "to": "sma_lanjut-s03",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E34",
+      "from": "sma_lanjut-s02",
+      "to": "sma_lanjut-s03",
+      "classification": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "proposed_behavior": "EXCLUDE_FROM_GLOBAL_PREREQUISITE_GATE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "specific_review_note": "Assess polynomial concepts for polynomial/rational functions only, not all function families.",
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E35",
+      "from": "smp-s06",
+      "to": "sma_lanjut-s04",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E36",
+      "from": "sma_wajib-s01",
+      "to": "sma_lanjut-s04",
+      "classification": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "proposed_behavior": "EXCLUDE_FROM_GLOBAL_PREREQUISITE_GATE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "specific_review_note": "Target scalar operations and coordinate representations instead of all real-number competencies.",
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E37",
+      "from": "sma_wajib-s05",
+      "to": "sma_lanjut-s05",
+      "classification": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "proposed_behavior": "EXCLUDE_FROM_GLOBAL_PREREQUISITE_GATE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "specific_review_note": "Target circle-specific plane geometry and coordinate relationships rather than all geometric objects.",
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E38",
+      "from": "sma_wajib-s06",
+      "to": "sma_lanjut-s06",
+      "classification": "RECOMMENDED_SUPPORT",
+      "proposed_behavior": "SUGGEST_AS_OPTIONAL_REVIEW",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    },
+    {
+      "edge_id": "E39",
+      "from": "sma_lanjut-s03",
+      "to": "sma_lanjut-s07",
+      "classification": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "proposed_behavior": "SUGGEST_AS_CONCEPTUAL_BRIDGE",
+      "access_blocking": false,
+      "universal_mandatory": false,
+      "diagnostic_policy": "OPTIONAL_UNIT_LEVEL_DIAGNOSTIC",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "specific_review_note": null,
+      "independent_reviewer_decision": null,
+      "independent_signoff": null
+    }
+  ],
+  "normative_review_queue": [
+    {
+      "id": "sd-s01",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sd-s02",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sd-s03",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        15
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sd-s04",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s01",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s02",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s03",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s04",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s05",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s06",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s07",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s08",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s09",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "smp-s10",
+      "source_regulation": "Perkaban 47/2025",
+      "printed_pages": [
+        25,
+        25
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s01",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s02",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s03",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s04",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s05",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s06",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s07",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s08",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s09",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_wajib-s10",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        18,
+        18
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s01",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        26,
+        26
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s04",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s06",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "source_regulation": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "review_status": "PENDING_INDEPENDENT_VERBATIM_REVIEW",
+      "reviewer": null,
+      "decision": null,
+      "signoff": null
+    }
+  ],
+  "gate": {
+    "normative_rows": 31,
+    "edges": 39,
+    "independent_normative_approvals": 0,
+    "independent_edge_approvals": 0,
+    "access_blocking_edges": 0,
+    "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "implementation_boundary": "This file proposes operational handling only; no production learning navigation, matrix, or main branch was changed."
+}

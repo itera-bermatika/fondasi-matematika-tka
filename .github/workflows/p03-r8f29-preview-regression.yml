@@ -1,0 +1,23 @@
+name: P03 R8F29 preview regression
+on:
+  push:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f29_preview_regression.py'
+      - '.github/workflows/p03-r8f29-preview-regression.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f29_preview_regression.py'
+      - '.github/workflows/p03-r8f29-preview-regression.yml'
+  workflow_dispatch:
+jobs:
+  static-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check preview and baseline contracts
+        run: python -m unittest discover -s tests/p03 -p 'test_r8f29_preview_regression.py' -v

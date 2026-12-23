@@ -1,0 +1,3 @@
+record_type,record_id,unit,reviewer_name,reviewer_expertise,independence_confirmed,invitation_date,acceptance_date,due_date,baseline_commit,review_form_received_date,concept_score_0_2,alignment_score_0_2,total_score_0_12,finding_priority,finding_description,evidence_reference,owner,fix_commit,recheck_status,reviewer_decision,signoff_date,workflow_status
+ASSIGNMENT,AR-SD-01,SD Pecahan Senilai,,,,,,,6f590715afd9a3102329dc96fdc2998a8bb83705,,,,,,,,,,,,,NOT_ASSIGNED
+ASSIGNMENT,AR-SMP-01,SMP Persamaan Linear Satu Variabel,,,,,,,6f590715afd9a3102329dc96fdc2998a8bb83705,,,,,,,,,,,,,NOT_ASSIGNED

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P03-C04 — Laboratorium Fungsi Kuadrat SMA (Draf Internal)</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172638;background:#f6f8fb;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}.skip{position:absolute;top:-100px;left:1rem;background:white;padding:.5rem;z-index:5}.skip:focus{top:0}
+main{max-width:1080px;margin:auto;padding:1.25rem}h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}.panel{background:white;border:1px solid #d7dfe8;border-radius:12px;padding:1rem;margin:1rem 0}
+fieldset{border:1px solid #c6d2de;border-radius:8px;display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));padding:1rem}legend{font-weight:700}
+.control label{display:block;font-weight:650}.control input[type=range]{width:100%;accent-color:#155e9c}.control output{font-variant-numeric:tabular-nums}button,select{font:inherit;padding:.45rem .7rem;border-radius:6px;border:1px solid #60758a;background:white;color:inherit;max-width:100%;min-width:0}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex='-1']:focus-visible{outline:3px solid #f29e38;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:1rem}@media(max-width:760px){.layout{grid-template-columns:1fr}}
+svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radius:8px}#curve{fill:none;stroke:#1764a5;stroke-width:2.8;stroke-linejoin:round}#axisX,#axisY{stroke:#273a4c;stroke-width:1.3}#symmetry{stroke:#9a4b13;stroke-width:1.8;stroke-dasharray:5 4}.gridline{stroke:#e3e9ef;stroke-width:1}.tick{fill:#526477;font-size:10px}.point{fill:#c23e36;stroke:white;stroke-width:1.2}.note{color:#4b5b6c;font-size:.95rem}.warn{border-left:4px solid #a56b11;padding:.5rem .75rem;background:#fff9e9}.equation{font-weight:750;font-size:1.15rem;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c6d2de;padding:.4rem;text-align:center}th{background:#edf3f8}#learningStages{padding-left:1.5rem}#learningStages li{margin:.55rem 0;overflow-wrap:anywhere}#learningStages button{margin:.2rem 0;white-space:normal;text-align:left}#announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}.meta{font-size:.9rem;color:#526477}
+.guide-card{min-width:0;overflow-wrap:anywhere;border:1px solid #c6d2de;border-radius:8px;padding:1rem;background:#f9fbfe}.guide-card h3{margin:.1rem 0 .5rem}.guide-card textarea{display:block;width:100%;min-height:5rem;padding:.65rem;font:inherit;border:1px solid #60758a;border-radius:6px;resize:vertical}.guide-card .row{margin-top:.7rem}.guide-card .row button{white-space:normal;overflow-wrap:anywhere}.guide-card select{width:100%}@media(max-width:430px){main{padding:.65rem}.panel{padding:.7rem}.guide-card{padding:.7rem}fieldset{grid-template-columns:minmax(0,1fr);padding:.65rem}.row{gap:.4rem}.guide-card .row button{flex:1 1 100%}}.guide-step{font-weight:700;color:#315b7d}.hint{border-left:3px solid #1764a5;padding:.6rem .8rem;margin-top:.6rem;background:#edf5fb}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langsung ke materi</a>
+<main id="utama">
+<header><p class="meta">Fondasi Matematika TKA · SMA Matematika Wajib · Prototipe internal P03-C07 (berbasis C04)</p>
+<h1>Laboratorium interaktif fungsi kuadrat</h1>
+<p>Eksplorasi hubungan koefisien, grafik, tabel nilai, sumbu simetri, dan titik puncak. Ini <strong>bukan</strong> simulasi ujian atau materi yang telah disahkan untuk pilot.</p></header>
+<nav class="panel" aria-labelledby="alurTitle" id="alur"><h2 id="alurTitle">Alur pembelajaran terpadu</h2>
+<p>Pilih tahap untuk berpindah bagian. Urutan ini merupakan panduan belajar, bukan syarat kelulusan. Semua pekerjaan tetap dapat diperbaiki.</p>
+<ol id="learningStages">
+<li>Eksplorasi grafik dan tabel — <button type="button" id="flowExplore">Ke eksplorasi</button></li>
+<li>Susun dugaan dan minta bantuan bertahap — <button type="button" id="flowGuide">Ke eksplorasi terbimbing</button></li>
+<li>Catat dugaan, bukti, dan revisi — <button type="button" id="flowFormative">Ke evaluasi formatif</button></li>
+<li>Refleksikan empat indikator — <button type="button" id="flowReflect">Ke rubrik refleksi</button></li>
+</ol>
+<p id="learningProgress" class="note" aria-live="off">Catatan pembelajaran belum dimulai. Tidak ada skor atau keputusan kelulusan.</p><p class="note">Ringkasan diperbarui saat menulis. Jumlah bagian evaluasi formatif dan refleksi merujuk pada <strong>tugas yang sedang dipilih</strong>. Untuk membaca ulang ringkasan, arahkan fokus ke teks ini.</p>
+</nav>
+<section class="panel" aria-labelledby="pengaturan"><h2 id="pengaturan">1. Ubah koefisien</h2>
+<fieldset><legend>Fungsi y = ax² + bx + c</legend>
+<div class="control"><label for="a">Koefisien a: <output id="oa" for="a">1</output></label><input id="a" type="range" min="-3" max="3" step="0.5" value="1" aria-describedby="aHelp"><span class="meta" id="aHelp">a tidak boleh 0 agar tetap fungsi kuadrat. Saat mencapai nol, slider kembali ke nilai bukan nol sebelumnya.</span></div>
+<div class="control"><label for="b">Koefisien b: <output id="ob" for="b">-4</output></label><input id="b" type="range" min="-6" max="6" step="0.5" value="-4"></div>
+<div class="control"><label for="c">Koefisien c: <output id="oc" for="c">3</output></label><input id="c" type="range" min="-6" max="6" step="0.5" value="3"></div>
+</fieldset>
+<div class="row" style="margin-top:.8rem"><button id="reset" type="button">Kembalikan contoh awal</button><label for="domain">Domain yang ditampilkan</label><select id="domain"><option value="real">Bilangan real (kurva)</option><option value="sample">Himpunan {0, 1, 2, 3, 4} (lima titik)</option></select></div>
+<p id="formula" class="equation" aria-live="off">f(x) = x² − 4x + 3</p>
+<p class="warn" id="clip">Jendela grafik dibatasi x dari −6 sampai 6 dan y dari −12 sampai 12. Bagian grafik di luar jendela tidak terlihat; ini bukan batas domain atau range.</p>
+</section>
+<div class="layout">
+<section class="panel" aria-labelledby="grafik"><h2 id="grafik">2. Grafik dan sumbu</h2>
+<svg id="plot" viewBox="0 0 600 450" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Grafik fungsi kuadrat</title><desc id="svgdesc">Grafik berubah saat koefisien diubah. Deskripsi numerik lengkap tersedia di panel sebelah dan tabel nilai.</desc>
+<defs><clipPath id="viewport"><rect x="46" y="18" width="528" height="396"/></clipPath></defs>
+<g id="grid"></g><g clip-path="url(#viewport)"><path id="axisX"></path><path id="axisY"></path><path id="symmetry"></path><path id="curve"></path><g id="samples"></g><circle id="vertexDot" class="point" r="5"/></g>
+<text x="580" y="237" text-anchor="end" class="tick">x</text><text x="54" y="14" class="tick">y</text>
+</svg>
+<p class="note">Garis putus-putus: sumbu simetri parabola pada domain real. Titik merah: titik puncak jika berada dalam jendela dan domain real. Pada domain diskret, hanya lima titik yang merupakan grafik; puncak parabola perpanjangan tidak harus termasuk domain.</p></section>
+<section class="panel" aria-labelledby="analisis"><h2 id="analisis">3. Baca hasilnya</h2>
+<dl><dt><strong>Sumbu simetri</strong></dt><dd id="symText"></dd><dt><strong>Titik puncak</strong></dt><dd id="vertexText"></dd><dt><strong>Arah buka</strong></dt><dd id="openingText"></dd><dt><strong>Domain</strong></dt><dd id="domainText"></dd><dt><strong>Kodomain yang dideklarasikan</strong></dt><dd id="codomainText"></dd><dt><strong>Range</strong></dt><dd id="rangeText"></dd></dl>
+<p class="note">Kodomain sengaja dinyatakan ℝ untuk kedua pilihan. Range bergantung pada domain dan koefisien.</p></section>
+</div>
+<section class="panel" aria-labelledby="tabel"><h2 id="tabel">4. Tabel nilai</h2><p>Nilai pada x = 0, 1, 2, 3, 4. Untuk domain real, ini hanya <em>sampel</em>, bukan seluruh grafik.</p>
+<table><caption id="tableCaption">Nilai fungsi untuk lima masukan</caption><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody id="values"></tbody></table></section>
+<section class="panel" aria-labelledby="refleksi"><h2 id="refleksi">5. Eksplorasi terbimbing</h2>
+<p>Amati grafik dan tabel terlebih dahulu. Tuliskan dugaan serta alasanmu sebelum meminta petunjuk. Umpan balik berbasis kata kunci hanya memberi arah revisi, tidak menilai benar/salah dan tidak memuat jawaban akhir.</p>
+<div class="guide-card">
+<p id="guideProgress" class="guide-step">Langkah 1 dari 3</p>
+<h3 id="guideTitle" tabindex="-1">Pengaruh koefisien a</h3>
+<p id="guidePrompt">Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.</p>
+<label for="guideAnswer"><strong>Catatan penalaran (tersimpan hanya selama halaman terbuka)</strong></label>
+<textarea id="guideAnswer" rows="4" placeholder="Tuliskan dugaan, alasan, atau pertanyaanmu..."></textarea>
+<div class="row"><button id="guideCheck" type="button" aria-controls="guideFeedback">Periksa penalaran</button><button id="guideHint" type="button" aria-controls="guideHintText" aria-expanded="false">Tampilkan petunjuk</button><button id="guidePrev" type="button" disabled>Langkah sebelumnya</button><button id="guideNext" type="button">Langkah berikutnya</button></div>
+<p id="guideDiagnosis" class="note" role="status" aria-live="polite" hidden></p><p id="guideFeedback" class="hint" role="status" aria-live="polite" hidden></p><p id="guideHintText" class="hint" hidden></p>
+<p id="guideStatus" class="note" role="status" aria-live="polite"></p>
+</div>
+<p class="note">Catatan tiap langkah dipertahankan saat berpindah langkah, tetapi akan hilang saat halaman ditutup atau dimuat ulang. Tidak ada penyimpanan ke server maupun perangkat.</p>
+</section>
+<section class="panel" aria-labelledby="formatif"><h2 id="formatif">6. Evaluasi formatif: dugaan, bukti, revisi</h2>
+<p>Gunakan grafik dan tabel untuk menguji satu pernyataan matematis. Sistem hanya memeriksa kelengkapan proses; <strong>tidak menilai kebenaran</strong> atau memberi skor.</p>
+<div class="guide-card">
+<label for="formativeTask"><strong>Pilih pertanyaan penyelidikan</strong></label>
+<select id="formativeTask"><option value="0">Tanda a dan jenis ekstrem</option><option value="1">Koefisien b dan sumbu simetri</option><option value="2">Domain diskret, kodomain, dan range</option></select>
+<p id="formativePrompt"></p>
+<label for="formativeClaim"><strong>1. Dugaan atau kesimpulan awal</strong></label>
+<textarea id="formativeClaim" rows="3" placeholder="Tuliskan dugaan yang dapat diuji."></textarea>
+<label for="formativeEvidence"><strong>2. Bukti dari dua keadaan, tabel, atau perhitungan</strong></label>
+<textarea id="formativeEvidence" rows="3" placeholder="Sebutkan nilai parameter dan hasil yang dapat diperiksa."></textarea>
+<label for="formativeRevision"><strong>3. Revisi kesimpulan setelah memeriksa bukti</strong></label>
+<textarea id="formativeRevision" rows="3" placeholder="Apakah dugaan awal dipertahankan atau diperbaiki? Mengapa?"></textarea>
+<fieldset id="formativeRubric"><legend>Rubrik refleksi diri (bukan nilai)</legend>
+<label><input type="checkbox" id="rubricClaim"> Dugaan saya menyatakan hubungan matematis yang dapat diuji.</label>
+<label><input type="checkbox" id="rubricEvidence"> Bukti saya relevan dan memuat contoh atau perhitungan yang dapat diperiksa.</label>
+<label><input type="checkbox" id="rubricLogic"> Saya menjelaskan hubungan antara bukti dan kesimpulan.</label>
+<label><input type="checkbox" id="rubricRevision"> Saya menjelaskan alasan mempertahankan atau memperbaiki dugaan.</label>
+</fieldset>
+<p class="note">Centang hanya sebagai refleksi diri; sistem tidak memverifikasi apakah pernyataanmu benar. Tidak ada nilai atau status lulus.</p>
+<div class="row"><button type="button" id="formativeCheck">Periksa kelengkapan proses</button><button type="button" id="formativeClear">Kosongkan jawaban tugas ini</button></div>
+<p id="formativeFeedback" class="hint" role="status" aria-live="polite" hidden></p>
+<p id="formativeStatus" class="note">Belum ada pemeriksaan. Semua catatan hanya tersimpan selama halaman terbuka.</p>
+</div>
+</section>
+<p class="meta">Status: DRAFT · UNREVIEWED · NOT_FOR_STUDENT_PILOT · DO_NOT_FREEZE / NO_GO. Berkas mandiri, tanpa pustaka eksternal, pelacakan, atau koneksi server.</p>
+<div id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+</main>
+<p id="moduleWarning" role="alert" hidden>Modul pembelajaran bersama tidak ditemukan. Pastikan berkas HTML dan folder assets/c28-shared-learning.js disimpan bersama, kemudian muat ulang halaman. Aktivitas belum dapat digunakan.</p>
+<script src="assets/c28-shared-learning.js"></script>
+<script>
+(()=>{'use strict';
+if(!window.FondasiLearning){document.getElementById('moduleWarning').hidden=false;document.querySelector('main')?.setAttribute('aria-disabled','true');return;}
+const learningConfig=FondasiLearning.configure({id:'SMA-FK-QUADRATIC-01',topic:'fungsi-kuadrat',stages:['explore','guided','formative','reflection']});
+document.documentElement.dataset.learningConfig=learningConfig.id;
+const $=id=>document.getElementById(id), ns='http://www.w3.org/2000/svg', xs=[0,1,2,3,4], bounds={xmin:-6,xmax:6,ymin:-12,ymax:12}, W=528,H=396,L=46,T=18;
+const n=v=>Math.abs(v)<1e-9?0:Number(v.toFixed(4)),fmt=v=>String(n(v)).replace('-', '−'),xy=(x,y)=>[L+(x-bounds.xmin)/12*W,T+(bounds.ymax-y)/24*H];
+const val=(a,b,c,x)=>a*x*x+b*x+c;
+const node=(tag,attrs,parent)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));parent.appendChild(e);return e};
+function render(){
+let a=Number($('a').value),b=Number($('b').value),c=Number($('c').value),mode=$('domain').value;
+if(a===0){a=Number($('a').dataset.lastNonzero||1);$('a').value=String(a)}else $('a').dataset.lastNonzero=String(a);
+for(const [id,v] of [['oa',a],['ob',b],['oc',c]])$(id).textContent=fmt(v);
+const vX=-b/(2*a),vY=val(a,b,c,vX),up=a>0;
+$('formula').textContent='f(x) = '+fmt(a)+'x² '+(b<0?'− ':'+ ')+fmt(Math.abs(b))+'x '+(c<0?'− ':'+ ')+fmt(Math.abs(c));
+$('symText').textContent='x = '+fmt(vX)+(mode==='sample'?' (sumbu parabola perpanjangan pada ℝ)':'');$('vertexText').textContent='('+fmt(vX)+', '+fmt(vY)+')'+(mode==='sample'?' (puncak parabola perpanjangan pada ℝ; mungkin bukan titik domain)':'');
+const discreteValues=xs.map(x=>val(a,b,c,x));
+$('openingText').textContent=mode==='real'?(up?'Ke atas; titik puncak adalah minimum.':'Ke bawah; titik puncak adalah maksimum.'):'Bentuk parabola perpanjangan '+(up?'membuka ke atas.':'membuka ke bawah.')+' Pada domain diskret, nilai minimum = '+fmt(Math.min(...discreteValues))+' dan maksimum = '+fmt(Math.max(...discreteValues))+'.';
+$('domainText').textContent=mode==='real'?'ℝ':'{0, 1, 2, 3, 4}';
+$('codomainText').textContent='ℝ';
+const outputs=xs.map(x=>n(val(a,b,c,x)));
+const unique=[...new Set(outputs)].sort((x,y)=>x-y);
+$('rangeText').textContent=mode==='real'?(up?'['+fmt(vY)+', ∞)':'(−∞, '+fmt(vY)+']'):'{'+unique.map(fmt).join(', ')+'}';
+$('values').replaceChildren(...xs.map((x,i)=>{const tr=document.createElement('tr');for(const v of [x,outputs[i]]){const td=document.createElement('td');td.textContent=fmt(v);tr.appendChild(td)}return tr}));
+const grid=$('grid');grid.replaceChildren();for(let x=-6;x<=6;x+=2){let p=xy(x,0);node('line',{x1:p[0],x2:p[0],y1:T,y2:T+H,class:'gridline'},grid);let t=node('text',{x:p[0],y:T+H+15,'text-anchor':'middle',class:'tick'},grid);t.textContent=fmt(x)}
+for(let y=-12;y<=12;y+=4){let p=xy(0,y);node('line',{x1:L,x2:L+W,y1:p[1],y2:p[1],class:'gridline'},grid);let t=node('text',{x:L-7,y:p[1]+3,'text-anchor':'end',class:'tick'},grid);t.textContent=fmt(y)}
+const p0=xy(0,0);$('axisX').setAttribute('d','M '+L+' '+p0[1]+' H '+(L+W));$('axisY').setAttribute('d','M '+p0[0]+' '+T+' V '+(T+H));
+$('symmetry').setAttribute('d',vX>=-6&&vX<=6?'M '+xy(vX,0)[0]+' '+T+' V '+(T+H):'');
+$('curve').setAttribute('d',mode==='real'?Array.from({length:481},(_,i)=>{const x=-6+i/40,p=xy(x,val(a,b,c,x));return(i?'L':'M')+p[0].toFixed(2)+' '+p[1].toFixed(2)}).join(' '):'');
+const samples=$('samples');samples.replaceChildren();if(mode==='sample')xs.forEach(x=>{const p=xy(x,val(a,b,c,x));node('circle',{cx:p[0],cy:p[1],r:5,class:'point'},samples)});
+const vertexVisible=mode==='real'&&vX>=-6&&vX<=6&&vY>=-12&&vY<=12;
+$('vertexDot').setAttribute('visibility',vertexVisible?'visible':'hidden');if(vertexVisible){const p=xy(vX,vY);$('vertexDot').setAttribute('cx',p[0]);$('vertexDot').setAttribute('cy',p[1])}
+$('svgdesc').textContent='Fungsi '+$('formula').textContent+'. Domain '+$('domainText').textContent+'. Sumbu simetri x = '+fmt(vX)+'. Puncak ('+fmt(vX)+', '+fmt(vY)+'). '+(mode==='real'?'Kurva parabola.':'Grafik hanya lima titik diskret.')+' Tabel nilai tersedia setelah grafik.';
+$('announcer').textContent='Grafik diperbarui. '+$('symText').textContent+', titik puncak '+$('vertexText').textContent+', range '+$('rangeText').textContent+'.';
+}
+const learningUnits={id:'SMA-FK-QUADRATIC-01',level:'SMA',topic:'fungsi-kuadrat',units:[
+{title:'Pengaruh koefisien a',prompt:'Ubah a dari positif ke negatif. Apa yang berubah pada arah buka dan jenis nilai ekstrem? Jelaskan berdasarkan grafik.',hint:'Bandingkan bentuk parabola saat a positif dan negatif. Perhatikan apakah titik puncak menjadi nilai terkecil atau terbesar.'},
+{title:'Sumbu simetri dan koefisien b',prompt:'Pertahankan a dan c, kemudian ubah b. Apa yang terjadi pada posisi sumbu simetri? Gunakan nilai yang terlihat untuk menjelaskan dugaanmu.',hint:'Amati nilai x pada sumbu simetri untuk dua pilihan b. Cari hubungan antara a, b, dan posisi garis simetri.'},
+{title:'Domain, kodomain, dan range',prompt:'Bandingkan domain real dengan lima masukan diskret. Apakah bentuk grafik dan range selalu sama dengan kodomain? Jelaskan menggunakan bukti dari tabel.',hint:'Saat domain hanya lima nilai, berapa banyak titik pada grafik? Bandingkan himpunan output yang muncul dengan kodomain ℝ yang dideklarasikan.'}
+ ]};
+const guideSteps=learningUnits.units;
+document.documentElement.dataset.learningUnit=learningUnits.id;
+document.documentElement.dataset.learningLevel=learningUnits.level;
+document.documentElement.dataset.learningTopic=learningUnits.topic;
+document.documentElement.dataset.learningSteps=String(guideSteps.length);
+let guideIndex=0;const guideNotes=learningUnits.units.map(()=> '');
+const guideFeedbackNotes=learningUnits.units.map(()=> '');
+const guideDiagnosisNotes=learningUnits.units.map(()=> '');
+const guideAttempts=learningUnits.units.map(()=>0);
+function guideRender(){
+const step=guideSteps[guideIndex];$('guideProgress').textContent='Langkah '+(guideIndex+1)+' dari '+guideSteps.length;
+$('guideTitle').textContent=step.title;$('guidePrompt').textContent=step.prompt;
+$('guideAnswer').value=guideNotes[guideIndex];$('guideHintText').textContent=step.hint;
+$('guideFeedback').textContent=guideFeedbackNotes[guideIndex];$('guideFeedback').hidden=!guideFeedbackNotes[guideIndex];
+$('guideDiagnosis').textContent=guideDiagnosisNotes[guideIndex];$('guideDiagnosis').hidden=!guideDiagnosisNotes[guideIndex];
+$('guideHintText').hidden=true;$('guideHint').setAttribute('aria-expanded','false');$('guideHint').textContent='Tampilkan petunjuk';
+$('guidePrev').disabled=guideIndex===0;$('guideNext').disabled=guideIndex===guideSteps.length-1;
+$('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Umpan balik tidak menentukan benar atau salah.';
+}
+function guidedFeedback(step,text){
+const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID').replace(/\s+/g,' ');
+if(!raw)return 'Tuliskan dulu pengamatan dan alasanmu. Bandingkan paling sedikit dua keadaan pada grafik atau tabel.';
+if(raw.length<18)return 'Penjelasanmu masih singkat. Tambahkan bukti dari grafik, tabel, atau nilai parameter; sistem belum dapat memeriksa kebenarannya.';
+// Pemeriksaan konservatif: hanya frasa eksplisit; bukan penilai benar/salah atau NLP semantik.
+const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
+const uncertainty=/(?:tidak yakin|belum yakin|ragu|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
+const incorrectA=/(?:a\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
+const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\s+diskret[^.!?;]{0,45}(?:kurva\s+kontinu|semua\s+bilangan\s+real))/.test(lower);
+if(negated||uncertainty)return 'Ada penyangkalan atau keraguan dalam tulisanmu. Sistem tidak dapat menentukan maksudnya dengan pasti. Tulis ulang dugaan dalam kalimat positif, lalu bandingkan dengan bukti grafik atau tabel.';
+if(step===0){
+if(incorrectA)return 'Periksa kembali hubungan tanda a, arah buka, dan jenis ekstrem pada domain real. Coba dua nilai a yang berbeda tanda dan bandingkan titik puncaknya; sistem tidak memutuskan benar/salah.';
+if(/\b(?:atas|bawah)\b/.test(lower)&&/\b(?:minimum|maksimum|minimal|maksimal|terkecil|terbesar)\b/.test(lower))
+return 'Kamu menyebut arah buka dan ekstrem. Uji kesesuaian hubungan itu untuk a positif dan negatif menggunakan grafik; ini bukan verifikasi jawaban.';
+if(/\b(?:atas|bawah)\b/.test(lower))return 'Kamu membahas arah buka. Bandingkan juga jenis ekstrem pada domain real.';
+return 'Bandingkan dua tanda a, lalu nyatakan arah buka dan apakah puncak menjadi minimum atau maksimum pada domain real.';
+}
+if(step===1){
+if(/\b(?:simetri|sumbu)\b/.test(lower)&&/(?:\bb\b|koefisien|geser|berubah|pindah)/.test(lower))
+return 'Kamu membahas sumbu simetri dan perubahan parameter. Uji dengan dua nilai b dan periksa x = −b/(2a); ini bukan verifikasi jawaban.';
+return 'Tuliskan dua nilai b yang dicoba, lalu bandingkan posisi x pada sumbu simetri ketika a dan c tetap.';
+}
+if(incorrectRange)return 'Periksa kembali apakah kodomain dan range harus sama. Bandingkan himpunan keluaran yang benar-benar diperoleh dengan kodomain yang dideklarasikan; sistem tidak memutuskan benar/salah.';
+if(/\b(?:domain|diskret|real|titik)\b/.test(lower)&&/\b(?:range|kodomain|keluaran|hasil)\b/.test(lower))
+return 'Kamu membahas domain dan keluaran. Periksa apakah range hanya berisi keluaran yang muncul dan apakah seluruh kodomain harus terpakai; ini bukan verifikasi jawaban.';
+return 'Bandingkan banyak titik pada domain diskret dengan kurva domain real, lalu bedakan kodomain yang dideklarasikan dari range yang dihasilkan.';
+}
+function diagnoseReasoning(step,text){
+const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID').replace(/\s+/g,' ');
+if(!raw||raw.length<18)return {kind:'INCOMPLETE',label:'Penjelasan belum cukup untuk dianalisis'};
+const uncertain=/(?:tidak yakin|belum yakin|ragu|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
+const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
+if(uncertain||negated)return {kind:'CLARIFICATION',label:'Perlu klarifikasi maksud pernyataan'};
+const incorrectA=/(?:a\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
+const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\s+diskret[^.!?;]{0,45}(?:kurva\s+kontinu|semua\s+bilangan\s+real))/.test(lower);
+if((step===0&&incorrectA)||(step===2&&incorrectRange))return {kind:'POSSIBLE_MISCONCEPTION',label:'Ada indikasi miskonsepsi yang perlu diuji'};
+return {kind:'UNVERIFIED',label:'Penalaran perlu dibuktikan, belum dinilai benar/salah'};
+}
+function remedialPrompt(step,kind,level){
+const base={
+INCOMPLETE:['Mulai dengan menuliskan parameter yang kamu ubah dan satu hal yang kamu amati.','Buat dua baris pengamatan: keadaan awal, keadaan setelah parameter diubah; sebutkan apa yang tetap.'],
+CLARIFICATION:['Pilih satu dugaan yang ingin kamu uji dan tulis sebagai kalimat yang tidak ambigu.','Pisahkan kalimat menjadi dugaan, contoh penguji, dan bukti yang kamu temukan.'],
+POSSIBLE_MISCONCEPTION:[
+'Jangan langsung menyimpulkan. Bandingkan dugaanmu dengan satu contoh yang dapat menyangkalnya.',
+step===0?'Gunakan a=1 dan a=−1, b=c=0. Catat arah buka serta jenis ekstrem masing-masing tanpa menebak dari istilah.':
+'Gunakan domain {0,1,2} dan kodomain ℝ pada f(x)=x². Daftarkan keluaran yang muncul; apakah semua bilangan real muncul?'
+],
+UNVERIFIED:['Tambahkan bukti numerik atau grafik yang mendukung dugaanmu.','Uji satu contoh kedua yang berbeda dan jelaskan apakah dugaanmu masih berlaku.']
+};
+const options=base[kind]||base.UNVERIFIED;
+if(kind==='UNVERIFIED'&&step===1&&level>=2)return 'Pertahankan a=1 dan c=0; bandingkan b=0 dan b=2. Hitung −b/(2a), lalu cocokkan dengan garis simetri.';
+return options[level>=2?1:0];
+}
+$('guideCheck').addEventListener('click',()=>{
+const step=guideIndex,raw=guideNotes[step],diagnosis=diagnoseReasoning(step,raw);
+guideAttempts[step]+=1;
+let feedback=guidedFeedback(step,raw);
+feedback+=' '+remedialPrompt(step,diagnosis.kind,guideAttempts[step]);
+guideFeedbackNotes[step]=feedback;
+guideDiagnosisNotes[step]='Diagnosis sementara: '+diagnosis.label+'. Tahap bantuan '+(guideAttempts[step]>=2?'2':'1')+'; bukan nilai atau keputusan kebenaran.';
+$('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;
+$('guideDiagnosis').textContent=guideDiagnosisNotes[step];$('guideDiagnosis').hidden=false;
+});
+$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;learningProgress();guideFeedbackNotes[guideIndex]='';guideDiagnosisNotes[guideIndex]='';guideAttempts[guideIndex]=0;$('guideFeedback').textContent='';$('guideFeedback').hidden=true;$('guideDiagnosis').textContent='';$('guideDiagnosis').hidden=true});
+$('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
+for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
+guideRender();
+function learningProgress(){
+const guided=guideNotes.filter(v=>v.trim()).length;
+const item=formativeNotes[formativeIndex];
+const sections=[item.claim,item.evidence,item.revision].filter(v=>v.trim()).length;
+const reflection=item.reflection.filter(Boolean).length;
+$('learningProgress').textContent='Catatan sementara: '+guided+' dari 3 langkah eksplorasi terbimbing terisi; tugas formatif '+(formativeIndex+1)+': '+sections+' dari 3 bagian ditulis; '+reflection+' dari 4 indikator refleksi dicentang. Angka ini hanya jumlah isian, bukan skor atau bukti penguasaan.';
+}
+function goToLearning(target){
+const focusTarget=target==='refleksi'?'guideTitle':target==='formativeRubric'?'rubricClaim':target==='formatif'?'formativeTask':'a';
+$(focusTarget).focus({preventScroll:true});
+$(target).scrollIntoView({block:'start',behavior:'auto'});
+}
+[['flowExplore','pengaturan'],['flowGuide','refleksi'],['flowFormative','formatif'],['flowReflect','formativeRubric']].forEach(([id,target])=>$(id).addEventListener('click',()=>goToLearning(target)));
+const formativePrompts=[
+'Bandingkan a positif dan negatif dengan b,c tetap. Apakah jenis ekstrem berubah? Sertakan contoh dari grafik.',
+'Pertahankan a dan c; bandingkan dua nilai b. Apa yang dapat disimpulkan tentang posisi sumbu simetri?',
+'Gunakan domain {0,1,2,3,4} dan kodomain ℝ. Apakah range selalu sama dengan kodomain? Buktikan dengan tabel.'
+];
+if(guideSteps.length!==formativePrompts.length)throw new Error('Learning unit alignment failed');
+document.documentElement.dataset.formativeSteps=String(formativePrompts.length);
+const formativeNotes=Array.from({length:formativePrompts.length},()=>FondasiLearning.empty());
+const rubricIds=['rubricClaim','rubricEvidence','rubricLogic','rubricRevision'];
+let formativeIndex=0;
+const formativeFields=[['formativeClaim','claim'],['formativeEvidence','evidence'],['formativeRevision','revision']];
+function formativeRender(){
+const item=formativeNotes[formativeIndex];
+$('formativePrompt').textContent=formativePrompts[formativeIndex];
+for(const [id,key] of formativeFields)$(id).value=item[key];
+rubricIds.forEach((id,i)=>{$(id).checked=item.reflection[i]});
+learningProgress();
+$('formativeFeedback').textContent=item.feedback;
+$('formativeFeedback').hidden=!item.feedback;
+$('formativeStatus').textContent='Tugas '+(formativeIndex+1)+' dari 3. Belum ada penilaian kebenaran atau skor.';
+}
+rubricIds.forEach((id,i)=>$(id).addEventListener('change',()=>{const item=formativeNotes[formativeIndex];item.reflection[i]=$(id).checked;learningProgress();item.feedback='';$('formativeFeedback').textContent='';$('formativeFeedback').hidden=true;}));
+$('formativeTask').addEventListener('change',()=>{formativeIndex=Number($('formativeTask').value);formativeRender();});
+for(const [id,key] of formativeFields)$(id).addEventListener('input',()=>{
+const item=formativeNotes[formativeIndex];item[key]=$(id).value;learningProgress();item.feedback='';
+$('formativeFeedback').hidden=true;$('formativeFeedback').textContent='';
+});
+$('formativeCheck').addEventListener('click',()=>{
+const item=formativeNotes[formativeIndex];
+const inspection=FondasiLearning.inspect([item.claim,item.evidence,item.revision],item.reflection,18);
+const missing=inspection.missing;
+let msg;
+if(missing.length)msg='Lengkapi bagian '+missing.join(', ')+'. Periksa hubungan antara dugaan, bukti, dan revisi sebelum menyimpulkan.';
+else if(inspection.short)
+msg='Ketiga bagian telah terisi, tetapi ada penjelasan yang masih singkat. Tambahkan nilai parameter, hasil pengamatan, dan alasan revisi.';
+else msg='Ketiga tahap proses sudah dituliskan. Bandingkan bukti dengan dugaan dan jelaskan mengapa kesimpulan dipertahankan atau direvisi. Sistem belum memverifikasi kebenaran matematisnya.';
+const unchecked=inspection.unchecked;
+if(unchecked)msg+=' Ada '+unchecked+' indikator refleksi diri yang belum dicentang; gunakan sebagai pengingat untuk meninjau kembali tulisanmu, bukan sebagai skor.';
+else msg+=' Semua indikator refleksi diri dicentang, tetapi ini bukan bukti jawaban benar.';
+item.feedback=msg;$('formativeFeedback').textContent=msg;$('formativeFeedback').hidden=false;
+});
+$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]=FondasiLearning.empty();formativeRender();$('formativeClaim').focus();});
+formativeRender();
+for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
+render();
+})();
+</script>
+</body></html>

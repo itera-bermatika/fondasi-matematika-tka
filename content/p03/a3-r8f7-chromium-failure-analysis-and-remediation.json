@@ -1,0 +1,49 @@
+{
+  "stage": "P03-A3-R8F7",
+  "title": "Chromium CI failure diagnosis and runner compatibility remediation",
+  "original_commit": "c5d846946a22805fd11b63f5f06b3991c179b45c",
+  "failed_runs": [
+    {
+      "event": "push",
+      "id": 51260655178,
+      "job_id": 158341704164,
+      "conclusion": "failure"
+    },
+    {
+      "event": "pull_request",
+      "id": 51260662886,
+      "job_id": 158341728580,
+      "conclusion": "failure"
+    }
+  ],
+  "root_cause": {
+    "step": "Install Playwright Chromium",
+    "observed_log": "Cannot install dependencies for ubuntu26.04-x64 with Playwright 1.58.2! Error: Playwright does not support chromium on ubuntu26.04-x64",
+    "classification": "CI environment compatibility; browser test itself was skipped",
+    "not_a_visual_failure": true
+  },
+  "remediation": {
+    "file": ".github/workflows/p03-a3-r8f6-browser-visual-validation.yml",
+    "change": "Pin runs-on from ubuntu-latest to ubuntu-24.04",
+    "commit": "89e86e96b1fba5d4b2917618031b0b1e40e7d33f"
+  },
+  "rerun": {
+    "run_id": 51260834278,
+    "status_at_check": "queued",
+    "conclusion": null,
+    "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51260834278"
+  },
+  "technical_gates": {
+    "browser_install": "PENDING_RERUN",
+    "visual_assertions": "NOT_EXECUTED_IN_FAILED_RUNS",
+    "screen_reader": "NOT_TESTED",
+    "real_device": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "next": [
+    "Inspect fixed-run job logs and browser screenshot artifacts.",
+    "If browser assertions fail, diagnose actual overflow and repair source.",
+    "Keep assistive technology and learner testing as independent gates."
+  ]
+}

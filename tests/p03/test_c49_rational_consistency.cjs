@@ -1,0 +1,20 @@
+/* Run: node tests/p03/test_c49_rational_consistency.cjs */
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const context={window:{}};vm.runInNewContext(fs.readFileSync(path.resolve(__dirname,'../../content/p03/assets/c49-rational-consistency.js'),'utf8'),context);
+const oracle=context.window.FondasiRationalConsistency;
+const base={a:2,h:1,k:3};
+assert.equal(oracle.valid(base),true);
+assert.equal(oracle.valid({a:0,h:1,k:3}),false);
+assert.equal(oracle.valid({a:2,h:NaN,k:3}),false);
+assert.equal(oracle.describe(base).domainExcluded,1);
+assert.equal(oracle.describe(base).rangeExcluded,3);
+assert.equal(oracle.describe(base).vertical,1);
+assert.equal(oracle.describe(base).horizontal,3);
+assert.equal(oracle.compare(base,{a:-2,h:1,k:3}).isolated,true);
+assert.equal(oracle.compare(base,{a:-2,h:1,k:3}).after.orientation,'negative');
+assert.equal(oracle.compare(base,{a:2,h:-1,k:3}).after.vertical,-1);
+assert.equal(oracle.compare(base,{a:2,h:1,k:-1}).after.horizontal,-1);
+assert.equal(oracle.compare(base,{a:2,h:-1,k:-1}).isolated,false);
+assert.equal(oracle.compare(base,base).unchanged,true);
+assert.equal(oracle.compare(base,{a:0,h:1,k:3}).ok,false);
+console.log('C49: 14 deterministic assertions PASS');

@@ -1,0 +1,49 @@
+{
+  "stage": "P03-A3-R8F6",
+  "title": "Actual browser visual test automation and execution tracking",
+  "implemented": [
+    "scripts/test-p03-a3-r8f6-browser.cjs",
+    ".github/workflows/p03-a3-r8f6-browser-visual-validation.yml"
+  ],
+  "browser": "Headless Chromium via Playwright in GitHub Actions",
+  "test_cases": [
+    "360px mobile",
+    "1280px desktop",
+    "360px at 200% zoom"
+  ],
+  "assertions": [
+    "All four SVG images load",
+    "No document horizontal overflow",
+    "No panel extends outside viewport",
+    "Each image has alt text",
+    "Keyboard Tab reaches a link",
+    "No page runtime errors"
+  ],
+  "artifacts": [
+    "Three full-page screenshots",
+    "JSON result file"
+  ],
+  "workflow_run": {
+    "id": 51260655178,
+    "status_at_check": "queued",
+    "conclusion": null,
+    "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51260655178"
+  },
+  "manual_accessibility": {
+    "screen_reader": "NOT_TESTED",
+    "real_mobile_hardware": "NOT_TESTED",
+    "student_readability": "NOT_TESTED"
+  },
+  "decision": {
+    "browser_gate": "PENDING_EXECUTION",
+    "independent_academic_review": "PENDING",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Inspect GitHub Actions result and screenshots; fix any failed responsive assertions.",
+    "Run real screen-reader testing and learner formative test.",
+    "Keep publication gate closed until independent signoff."
+  ]
+}

@@ -1,0 +1,31 @@
+name: P03 R8F52 academic review package integrity
+on:
+  push:
+    paths:
+      - 'content/p03/a3-r8f38-review-tracking.csv'
+      - 'content/p03/a3-r8f38-independent-reviewer-assignment-pack.md'
+      - 'content/p03/a3-r8f35-independent-academic-review-form.md'
+      - 'content/p03/a3-r8f27-student-pilot-lessons.md'
+      - 'content/p03/a3-r8f27-pedagogical-review-and-release-gates.md'
+      - 'content/p03/a3-r8f28-student-learning-preview.html'
+      - 'tests/p03/test_r8f52_review_package_integrity.py'
+      - '.github/workflows/p03-r8f52-review-package-integrity.yml'
+  pull_request:
+    paths:
+      - 'content/p03/a3-r8f38-review-tracking.csv'
+      - 'content/p03/a3-r8f38-independent-reviewer-assignment-pack.md'
+      - 'content/p03/a3-r8f35-independent-academic-review-form.md'
+      - 'content/p03/a3-r8f27-student-pilot-lessons.md'
+      - 'content/p03/a3-r8f27-pedagogical-review-and-release-gates.md'
+      - 'content/p03/a3-r8f28-student-learning-preview.html'
+      - 'tests/p03/test_r8f52_review_package_integrity.py'
+      - '.github/workflows/p03-r8f52-review-package-integrity.yml'
+jobs:
+  review-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests/p03 -p 'test_r8f52_review_package_integrity.py' -v

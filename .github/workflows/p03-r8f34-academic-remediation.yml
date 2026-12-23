@@ -1,0 +1,22 @@
+name: P03 R8F34 academic remediation regression
+on:
+  push:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f34_post_remediation.py'
+      - '.github/workflows/p03-r8f34-academic-remediation.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/test_r8f34_post_remediation.py'
+      - '.github/workflows/p03-r8f34-academic-remediation.yml'
+  workflow_dispatch:
+jobs:
+  remediation-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests/p03 -p 'test_r8f34_post_remediation.py' -v

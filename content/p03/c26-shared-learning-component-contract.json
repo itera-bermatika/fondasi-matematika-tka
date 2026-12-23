@@ -1,0 +1,32 @@
+{
+  "schema_version": "p03-c26-v1",
+  "component": "reasoning_formative_reflection",
+  "stages": [
+    {"id": "explore", "label": "Eksplorasi grafik dan tabel"},
+    {"id": "guided", "label": "Eksplorasi terbimbing"},
+    {"id": "formative", "label": "Dugaan, bukti, revisi"},
+    {"id": "reflection", "label": "Refleksi diri"}
+  ],
+  "formative_fields": [
+    {"id": "claim", "label": "Dugaan awal"},
+    {"id": "evidence", "label": "Bukti matematis"},
+    {"id": "revision", "label": "Revisi atau pemertahanan kesimpulan"}
+  ],
+  "reflection_criteria": [
+    {"id": "testable_claim", "label": "Dugaan menyatakan hubungan matematis yang dapat diuji."},
+    {"id": "checkable_evidence", "label": "Bukti relevan dan dapat diperiksa."},
+    {"id": "logical_connection", "label": "Hubungan bukti dan kesimpulan dijelaskan."},
+    {"id": "reasoned_revision", "label": "Revisi atau pemertahanan disertai alasan."}
+  ],
+  "policy": {
+    "auto_scoring": false,
+    "auto_correctness": false,
+    "persistent_storage": false,
+    "student_pilot": false,
+    "independent_review": "DEFERRED"
+  },
+  "topic_specific": {
+    "linear": ["slope", "intercept", "real_and_discrete_domains", "constant_function_range"],
+    "quadratic": ["vertex", "axis_of_symmetry", "orientation", "real_and_discrete_domains"]
+  }
+}

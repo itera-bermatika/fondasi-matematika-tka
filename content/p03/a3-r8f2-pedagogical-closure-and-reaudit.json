@@ -1,0 +1,82 @@
+{
+  "stage": "P03-A3-R8F2",
+  "title": "Pedagogical finding closure and repeat internal audit of SD and SMP pilot units",
+  "scope": "Internal editorial and mathematical review, not independent signoff",
+  "files": [
+    "content/p03/a3-r8e3-normalized-sd-pilot.json",
+    "content/p03/a3-r8e3-normalized-smp-pilot.json"
+  ],
+  "finding_disposition": [
+    {
+      "id": "R8F-F01",
+      "status": "CLOSED_PREVIOUSLY",
+      "reason": "PLSV L2 rubric now specifies operation on both sides."
+    },
+    {
+      "id": "R8F-F02",
+      "status": "CLOSED_PREVIOUSLY",
+      "reason": "PLSV remediation matches symbolic flow diagram."
+    },
+    {
+      "id": "R8F-F03",
+      "status": "PARTIAL",
+      "reason": "Specific official topic bullets verified; independent regulatory source review not completed."
+    },
+    {
+      "id": "R8F-F04",
+      "status": "CLOSED_R8F2",
+      "reason": "SMP L1 now contrasts a PLSV with quadratic and two-variable equations, with explicit worked classification and item-level rubric."
+    },
+    {
+      "id": "R8F-F05",
+      "status": "CLOSED_R8F2",
+      "reason": "SD C3 now explicitly describes a text-only set of 20 boxes, 5 marked, rather than implicitly relying on an absent diagram."
+    },
+    {
+      "id": "R8F-F06",
+      "status": "OPEN",
+      "reason": "Independent review, student readability and browser/screen reader tests not yet done."
+    }
+  ],
+  "internal_math_spot_checks": [
+    {
+      "unit": "SD",
+      "checks": [
+        "5/20=1/4=25%",
+        "25% of 20=5",
+        "other prior worked examples and rubric point totals unchanged"
+      ],
+      "result": "PASS_INTERNAL"
+    },
+    {
+      "unit": "SMP",
+      "checks": [
+        "2x+3=11 is PLSV",
+        "x²+3=7 is not linear",
+        "x+y=5 is not one-variable",
+        "L1 rubric remains 2 points",
+        "previous linear equation substitutions unchanged"
+      ],
+      "result": "PASS_INTERNAL"
+    }
+  ],
+  "ci": {
+    "status": "NOT_YET_VERIFIED_FOR_R8F2_HEAD",
+    "last_checked_commit": "6e17a2013338f7179b95084ec5581277ad0612b5",
+    "push_runs_returned": 0,
+    "pr_runs_returned": 0
+  },
+  "quality_gates": {
+    "official_bullet_check": "LIMITED_VERIFIED",
+    "independent_signoff": false,
+    "student_readability": false,
+    "browser_render": false,
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "next": [
+    "Verify CI workflow at current branch head.",
+    "Obtain independent academic signoff on both revised units.",
+    "Conduct browser, assistive technology and student readability tests."
+  ]
+}

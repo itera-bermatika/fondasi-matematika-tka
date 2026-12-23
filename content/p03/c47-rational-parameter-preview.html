@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P03-C47 — Eksplorasi Parameter Rasional (Draf Internal)</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#182d43;background:#f4f7fa}*{box-sizing:border-box}body{margin:0}main{max-width:900px;margin:auto;padding:1rem}section{background:white;border:1px solid #cad5e1;border-radius:12px;padding:1rem;margin:1rem 0}nav ol{display:flex;flex-wrap:wrap;gap:.5rem;padding-left:1.2rem}nav li{padding-right:.5rem}button,textarea{font:inherit}button{padding:.45rem .7rem}#rationalGuidedSteps [role=group]{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}#rationalGuidedSteps [aria-pressed=true]{background:#182d43;color:white}textarea{display:block;width:100%;min-height:5rem;margin:.3rem 0 .8rem}label{display:block;font-weight:600}button:focus-visible,textarea:focus-visible,input:focus-visible,#loadError:focus-visible{outline:3px solid #d18014;outline-offset:2px}.notice{border-left:4px solid #b07a15;padding:.6rem;background:#fff8e7}.muted{color:#435971}fieldset{border:1px solid #b7c8d8;border-radius:8px}fieldset label{font-weight:400;margin:.45rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #c3d0dc;padding:.35rem;text-align:center}@media(max-width:480px){main{padding:.5rem}section{padding:.7rem}nav ol{display:block}nav li{margin:.35rem 0}}
+ #rationalGraph svg{display:block;width:100%;height:auto;max-width:720px}#rationalGraph input[type=range]{max-width:100%;width:220px}#rationalGraph table{max-width:520px}
+#rationalParameterControls{display:flex;flex-wrap:wrap;gap:1rem}#rationalParameterControls label{display:flex;flex-direction:column;min-width:120px}#rationalParameterControls input{max-width:100%}
+</style></head><body><main>
+<h1 id="unitTitle">Template Unit Pembelajaran Multi-Materi</h1>
+<p class="notice">DRAF TEKNIS INTERNAL — bukan unit siswa siap pakai; belum melalui review akademik, uji siswa, atau NVDA. DO_NOT_FREEZE / NO_GO.</p>
+<p id="loadError" role="alert" tabindex="-1" hidden>Modul bersama, konfigurasi unit, atau deklarasi domain, kodomain, range, atau tabel matematika tidak valid. Pastikan berkas HTML dan seluruh modul JavaScript di folder assets tersedia bersama. Periksa kembali pilihan materi.</p>
+<p id="unitMeta" class="muted"></p><p><a href="?unit=linear">Contoh fungsi linear</a> · <a href="?unit=quadratic">Contoh fungsi kuadrat</a> · <a href="?unit=rational">Prototipe fungsi rasional</a></p>
+<nav aria-label="Tahap pembelajaran"><ol>
+<li><button type="button" data-go="explore">Eksplorasi</button></li>
+<li><button type="button" data-go="guided">Guided Learning</button></li>
+<li><button type="button" data-go="formative">Evaluasi formatif</button></li>
+<li><button type="button" data-go="reflection">Refleksi diri</button></li>
+</ol></nav>
+<section id="explore"><h2>1. Eksplorasi</h2><p id="exploreText"></p><div id="example" aria-label="Contoh representasi numerik"></div><p class="muted">Contoh numerik ini hanya ilustrasi; bukan diagnosis otomatis atau mesin grafik.</p></section>
+<section id="guided"><h2>2. Guided Learning</h2><p id="guidePrompt"></p><label for="guideNote">Pengamatan dan alasan</label><textarea id="guideNote"></textarea><button type="button" id="hintButton">Minta petunjuk</button><p id="hintText" role="status" hidden></p></section>
+<section id="formative"><h2>3. Evaluasi formatif</h2><p>Nyatakan dugaan, bukti yang dapat diperiksa, dan revisi atau pemertahanan kesimpulan.</p>
+<label for="claim">Dugaan</label><textarea id="claim"></textarea>
+<label for="evidence">Bukti matematis</label><textarea id="evidence"></textarea>
+<label for="revision">Revisi dan alasan</label><textarea id="revision"></textarea>
+<button type="button" id="check">Periksa kelengkapan</button><p id="feedback" role="status" hidden></p></section>
+<section id="reflection"><h2>4. Refleksi diri</h2><fieldset><legend>Indikator penalaran (bukan skor)</legend>
+<label><input type="checkbox" data-reflect> Dugaan dapat diuji.</label>
+<label><input type="checkbox" data-reflect> Bukti relevan dan dapat diperiksa.</label>
+<label><input type="checkbox" data-reflect> Hubungan bukti dengan kesimpulan dijelaskan.</label>
+<label><input type="checkbox" data-reflect> Revisi atau pemertahanan disertai alasan.</label>
+</fieldset></section>
+<p class="muted">Isian hanya tersimpan selama halaman terbuka. Tidak ada API, akun, penyimpanan permanen, penilaian kebenaran, atau skor.</p>
+</main>
+<script src="assets/c28-shared-learning.js"></script>
+<script src="assets/c33-math-oracle.js"></script>
+<script src="assets/c34-set-oracle.js"></script>
+<script src="assets/c36-unit-validator.js"></script>
+<script src="assets/c42-rational-prototype-oracle.js"></script>
+<script src="assets/c43-multi-model-validator.js"></script>
+<script src="assets/c30-unit-template-config.js"></script>
+<script src="assets/c31-quadratic-template-config.js"></script>
+<script src="assets/c43-rational-prototype-config.js"></script>
+<script src="assets/c45-rational-guided-steps.js"></script>
+<script src="assets/c46-rational-graph.js"></script>
+<script src="assets/c47-rational-parameters.js"></script>
+<script src="assets/c48-rational-inquiry.js"></script>
+<script src="assets/c49-rational-consistency.js"></script>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const fail=()=>{$('loadError').hidden=false;$('loadError').focus();};
+const selected=new URLSearchParams(window.location.search).get('unit')||'linear';
+const registry={linear:window.FondasiUnitTemplate,quadratic:window.FondasiQuadraticTemplate,rational:window.FondasiRationalPrototype};
+if(!window.FondasiMultiModelValidator||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){fail();return;}
+const unit=registry[selected];
+let validation,config;
+try{validation=FondasiMultiModelValidator.validate(unit);if(validation.ok)config=FondasiLearning.configure(unit);}catch(error){fail();return;}
+if(!validation.ok){fail();return;}
+document.documentElement.dataset.unitId=config.id;
+$('unitTitle').textContent=unit.title;
+$('unitMeta').textContent='ID: '+config.id+' · Topik: '+config.topic+' · Contoh template internal';
+$('exploreText').textContent=unit.explore;
+$('guidePrompt').textContent=unit.guide;
+if(selected==='rational'){
+ if(!window.FondasiRationalGuidance||!FondasiRationalGuidance.mount($('guided'))){fail();return;}
+ const graphHost=document.createElement('div');graphHost.id='rationalGraph';$('example').appendChild(graphHost);
+ const parameterHost=document.createElement('div');parameterHost.id='rationalParameterHost';$('example').appendChild(parameterHost);
+ const note=document.createElement('p');note.id='rationalDomainNote';note.className='notice';
+ $('example').appendChild(note);
+ if(!window.FondasiRationalParameters||!FondasiRationalParameters.mount(parameterHost,graphHost,note)){fail();return;}
+ const inquiryHost=document.createElement('div');inquiryHost.id='rationalInquiryHost';$('example').appendChild(inquiryHost);
+ if(!window.FondasiRationalInquiry||!FondasiRationalInquiry.mount(inquiryHost)){fail();return;}
+ const consistencyHost=document.createElement('div');consistencyHost.id='rationalConsistencyHost';$('example').appendChild(consistencyHost);
+ if(!window.FondasiRationalConsistency||!FondasiRationalConsistency.mount(consistencyHost)){fail();return;}
+}
+const table=document.createElement('table'),cap=document.createElement('caption');cap.textContent='Tabel contoh';table.appendChild(cap);
+const head=document.createElement('tr');for(const label of ['x','f(x)']){const th=document.createElement('th');th.scope='col';th.textContent=label;head.appendChild(th)}table.appendChild(head);
+for(const pair of unit.example){const tr=document.createElement('tr');for(const v of pair){const td=document.createElement('td');td.textContent=String(v);tr.appendChild(td)}table.appendChild(tr)}$('example').appendChild(table);
+document.querySelectorAll('[data-go]').forEach(btn=>btn.addEventListener('click',()=>{const target=$(btn.dataset.go);target.scrollIntoView({block:'start'});const input=target.querySelector('textarea,input,button');if(input)input.focus({preventScroll:true});else target.setAttribute('tabindex','-1'),target.focus({preventScroll:true});}));
+let attempts=0;$('guideNote').addEventListener('input',()=>{attempts=0;$('hintText').hidden=true;});
+$('hintButton').addEventListener('click',()=>{if(!$('guideNote').value.trim()){$('hintText').textContent='Tuliskan dulu pengamatanmu dan satu alasan.';$('hintText').hidden=false;return;}attempts++;$('hintText').textContent=unit.hints[Math.min(attempts-1,unit.hints.length-1)];$('hintText').hidden=false;});
+const fields=['claim','evidence','revision'];const reflection=()=>[...document.querySelectorAll('[data-reflect]')].map(el=>el.checked);
+$('check').addEventListener('click',()=>{const v=FondasiLearning.inspect(fields.map(id=>$(id).value),reflection(),0);$('feedback').textContent=v.missing.length?'Lengkapi bagian '+v.missing.join(', ')+'.':'Ketiga bagian telah diisi. Periksa sendiri apakah bukti mendukung dugaan.';$('feedback').textContent+=' Refleksi diri: '+v.checked+' dari 4 indikator; bukan skor atau verifikasi kebenaran.';$('feedback').hidden=false;});
+fields.forEach(id=>$(id).addEventListener('input',()=>{$('feedback').hidden=true;}));
+})();
+</script></body></html>

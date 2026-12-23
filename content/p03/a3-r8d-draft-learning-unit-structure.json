@@ -1,0 +1,2270 @@
+{
+  "version": "0.1.0-draft",
+  "stage": "P03-A3-R8D",
+  "title": "Draft learning-unit structure for TKA foundation",
+  "method": "Two preliminary units per normative subelement; instructional decomposition authored from R6U editorial scopes, not quoted from official regulation. Unit mapping is proposed, not pedagogically validated.",
+  "summary": {
+    "subelements": 31,
+    "units": 62,
+    "edge_candidates": 39,
+    "validated_diagnostic_items": 0,
+    "authored_examples": 0,
+    "authored_exercises": 0,
+    "global_access_gates": 0
+  },
+  "units": [
+    {
+      "unit_id": "sd-s01-u01",
+      "parent_subelement_id": "sd-s01",
+      "level": "SD",
+      "title": "Representasi dan perbandingan pecahan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang representasi dan perbandingan pecahan sesuai batasan cakupan Bilangan Rasional.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait representasi dan perbandingan pecahan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          13,
+          13
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s01-u02",
+      "parent_subelement_id": "sd-s01",
+      "level": "SD",
+      "title": "Operasi bilangan dan faktor-kelipatan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang operasi bilangan dan faktor-kelipatan sesuai batasan cakupan Bilangan Rasional.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait operasi bilangan dan faktor-kelipatan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          13,
+          13
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s02-u01",
+      "parent_subelement_id": "sd-s02",
+      "level": "SD",
+      "title": "Bangun datar dan sifat bentuk",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang bangun datar dan sifat bentuk sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait bangun datar dan sifat bentuk.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s02-u02",
+      "parent_subelement_id": "sd-s02",
+      "level": "SD",
+      "title": "Bangun ruang dan tampak objek",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang bangun ruang dan tampak objek sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait bangun ruang dan tampak objek.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s03-u01",
+      "parent_subelement_id": "sd-s03",
+      "level": "SD",
+      "title": "Satuan baku dan konversi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang satuan baku dan konversi sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait satuan baku dan konversi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s03-u02",
+      "parent_subelement_id": "sd-s03",
+      "level": "SD",
+      "title": "Keliling, luas, volume, sudut dan estimasi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang keliling, luas, volume, sudut dan estimasi sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait keliling, luas, volume, sudut dan estimasi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          14,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s04-u01",
+      "parent_subelement_id": "sd-s04",
+      "level": "SD",
+      "title": "Menyajikan data",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang menyajikan data sesuai batasan cakupan Penyajian dan Penggunaan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait menyajikan data.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sd-s04-u02",
+      "parent_subelement_id": "sd-s04",
+      "level": "SD",
+      "title": "Membaca dan menggunakan data",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang membaca dan menggunakan data sesuai batasan cakupan Penyajian dan Penggunaan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait membaca dan menggunakan data.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s01-u01",
+      "parent_subelement_id": "smp-s01",
+      "level": "SMP",
+      "title": "Representasi dan operasi bilangan real",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang representasi dan operasi bilangan real sesuai batasan cakupan Bilangan Real.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait representasi dan operasi bilangan real.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s01-u02",
+      "parent_subelement_id": "smp-s01",
+      "level": "SMP",
+      "title": "Rasio, proporsi dan estimasi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang rasio, proporsi dan estimasi sesuai batasan cakupan Bilangan Real.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait rasio, proporsi dan estimasi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s02-u01",
+      "parent_subelement_id": "smp-s02",
+      "level": "SMP",
+      "title": "Persamaan dan pertidaksamaan satu variabel",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang persamaan dan pertidaksamaan satu variabel sesuai batasan cakupan Persamaan dan Pertidaksamaan Linier.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait persamaan dan pertidaksamaan satu variabel.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s02-u02",
+      "parent_subelement_id": "smp-s02",
+      "level": "SMP",
+      "title": "Sistem persamaan dua variabel",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sistem persamaan dua variabel sesuai batasan cakupan Persamaan dan Pertidaksamaan Linier.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sistem persamaan dua variabel.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21,
+          21
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s03-u01",
+      "parent_subelement_id": "smp-s03",
+      "level": "SMP",
+      "title": "Mengenali bentuk aljabar",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang mengenali bentuk aljabar sesuai batasan cakupan Bentuk Aljabar.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait mengenali bentuk aljabar.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s03-u02",
+      "parent_subelement_id": "smp-s03",
+      "level": "SMP",
+      "title": "Sifat operasi dan penyederhanaan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sifat operasi dan penyederhanaan sesuai batasan cakupan Bentuk Aljabar.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sifat operasi dan penyederhanaan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s04-u01",
+      "parent_subelement_id": "smp-s04",
+      "level": "SMP",
+      "title": "Relasi, domain, kodomain dan range",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang relasi, domain, kodomain dan range sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait relasi, domain, kodomain dan range.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s04-u02",
+      "parent_subelement_id": "smp-s04",
+      "level": "SMP",
+      "title": "Representasi fungsi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang representasi fungsi sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait representasi fungsi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s05-u01",
+      "parent_subelement_id": "smp-s05",
+      "level": "SMP",
+      "title": "Barisan bilangan berhingga",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang barisan bilangan berhingga sesuai batasan cakupan Barisan dan Deret.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait barisan bilangan berhingga.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s05-u02",
+      "parent_subelement_id": "smp-s05",
+      "level": "SMP",
+      "title": "Deret bilangan berhingga",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang deret bilangan berhingga sesuai batasan cakupan Barisan dan Deret.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait deret bilangan berhingga.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22,
+          22
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s06-u01",
+      "parent_subelement_id": "smp-s06",
+      "level": "SMP",
+      "title": "Sudut, garis dan Pythagoras",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sudut, garis dan pythagoras sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sudut, garis dan pythagoras.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s06-u02",
+      "parent_subelement_id": "smp-s06",
+      "level": "SMP",
+      "title": "Kesebangunan, kekongruenan dan jaring-jaring",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang kesebangunan, kekongruenan dan jaring-jaring sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait kesebangunan, kekongruenan dan jaring-jaring.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s07-u01",
+      "parent_subelement_id": "smp-s07",
+      "level": "SMP",
+      "title": "Translasi dan refleksi tunggal",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang translasi dan refleksi tunggal sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait translasi dan refleksi tunggal.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s07-u02",
+      "parent_subelement_id": "smp-s07",
+      "level": "SMP",
+      "title": "Rotasi dan dilatasi tunggal",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang rotasi dan dilatasi tunggal sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait rotasi dan dilatasi tunggal.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23,
+          23
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s08-u01",
+      "parent_subelement_id": "smp-s08",
+      "level": "SMP",
+      "title": "Keliling dan luas bangun datar",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang keliling dan luas bangun datar sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait keliling dan luas bangun datar.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s08-u02",
+      "parent_subelement_id": "smp-s08",
+      "level": "SMP",
+      "title": "Volume bangun ruang",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang volume bangun ruang sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait volume bangun ruang.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s09-u01",
+      "parent_subelement_id": "smp-s09",
+      "level": "SMP",
+      "title": "Pengumpulan dan penyajian data",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang pengumpulan dan penyajian data sesuai batasan cakupan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait pengumpulan dan penyajian data.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s09-u02",
+      "parent_subelement_id": "smp-s09",
+      "level": "SMP",
+      "title": "Ukuran statistik dan interpretasi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang ukuran statistik dan interpretasi sesuai batasan cakupan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait ukuran statistik dan interpretasi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24,
+          24
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s10-u01",
+      "parent_subelement_id": "smp-s10",
+      "level": "SMP",
+      "title": "Peluang kejadian tunggal",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang peluang kejadian tunggal sesuai batasan cakupan Peluang.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait peluang kejadian tunggal.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          25,
+          25
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "smp-s10-u02",
+      "parent_subelement_id": "smp-s10",
+      "level": "SMP",
+      "title": "Frekuensi relatif",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang frekuensi relatif sesuai batasan cakupan Peluang.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait frekuensi relatif.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          25,
+          25
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s01-u01",
+      "parent_subelement_id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "title": "Jenis, sifat dan representasi bilangan real",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang jenis, sifat dan representasi bilangan real sesuai batasan cakupan Bilangan Real.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait jenis, sifat dan representasi bilangan real.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s01-u02",
+      "parent_subelement_id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "title": "Operasi bilangan dan pangkat",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang operasi bilangan dan pangkat sesuai batasan cakupan Bilangan Real.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait operasi bilangan dan pangkat.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          14,
+          14
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s02-u01",
+      "parent_subelement_id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "title": "Sistem persamaan linear multivariabel",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sistem persamaan linear multivariabel sesuai batasan cakupan Persamaan dan Pertidaksamaan Linear.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sistem persamaan linear multivariabel.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s02-u02",
+      "parent_subelement_id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "title": "Sistem pertidaksamaan dan program linear",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sistem pertidaksamaan dan program linear sesuai batasan cakupan Persamaan dan Pertidaksamaan Linear.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sistem pertidaksamaan dan program linear.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s03-u01",
+      "parent_subelement_id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "title": "Fungsi dan representasi grafik",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang fungsi dan representasi grafik sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait fungsi dan representasi grafik.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s03-u02",
+      "parent_subelement_id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "title": "Invers dan komposisi fungsi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang invers dan komposisi fungsi sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait invers dan komposisi fungsi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          15,
+          15
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s04-u01",
+      "parent_subelement_id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "title": "Barisan dan deret aritmetika/geometri",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang barisan dan deret aritmetika/geometri sesuai batasan cakupan Barisan dan Deret.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait barisan dan deret aritmetika/geometri.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s04-u02",
+      "parent_subelement_id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "title": "Penerapan pertumbuhan, peluruhan dan bunga",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang penerapan pertumbuhan, peluruhan dan bunga sesuai batasan cakupan Barisan dan Deret.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait penerapan pertumbuhan, peluruhan dan bunga.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s05-u01",
+      "parent_subelement_id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "title": "Hubungan sudut, garis dan bidang",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang hubungan sudut, garis dan bidang sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait hubungan sudut, garis dan bidang.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s05-u02",
+      "parent_subelement_id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "title": "Kesebangunan, kekongruenan dan Pythagoras",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang kesebangunan, kekongruenan dan pythagoras sesuai batasan cakupan Objek Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait kesebangunan, kekongruenan dan pythagoras.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s06-u01",
+      "parent_subelement_id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "title": "Transformasi titik tunggal",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang transformasi titik tunggal sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait transformasi titik tunggal.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s06-u02",
+      "parent_subelement_id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "title": "Komposisi transformasi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang komposisi transformasi sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait komposisi transformasi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          16,
+          16
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s07-u01",
+      "parent_subelement_id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "title": "Keliling, luas, volume dan luas permukaan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang keliling, luas, volume dan luas permukaan sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait keliling, luas, volume dan luas permukaan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s07-u02",
+      "parent_subelement_id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "title": "Jarak antarbenda geometri",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang jarak antarbenda geometri sesuai batasan cakupan Pengukuran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait jarak antarbenda geometri.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s08-u01",
+      "parent_subelement_id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "title": "Sinus, kosinus dan tangen",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang sinus, kosinus dan tangen sesuai batasan cakupan Perbandingan Trigonometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait sinus, kosinus dan tangen.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s08-u02",
+      "parent_subelement_id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "title": "Kotangen, sekan dan kosekan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang kotangen, sekan dan kosekan sesuai batasan cakupan Perbandingan Trigonometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait kotangen, sekan dan kosekan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s09-u01",
+      "parent_subelement_id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "title": "Penyajian dan ukuran data",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang penyajian dan ukuran data sesuai batasan cakupan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait penyajian dan ukuran data.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s09-u02",
+      "parent_subelement_id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "title": "Aturan pencacahan",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang aturan pencacahan sesuai batasan cakupan Data.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait aturan pencacahan.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          17,
+          17
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s10-u01",
+      "parent_subelement_id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "title": "Peluang kejadian tunggal",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang peluang kejadian tunggal sesuai batasan cakupan Peluang.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait peluang kejadian tunggal.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          18,
+          18
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_wajib-s10-u02",
+      "parent_subelement_id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "title": "Peluang kejadian majemuk",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang peluang kejadian majemuk sesuai batasan cakupan Peluang.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait peluang kejadian majemuk.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          18,
+          18
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s01-u01",
+      "parent_subelement_id": "sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "title": "Operasi matriks real",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang operasi matriks real sesuai batasan cakupan Matriks.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait operasi matriks real.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          26,
+          26
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s01-u02",
+      "parent_subelement_id": "sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "title": "Determinan dan invers matriks 2×2 atau 3×3",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang determinan dan invers matriks 2×2 atau 3×3 sesuai batasan cakupan Matriks.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait determinan dan invers matriks 2×2 atau 3×3.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          26,
+          26
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s02-u01",
+      "parent_subelement_id": "sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "title": "Operasi polinomial",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang operasi polinomial sesuai batasan cakupan Polinomial.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait operasi polinomial.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s02-u02",
+      "parent_subelement_id": "sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "title": "Faktorisasi dan sisa polinomial",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang faktorisasi dan sisa polinomial sesuai batasan cakupan Polinomial.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait faktorisasi dan sisa polinomial.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s03-u01",
+      "parent_subelement_id": "sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "title": "Representasi dan domain beragam fungsi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang representasi dan domain beragam fungsi sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait representasi dan domain beragam fungsi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s03-u02",
+      "parent_subelement_id": "sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "title": "Grafik serta batasan fungsi khusus",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang grafik serta batasan fungsi khusus sesuai batasan cakupan Fungsi.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait grafik serta batasan fungsi khusus.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s04-u01",
+      "parent_subelement_id": "sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "title": "Vektor bidang dan ruang",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang vektor bidang dan ruang sesuai batasan cakupan Vektor.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait vektor bidang dan ruang.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s04-u02",
+      "parent_subelement_id": "sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "title": "Panjang dan operasi vektor",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang panjang dan operasi vektor sesuai batasan cakupan Vektor.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait panjang dan operasi vektor.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          27,
+          27
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s05-u01",
+      "parent_subelement_id": "sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "title": "Persamaan lingkaran",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang persamaan lingkaran sesuai batasan cakupan Lingkaran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait persamaan lingkaran.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s05-u02",
+      "parent_subelement_id": "sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "title": "Garis singgung, luas dan keliling",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang garis singgung, luas dan keliling sesuai batasan cakupan Lingkaran.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait garis singgung, luas dan keliling.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s06-u01",
+      "parent_subelement_id": "sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "title": "Transformasi dan komposisi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang transformasi dan komposisi sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait transformasi dan komposisi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s06-u02",
+      "parent_subelement_id": "sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "title": "Matriks transformasi",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang matriks transformasi sesuai batasan cakupan Transformasi Geometri.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait matriks transformasi.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s07-u01",
+      "parent_subelement_id": "sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "title": "Limit fungsi aljabar",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang limit fungsi aljabar sesuai batasan cakupan Limit.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait limit fungsi aljabar.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    },
+    {
+      "unit_id": "sma_lanjut-s07-u02",
+      "parent_subelement_id": "sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "title": "Limit fungsi trigonometri tanpa L’Hôpital",
+      "objective_draft": "Siswa dapat menjelaskan konsep dan menyelesaikan soal kontekstual atau simbolik tentang limit fungsi trigonometri tanpa l’hôpital sesuai batasan cakupan Limit.",
+      "content_sequence": [
+        "Intuisi dan definisi",
+        "Contoh terpandu",
+        "Latihan dasar",
+        "Latihan penerapan",
+        "Refleksi dan umpan balik"
+      ],
+      "diagnostic_draft": {
+        "prompt": "Tunjukkan satu contoh sederhana atau langkah penyelesaian terkait limit fungsi trigonometri tanpa l’hôpital.",
+        "scoring_status": "NOT_AUTHORED_OR_VALIDATED",
+        "usage": "OPTIONAL_NO_GATE"
+      },
+      "example_status": "NOT_AUTHORED",
+      "exercise_status": "NOT_AUTHORED",
+      "source_scope_reference": {
+        "regulation": "Perkaban 45/2025",
+        "printed_pages": [
+          28,
+          28
+        ]
+      },
+      "review_status": "DRAFT_PENDING_CONTENT_AND_SOURCE_REVIEW"
+    }
+  ],
+  "concept_link_candidates": [
+    {
+      "edge_id": "E01",
+      "from_subelement": "sd-s01",
+      "to_subelement": "sd-s03",
+      "source_unit_candidate": "sd-s01-u01",
+      "target_unit_candidate": "sd-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E02",
+      "from_subelement": "sd-s02",
+      "to_subelement": "sd-s03",
+      "source_unit_candidate": "sd-s02-u01",
+      "target_unit_candidate": "sd-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E03",
+      "from_subelement": "sd-s01",
+      "to_subelement": "sd-s04",
+      "source_unit_candidate": "sd-s01-u01",
+      "target_unit_candidate": "sd-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E04",
+      "from_subelement": "sd-s01",
+      "to_subelement": "smp-s01",
+      "source_unit_candidate": "sd-s01-u01",
+      "target_unit_candidate": "smp-s01-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E05",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s02",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s02-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E06",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s03",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E07",
+      "from_subelement": "smp-s02",
+      "to_subelement": "smp-s04",
+      "source_unit_candidate": "smp-s02-u01",
+      "target_unit_candidate": "smp-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E08",
+      "from_subelement": "smp-s03",
+      "to_subelement": "smp-s04",
+      "source_unit_candidate": "smp-s03-u01",
+      "target_unit_candidate": "smp-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E09",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s05",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s05-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E10",
+      "from_subelement": "smp-s03",
+      "to_subelement": "smp-s05",
+      "source_unit_candidate": "smp-s03-u01",
+      "target_unit_candidate": "smp-s05-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E11",
+      "from_subelement": "sd-s02",
+      "to_subelement": "smp-s06",
+      "source_unit_candidate": "sd-s02-u01",
+      "target_unit_candidate": "smp-s06-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E12",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s06",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s06-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E13",
+      "from_subelement": "smp-s06",
+      "to_subelement": "smp-s07",
+      "source_unit_candidate": "smp-s06-u01",
+      "target_unit_candidate": "smp-s07-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "CONTEXTUAL_ONLY_IF_RELEVANT",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E14",
+      "from_subelement": "smp-s06",
+      "to_subelement": "smp-s08",
+      "source_unit_candidate": "smp-s06-u01",
+      "target_unit_candidate": "smp-s08-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E15",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s08",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s08-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E16",
+      "from_subelement": "sd-s04",
+      "to_subelement": "smp-s09",
+      "source_unit_candidate": "sd-s04-u01",
+      "target_unit_candidate": "smp-s09-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E17",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s09",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s09-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E18",
+      "from_subelement": "smp-s01",
+      "to_subelement": "smp-s10",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "smp-s10-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E19",
+      "from_subelement": "smp-s01",
+      "to_subelement": "sma_wajib-s01",
+      "source_unit_candidate": "smp-s01-u01",
+      "target_unit_candidate": "sma_wajib-s01-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E20",
+      "from_subelement": "smp-s02",
+      "to_subelement": "sma_wajib-s02",
+      "source_unit_candidate": "smp-s02-u01",
+      "target_unit_candidate": "sma_wajib-s02-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E21",
+      "from_subelement": "smp-s03",
+      "to_subelement": "sma_wajib-s02",
+      "source_unit_candidate": "smp-s03-u01",
+      "target_unit_candidate": "sma_wajib-s02-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E22",
+      "from_subelement": "smp-s04",
+      "to_subelement": "sma_wajib-s03",
+      "source_unit_candidate": "smp-s04-u01",
+      "target_unit_candidate": "sma_wajib-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E23",
+      "from_subelement": "sma_wajib-s02",
+      "to_subelement": "sma_wajib-s03",
+      "source_unit_candidate": "sma_wajib-s02-u01",
+      "target_unit_candidate": "sma_wajib-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "CONTEXTUAL_ONLY_IF_RELEVANT",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E24",
+      "from_subelement": "smp-s05",
+      "to_subelement": "sma_wajib-s04",
+      "source_unit_candidate": "smp-s05-u01",
+      "target_unit_candidate": "sma_wajib-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E25",
+      "from_subelement": "smp-s06",
+      "to_subelement": "sma_wajib-s05",
+      "source_unit_candidate": "smp-s06-u01",
+      "target_unit_candidate": "sma_wajib-s05-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E26",
+      "from_subelement": "smp-s07",
+      "to_subelement": "sma_wajib-s06",
+      "source_unit_candidate": "smp-s07-u01",
+      "target_unit_candidate": "sma_wajib-s06-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E27",
+      "from_subelement": "smp-s08",
+      "to_subelement": "sma_wajib-s07",
+      "source_unit_candidate": "smp-s08-u01",
+      "target_unit_candidate": "sma_wajib-s07-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E28",
+      "from_subelement": "smp-s06",
+      "to_subelement": "sma_wajib-s08",
+      "source_unit_candidate": "smp-s06-u01",
+      "target_unit_candidate": "sma_wajib-s08-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E29",
+      "from_subelement": "smp-s09",
+      "to_subelement": "sma_wajib-s09",
+      "source_unit_candidate": "smp-s09-u01",
+      "target_unit_candidate": "sma_wajib-s09-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E30",
+      "from_subelement": "smp-s10",
+      "to_subelement": "sma_wajib-s10",
+      "source_unit_candidate": "smp-s10-u01",
+      "target_unit_candidate": "sma_wajib-s10-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E31",
+      "from_subelement": "sma_wajib-s02",
+      "to_subelement": "sma_lanjut-s01",
+      "source_unit_candidate": "sma_wajib-s02-u01",
+      "target_unit_candidate": "sma_lanjut-s01-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E32",
+      "from_subelement": "sma_wajib-s02",
+      "to_subelement": "sma_lanjut-s02",
+      "source_unit_candidate": "sma_wajib-s02-u01",
+      "target_unit_candidate": "sma_lanjut-s02-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E33",
+      "from_subelement": "sma_wajib-s03",
+      "to_subelement": "sma_lanjut-s03",
+      "source_unit_candidate": "sma_wajib-s03-u01",
+      "target_unit_candidate": "sma_lanjut-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E34",
+      "from_subelement": "sma_lanjut-s02",
+      "to_subelement": "sma_lanjut-s03",
+      "source_unit_candidate": "sma_lanjut-s02-u01",
+      "target_unit_candidate": "sma_lanjut-s03-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "CONTEXTUAL_ONLY_IF_RELEVANT",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E35",
+      "from_subelement": "smp-s06",
+      "to_subelement": "sma_lanjut-s04",
+      "source_unit_candidate": "smp-s06-u01",
+      "target_unit_candidate": "sma_lanjut-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E36",
+      "from_subelement": "sma_wajib-s01",
+      "to_subelement": "sma_lanjut-s04",
+      "source_unit_candidate": "sma_wajib-s01-u01",
+      "target_unit_candidate": "sma_lanjut-s04-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "CONTEXTUAL_ONLY_IF_RELEVANT",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E37",
+      "from_subelement": "sma_wajib-s05",
+      "to_subelement": "sma_lanjut-s05",
+      "source_unit_candidate": "sma_wajib-s05-u01",
+      "target_unit_candidate": "sma_lanjut-s05-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "CONTEXTUAL_ONLY_IF_RELEVANT",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E38",
+      "from_subelement": "sma_wajib-s06",
+      "to_subelement": "sma_lanjut-s06",
+      "source_unit_candidate": "sma_wajib-s06-u01",
+      "target_unit_candidate": "sma_lanjut-s06-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    },
+    {
+      "edge_id": "E39",
+      "from_subelement": "sma_lanjut-s03",
+      "to_subelement": "sma_lanjut-s07",
+      "source_unit_candidate": "sma_lanjut-s03-u01",
+      "target_unit_candidate": "sma_lanjut-s07-u01",
+      "mapping_status": "CANDIDATE_ONLY_NOT_VALIDATED",
+      "navigation": "OPTIONAL_REVIEW_LINK",
+      "access_blocking": false,
+      "diagnostic_validated": false
+    }
+  ],
+  "priority_design_notes": [
+    {
+      "id": "sma_lanjut-s05",
+      "note": "Circle isolated after removing broad E37. Provide local optional diagnostic on coordinate distance within circle unit, without reinstating a global dependency."
+    },
+    {
+      "id": "sma_wajib-s09",
+      "note": "Use existing editorial scope pending R8B4 proposed diagram-wording check."
+    }
+  ],
+  "next_actions": [
+    "Review the 62 unit boundaries against official topic limits",
+    "Write measurable objectives and actual worked examples for each unit",
+    "Create and validate diagnostic items and rubrics at unit granularity",
+    "Confirm or discard candidate unit-to-unit links, never use global locks",
+    "Only then integrate student-facing pages on feature branch"
+  ],
+  "guardrails": {
+    "no_student_access_blocking": true,
+    "official_verbatim_verified": false,
+    "independent_signoff": false,
+    "main_unchanged": true,
+    "freeze": "DO_NOT_FREEZE"
+  }
+}

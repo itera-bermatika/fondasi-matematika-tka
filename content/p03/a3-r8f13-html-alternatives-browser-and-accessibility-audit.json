@@ -1,0 +1,72 @@
+{
+  "stage": "P03-A3-R8F13",
+  "title": "Verified HTML math alternatives and pilot accessibility gate",
+  "source": {
+    "commit_tested": "3688329be287a20a05f10609c13ecee76c6a21cf",
+    "push_run": {
+      "id": 51262634353,
+      "conclusion": "success",
+      "artifact_id": 17632233754
+    },
+    "pull_request_run": {
+      "id": 51262640380,
+      "conclusion": "success",
+      "artifact_id": 17631479934
+    },
+    "screenshots_directly_inspected": [
+      "desktop-1280.png",
+      "mobile-360.png",
+      "mobile-360-zoom-200.png"
+    ]
+  },
+  "automated_results": {
+    "passed": 3,
+    "total": 3,
+    "failures": 0,
+    "alternatives_count": 4,
+    "alternatives_visible_all": true,
+    "exercise_answer_leak_detected": false,
+    "document_overflow": false,
+    "images_loaded": 4
+  },
+  "visual_review": {
+    "desktop": "PASS: four HTML explanations readable, math steps and 12-cell grid visible.",
+    "mobile": "PASS: HTML alternatives reflow to narrow panel; 12-cell CSS grid remains visible.",
+    "mobile_css_zoom_200": "PASS_FOR_HTML_ALTERNATIVES: text wraps and remains accessible by vertical scrolling; SVG is still horizontally clipped but supplementary.",
+    "caveat": "CSS zoom is not equivalent to testing native browser zoom and real assistive technology."
+  },
+  "findings": [
+    {
+      "id": "R8F9-F01",
+      "status": "CLOSED_FOR_HARNESS_HTML_ALTERNATIVE",
+      "rationale": "Critical mathematical meaning is now visible in semantic HTML without relying on horizontally clipped SVG at 200% CSS zoom.",
+      "scope_limit": "Not closed for a future student-facing renderer or real-device use."
+    },
+    {
+      "id": "R8F13-A11Y-01",
+      "status": "OPEN",
+      "rationale": "NVDA/VoiceOver, full keyboard navigation, native zoom, and WCAG conformance have not been tested."
+    },
+    {
+      "id": "R8F13-PED-01",
+      "status": "OPEN",
+      "rationale": "No real learner comprehension tests or independent academic approval."
+    }
+  ],
+  "decision": {
+    "automated_browser": "PASS",
+    "direct_screenshot_inspection": "PASS_FOR_HTML_ALTERNATIVES",
+    "screen_reader": "NOT_TESTED",
+    "native_zoom": "NOT_TESTED",
+    "learner_testing": "NOT_TESTED",
+    "academic_signoff": "PENDING",
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Test real browser zoom and keyboard panning, then NVDA or VoiceOver.",
+    "Integrate accessible alternatives into actual student-facing unit renderer only after review.",
+    "Conduct student readability and independent academic signoff."
+  ]
+}

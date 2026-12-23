@@ -1,0 +1,75 @@
+{
+  "stage": "P03-A3-R8F17",
+  "title": "Full keyboard CI verification and supervised formative learner readiness audit",
+  "evidence": {
+    "tested_commit": "6af8e0ab8d0dbdc1175e33e4ad23bcaf300e4971",
+    "push_run": {
+      "id": 51264577702,
+      "conclusion": "success",
+      "artifact_id": 17634096225
+    },
+    "pull_request_run": {
+      "id": 51264590940,
+      "conclusion": "success",
+      "artifact_id": 17633741820
+    },
+    "verification": "Actual GitHub Actions job logs inspected; screenshot artifacts inventoried but not directly inspected in this stage."
+  },
+  "automated": {
+    "cases_total": 3,
+    "cases_passed": 3,
+    "failures": 0,
+    "eight_focus_positions_all": true,
+    "shift_tab_reverse_focus_all": true,
+    "four_regions_arrow_right_left_all": true,
+    "mobile_pan_each_region": {
+      "right": 40,
+      "left": 0
+    },
+    "mobile_css_zoom_200_pan_each_region": {
+      "right": 20,
+      "left": 0
+    },
+    "desktop_non_scrollable_regions_expected": true,
+    "math_html_alternatives_visible_all": true,
+    "exercise_solution_leak_detected": false,
+    "js_errors": 0
+  },
+  "formative_readiness": {
+    "kit": "content/p03/a3-r8f16-formative-test-execution-kit.json",
+    "protocol": "content/p03/a3-r8f3-student-readability-and-accessibility-test-protocol.json",
+    "sd_tasks": [
+      "SD-T1",
+      "SD-T2",
+      "SD-T3"
+    ],
+    "smp_tasks": [
+      "SMP-T1",
+      "SMP-T2",
+      "SMP-T3"
+    ],
+    "observation_template_present": true,
+    "consent_and_privacy_guidance_present": true,
+    "facilitator_named": false,
+    "consent_collected": false,
+    "learners_recruited": 0,
+    "sessions_completed": 0,
+    "independent_academic_signoff": false,
+    "assessment": "DOCUMENTATION_READY_FOR_LOCAL_FACILITATOR_PREPARATION_ONLY"
+  },
+  "remaining_gates": [
+    "Native browser zoom at 200% and 400% on representative devices",
+    "Manual screen reader test NVDA/VoiceOver and accessibility issue triage",
+    "Recruit consenting learners and conduct formative sessions without storing identifiable records in GitHub",
+    "Independent academic review and signoff",
+    "Integrate accessible presentation into student-facing renderer and retest"
+  ],
+  "decision": {
+    "keyboard_automation": "PASS",
+    "human_accessibility": "NOT_TESTED",
+    "student_readability": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}

@@ -1,0 +1,28 @@
+name: P03 C45 rational guided learning
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/c45-rational-guided-preview.html'
+      - 'content/p03/assets/c45-rational-guided-steps.js'
+      - 'tests/p03/test_c45_rational_guided.py'
+      - '.github/workflows/p03-c45-rational-guided.yml'
+  pull_request:
+    paths:
+      - 'content/p03/c45-rational-guided-preview.html'
+      - 'content/p03/assets/c45-rational-guided-steps.js'
+      - 'tests/p03/test_c45_rational_guided.py'
+      - '.github/workflows/p03-c45-rational-guided.yml'
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests/p03 -p 'test_c45_rational_guided.py' -v

@@ -1,0 +1,81 @@
+{
+  "stage": "P03-A3-R8F16",
+  "title": "Formative learner test execution kit: SD fractions and SMP linear equations",
+  "status": "READY_FOR_FACILITATOR_REVIEW_NOT_EXECUTED",
+  "source_protocol": "content/p03/a3-r8f3-student-readability-and-accessibility-test-protocol.json",
+  "units": [
+    {
+      "id": "sd-s01-v2-u01",
+      "tasks": [
+        "SD-T1",
+        "SD-T2",
+        "SD-T3"
+      ],
+      "facilitator_materials": [
+        "Pilot unit draft",
+        "Four-panel visual harness: relevant SD fraction diagrams and HTML alternatives",
+        "Blank observation sheet"
+      ]
+    },
+    {
+      "id": "smp-s02-v2-u01",
+      "tasks": [
+        "SMP-T1",
+        "SMP-T2",
+        "SMP-T3"
+      ],
+      "facilitator_materials": [
+        "Pilot unit draft",
+        "SMP equivalent-operation HTML explanation and SVG",
+        "Blank observation sheet"
+      ]
+    }
+  ],
+  "before_session": [
+    "Obtain institutionally appropriate permission and consent/assent for minors.",
+    "Select at least three learners per level with varied preparation and device familiarity; do not claim statistical representativeness.",
+    "Check accessible test environment, device, browser and assistive technology needs.",
+    "Assign nonidentifying learner code; store signed consent separately and securely, never in repository.",
+    "Ensure facilitator avoids leading prompts and confirms learners may stop at any time."
+  ],
+  "session": [
+    "Record anonymized learner code, unit, task, device category, and whether alternative HTML or SVG was used.",
+    "Invite learner to paraphrase instructions, then attempt each task without supplying answers.",
+    "Capture time in seconds, correctness 0-2, explanation clarity 1-4, instruction clarity 1-4, visual clarity 1-4 or N/A.",
+    "Record exact confusion patterns without identifying or sensitive data.",
+    "Ask learner to identify any unclear words, symbols, images, feedback and accessibility barriers."
+  ],
+  "after_session": [
+    "Review mathematics errors and repeated misconceptions; triage severity.",
+    "Revise pilot content and re-test affected tasks with consenting learners.",
+    "Conduct separate independent academic and accessibility signoff.",
+    "Keep pilot unpublished until all gates passed."
+  ],
+  "blank_observation_record": {
+    "learner_code": "",
+    "unit_id": "",
+    "task_id": "",
+    "device_category": "",
+    "browser_version": "",
+    "assistive_technology_if_used": "",
+    "representation_used": "",
+    "time_seconds": null,
+    "correctness_0_1_2": null,
+    "explanation_clarity_1_to_4": null,
+    "instruction_clarity_1_to_4": null,
+    "visual_clarity_1_to_4_or_NA": null,
+    "observed_confusion": "",
+    "suggested_revision": "",
+    "facilitator_notes_nonidentifying": ""
+  },
+  "quality_gates": {
+    "critical_math_errors": "zero unresolved",
+    "accessibility_blockers": "zero unresolved",
+    "learner_comprehension": "no repeated unexplained misunderstanding",
+    "independent_academic_signoff": "required"
+  },
+  "privacy": "Do not commit participant-level responses, consent forms, personal identifiers or recordings to public GitHub.",
+  "actual_participants": 0,
+  "actual_sessions": 0,
+  "freeze": "DO_NOT_FREEZE"
+}

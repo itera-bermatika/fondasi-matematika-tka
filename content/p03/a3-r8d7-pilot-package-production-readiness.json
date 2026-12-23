@@ -1,0 +1,93 @@
+{
+  "stage": "P03-A3-R8D7",
+  "version": "0.1.0",
+  "title": "Pilot unit package finalization and production readiness check",
+  "unit_id": "sd-s01-v2-u01",
+  "assets": [
+    {
+      "id": "V1",
+      "path": "content/p03/assets/r8d6-fraction-equivalence-grid.svg",
+      "illustrates": [
+        "6/8 = 3/4",
+        "2/5 = 4/10"
+      ]
+    },
+    {
+      "id": "V2",
+      "path": "content/p03/assets/r8d7-example-c1-six-of-eight.svg",
+      "illustrates": [
+        "C1",
+        "6/8 = 3/4"
+      ]
+    },
+    {
+      "id": "V3",
+      "path": "content/p03/assets/r8d7-exercise-l2-nine-of-twelve.svg",
+      "illustrates": [
+        "L2",
+        "9/12 = 3/4"
+      ]
+    }
+  ],
+  "coverage": {
+    "objectives": 3,
+    "concept_sections": 3,
+    "worked_examples": 3,
+    "exercises": 5,
+    "diagnostic_items": 1,
+    "visual_assets": 3,
+    "analytic_rubric_items": 5
+  },
+  "checks": [
+    {
+      "check": "Worked example C1 6/8 diagram",
+      "result": "PASS_ASSET_CREATED_AND_LINKED"
+    },
+    {
+      "check": "Exercise L2 9/12 diagram",
+      "result": "PASS_ASSET_CREATED_AND_LINKED"
+    },
+    {
+      "check": "Equal-size areas and non-color-only visual labels",
+      "result": "PASS_SOURCE_REVIEW_NOT_BROWSER_RENDER_TEST"
+    },
+    {
+      "check": "Five exercises and analytic rubric",
+      "result": "PASS_STRUCTURAL_CHECK"
+    },
+    {
+      "check": "Worked answers and diagnostic",
+      "result": "PASS_PREVIOUS_INTERNAL_REVIEW"
+    },
+    {
+      "check": "Official regulation verbatim validation",
+      "result": "PENDING"
+    },
+    {
+      "check": "Independent academic signoff",
+      "result": "PENDING"
+    },
+    {
+      "check": "SD student readability and usability test",
+      "result": "PENDING"
+    },
+    {
+      "check": "Browser rendering and automated CI",
+      "result": "NOT_VERIFIED"
+    }
+  ],
+  "readiness": {
+    "authoring_template": "READY_FOR_CONTROLLED_DRAFT_REUSE",
+    "student_publication": "NOT_READY",
+    "production_scale": "CONDITIONAL_SMALL_PILOT_ONLY",
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "required_next": [
+    "Independent source and academic review of pilot content",
+    "Render-test SVG and verify accessibility with representative browsers",
+    "Small student readability test",
+    "Pilot one different mathematical topic before bulk authoring"
+  ],
+  "pilot_revision_commit": "fd5496a10af1eefdb6d328facf77cb0d1f3a0606",
+  "main_unchanged": true
+}

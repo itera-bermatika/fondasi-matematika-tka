@@ -1,0 +1,66 @@
+{
+  "stage": "P03-A3-R8F11",
+  "title": "Post-remediation screenshot inspection and disposition of R8F9-F01",
+  "source": {
+    "workflow_push": {
+      "id": 51261967044,
+      "conclusion": "success",
+      "artifact_id": 17633001083
+    },
+    "workflow_pull_request": {
+      "id": 51261975460,
+      "conclusion": "success",
+      "artifact_id": 17632756911
+    },
+    "inspected_files": [
+      "desktop-1280.png",
+      "mobile-360.png",
+      "mobile-360-zoom-200.png",
+      "results.json"
+    ],
+    "inspection": "Actual PNG screenshots opened and reviewed"
+  },
+  "automated": {
+    "cases_passed": 3,
+    "cases_total": 3,
+    "failures": 0,
+    "all_four_images_loaded": true,
+    "document_horizontal_overflow": false,
+    "mobile_scroll_regions": 4,
+    "focusable_regions": 4
+  },
+  "visual_findings": [
+    {
+      "case": "desktop-1280",
+      "result": "PASS_WITH_MINOR_LABEL_LEGIBILITY_CONCERN",
+      "description": "Four panels fully rendered; SMP diagram's instructional labels remain tiny in card."
+    },
+    {
+      "case": "mobile-360",
+      "result": "PARTIAL",
+      "description": "Images retained size and are horizontally scrollable; cropped right portions are expected, but some mathematical labels and SMP flow content are not visible without scrolling."
+    },
+    {
+      "case": "mobile-360-zoom-200",
+      "result": "FAIL_READABILITY_AT_INITIAL_VIEW",
+      "description": "Screenshot shows only a narrow slice of each SVG. The SMP diagram has mostly empty rectangles visible and its mathematical labels are outside the initial horizontal viewport. Scrolling is needed, but discoverability and real keyboard panning were not verified."
+    }
+  ],
+  "finding": {
+    "id": "R8F9-F01",
+    "status": "OPEN_PARTIALLY_MITIGATED",
+    "reason": "The automatic test passed, but the initial 200% zoom screenshot is not self-sufficiently legible; scrolling is a workaround rather than proof of readability."
+  },
+  "next_actions": [
+    "Provide responsive alternate textual/HTML diagram or explicit visible scroll affordance and test arrow-key panning.",
+    "Test browser native zoom at 200% and real screen reader.",
+    "Repeat screenshot review and student formative testing."
+  ],
+  "decision": {
+    "automated_gate": "PASS",
+    "visual_readability_gate": "NOT_PASSED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}

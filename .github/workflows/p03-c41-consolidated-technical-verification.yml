@@ -1,0 +1,54 @@
+name: P03 C41 consolidated technical verification
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/c30-sma-multi-topic-template.html'
+      - 'content/p03/assets/c28-shared-learning.js'
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'tests/p03/test_c*.py'
+      - 'tests/p03/test_c38_validator_smoke.cjs'
+      - '.github/workflows/p03-c41-consolidated-technical-verification.yml'
+  pull_request:
+    paths:
+      - 'content/p03/c30-sma-multi-topic-template.html'
+      - 'content/p03/assets/c28-shared-learning.js'
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'tests/p03/test_c*.py'
+      - 'tests/p03/test_c38_validator_smoke.cjs'
+      - '.github/workflows/p03-c41-consolidated-technical-verification.yml'
+jobs:
+  math-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/p03/test_c38_validator_smoke.cjs
+  browser-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: Run seven browser suites
+        run: |
+          set -e
+          for name in c30_multi_topic_template c31_two_topic_template c33_math_oracle c34_set_oracle c35_integrated_math_boundaries c36_unit_validator c37_template_stability; do
+            python -m unittest discover -s tests/p03 -p "test_${name}.py" -v
+          done

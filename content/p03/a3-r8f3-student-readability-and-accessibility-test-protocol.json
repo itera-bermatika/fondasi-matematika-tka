@@ -1,0 +1,102 @@
+{
+  "stage": "P03-A3-R8F3",
+  "title": "Pilot student readability and accessibility test protocol",
+  "version": "0.1.0",
+  "status": "PROTOCOL_READY_TEST_NOT_EXECUTED",
+  "units": [
+    {
+      "unit_id": "sd-s01-v2-u01",
+      "file": "content/p03/a3-r8e3-normalized-sd-pilot.json",
+      "tasks": [
+        {
+          "id": "SD-T1",
+          "objective": "TP1",
+          "prompt": "Jelaskan makna pembilang dan penyebut pada contoh 6/8 dan tunjukkan mengapa 6/8=3/4.",
+          "evidence": "Written explanation and reference to equal-area diagram."
+        },
+        {
+          "id": "SD-T2",
+          "objective": "TP3",
+          "prompt": "Kerjakan contoh 5 dari 20 kotak tanpa gambar, lalu nyatakan dalam persen.",
+          "evidence": "5/20=25% and understandable interpretation."
+        },
+        {
+          "id": "SD-T3",
+          "objective": "TP2",
+          "prompt": "Kerjakan latihan 2/3 dan 4/6, kemudian jelaskan alasan.",
+          "evidence": "Correct equivalence and reasoning."
+        }
+      ]
+    },
+    {
+      "unit_id": "smp-s02-v2-u01",
+      "file": "content/p03/a3-r8e3-normalized-smp-pilot.json",
+      "tasks": [
+        {
+          "id": "SMP-T1",
+          "objective": "TP1",
+          "prompt": "Klasifikasikan 2x+3=11, x²+3=7, x+y=5 dan jelaskan perbedaannya.",
+          "evidence": "PLSV vs non-PLSV with reasons."
+        },
+        {
+          "id": "SMP-T2",
+          "objective": "TP2",
+          "prompt": "Selesaikan 2x+6=14 menggunakan operasi pada kedua ruas, lalu substitusikan hasil.",
+          "evidence": "Valid equivalent transformations and x=4 check."
+        },
+        {
+          "id": "SMP-T3",
+          "objective": "TP3",
+          "prompt": "Kerjakan masalah harga empat tiket dan parkir, lalu jelaskan satuan jawaban.",
+          "evidence": "Model 4x+6000=54000 and x=12000 rupiah."
+        }
+      ]
+    }
+  ],
+  "participants": {
+    "target": "At least 3 representative learners per level for formative pilot (not statistical inference).",
+    "selection": "Learners with varying prior achievement and device familiarity; voluntary consent and privacy safeguards.",
+    "status": "NOT_RECRUITED"
+  },
+  "observation_fields": [
+    "task_id",
+    "learner_code_nonidentifying",
+    "device_category",
+    "time_seconds",
+    "correctness_0_1_2",
+    "explanation_clarity_1_to_4",
+    "instruction_clarity_1_to_4",
+    "visual_clarity_1_to_4_or_NA",
+    "observed_confusion",
+    "suggested_revision"
+  ],
+  "procedure": [
+    "Provide one unit and the relevant SVG with alt text.",
+    "Ask learners to read aloud or paraphrase directions, then attempt tasks without leading prompts.",
+    "Record time, correctness and misconceptions without storing personal identifiers.",
+    "Ask which words, diagrams and feedback are unclear.",
+    "Retest after revisions; document whether difficulties are resolved."
+  ],
+  "accessibility_checks": [
+    "SVG title/desc exposed by screen reader",
+    "Keyboard-only navigation for interactive version",
+    "Mobile 360px and desktop 1280px layouts",
+    "Text zoom to 200% without content loss",
+    "Color is not the sole signal for shaded regions",
+    "Mathematical expressions readable and announced appropriately"
+  ],
+  "success_criteria": {
+    "note": "Provisional formative targets; not validated psychometric thresholds.",
+    "task_completion": "All test tasks attempted and difficulties documented",
+    "critical_math_errors": "Zero uncorrected errors in learner-facing content",
+    "comprehension": "No recurring unexplained misunderstanding across participants",
+    "accessibility": "No blocking keyboard or screen-reader issues"
+  },
+  "signoff": {
+    "independent_academic_reviewer": null,
+    "student_test_facilitator": null,
+    "regulatory_reviewer": null
+  },
+  "publication_gate": "DO_NOT_PUBLISH_PENDING_REVIEW",
+  "freeze": "DO_NOT_FREEZE"
+}

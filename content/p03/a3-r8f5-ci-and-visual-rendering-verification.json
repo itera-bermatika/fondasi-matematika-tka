@@ -1,0 +1,76 @@
+{
+  "stage": "P03-A3-R8F5",
+  "title": "CI verification and visual rendering test preparation",
+  "ci": {
+    "verified_commit": "d2c2245405cd788cc724460313ec2f042044d995",
+    "runs": [
+      {
+        "event": "push",
+        "id": 51259815341,
+        "conclusion": "success",
+        "data_step": "success",
+        "svg_step": "success",
+        "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51259815341"
+      },
+      {
+        "event": "pull_request",
+        "id": 51259825238,
+        "conclusion": "success",
+        "data_step": "success",
+        "svg_step": "success",
+        "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51259825238"
+      }
+    ],
+    "status": "PASS_AT_VERIFIED_COMMIT"
+  },
+  "visual_harness": {
+    "path": "content/p03/a3-r8f5-visual-test-harness.html",
+    "purpose": "Responsive side-by-side SVG inspection for 360px, 1280px, 200% zoom and manual assistive technology checks",
+    "features": [
+      "fluid grid with minimum width guards",
+      "SVG max-width 100% and height auto",
+      "Indonesian headings and descriptions",
+      "keyboard focus outline",
+      "four source SVGs with relative paths",
+      "exercise image does not show explicit answer"
+    ],
+    "render_execution": "NOT_EXECUTED_IN_REAL_BROWSER",
+    "screenshots": "NOT_CAPTURED",
+    "screen_reader": "NOT_TESTED",
+    "keyboard": "NOT_TESTED"
+  },
+  "test_matrix": [
+    {
+      "case": "Mobile viewport 360px",
+      "status": "PENDING"
+    },
+    {
+      "case": "Desktop viewport 1280px",
+      "status": "PENDING"
+    },
+    {
+      "case": "Zoom 200%",
+      "status": "PENDING"
+    },
+    {
+      "case": "NVDA or VoiceOver",
+      "status": "PENDING"
+    },
+    {
+      "case": "Keyboard tab navigation",
+      "status": "PENDING"
+    }
+  ],
+  "decision": {
+    "automated_svg_gate": "PASS_AT_VERIFIED_COMMIT",
+    "browser_visual_gate": "PENDING",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Open visual test harness from a checked-out branch or preview deployment; record screenshots and overflow results.",
+    "Test screen reader and keyboard behavior in real browser.",
+    "Perform student readability tests and independent academic signoff."
+  ]
+}

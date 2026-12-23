@@ -1,0 +1,48 @@
+{
+  "stage": "P03-A3-R8E5",
+  "version": "1.0.0",
+  "title": "Verified CI execution and validator findings",
+  "verified_commit": "f5a6e19af248903bc769741c07c0e2d6f9ff03de",
+  "workflow": "P03-A3 R8E4 pilot data validation",
+  "results": [
+    {
+      "event": "push",
+      "run_id": 51258614511,
+      "job_id": 158335049907,
+      "status": "completed",
+      "conclusion": "success",
+      "validation_step": "success",
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51258614511"
+    },
+    {
+      "event": "pull_request",
+      "run_id": 51258621928,
+      "job_id": 158335074422,
+      "status": "completed",
+      "conclusion": "success",
+      "validation_step": "success",
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51258621928"
+    }
+  ],
+  "findings": {
+    "ci_blockers": 0,
+    "validator_failures_reported": 0,
+    "repairs_required_for_this_commit": 0
+  },
+  "scope": "CI confirms structural validation job passed for two normalized pilot units at verified commit. It does not prove mathematical accuracy, official verbatim fidelity, or independent reviewer approval.",
+  "unverified": [
+    "Independent academic review",
+    "Official regulatory verbatim comparison",
+    "Browser and assistive technology testing",
+    "Student usability/readability"
+  ],
+  "decision": {
+    "structural_ci_gate": "PASS_AT_VERIFIED_COMMIT",
+    "controlled_author_draft": "GO",
+    "bulk_86_unit_generation": "NO_GO",
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": "Proceed to independent academic/source review and controlled authoring after checking current head CI."
+}

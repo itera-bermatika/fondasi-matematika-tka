@@ -1,0 +1,78 @@
+{
+  "stage": "P03-A3-R8F9",
+  "title": "Direct inspection of three Chromium screenshots and extended accessibility review",
+  "source": {
+    "artifact_id": 17633010209,
+    "run_id": 51260834278,
+    "files": [
+      "desktop-1280.png",
+      "mobile-360.png",
+      "mobile-360-zoom-200.png",
+      "results.json"
+    ],
+    "inspected": "Actual PNG images opened and visually inspected"
+  },
+  "observations": [
+    {
+      "case": "desktop-1280",
+      "result": "PASS_WITH_READABILITY_CONCERN",
+      "evidence": "All four panels visible, no visible clipping; labels within fraction-equivalence and SMP equation SVG are small relative to card text."
+    },
+    {
+      "case": "mobile-360",
+      "result": "PASS_WITH_READABILITY_CONCERN",
+      "evidence": "Single-column layout and intact panels; small internal labels in first and fourth SVG."
+    },
+    {
+      "case": "mobile-360-zoom-200",
+      "result": "READABILITY_ISSUE",
+      "evidence": "Page text enlarges and wraps without horizontal overflow, but SVG internal lettering becomes extremely small after image scales down to fit narrow CSS width. A zoomed user cannot comfortably read mathematical labels inside the image."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R8F9-F01",
+      "severity": "MEDIUM",
+      "status": "PARTIALLY_MITIGATED",
+      "description": "Mathematical labels inside responsive SVG are too small on mobile and especially at 200% zoom.",
+      "mitigation": "Expanded visible textual equivalents for fraction-equivalence and equation-flow panels, and provided instruction to open standalone SVG; core SVG internal font sizes not yet redesigned."
+    },
+    {
+      "id": "R8F9-F02",
+      "severity": "LOW",
+      "status": "OPEN",
+      "description": "Full keyboard tab sequence and screen reader announcement remain untested; automated test only checks initial Tab focus."
+    },
+    {
+      "id": "R8F9-F03",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "description": "Standalone SVG magnification and real-device accessibility have not been tested."
+    }
+  ],
+  "changes": {
+    "harness": "content/p03/a3-r8f5-visual-test-harness.html",
+    "commit": "525640ab6ca75d526fa037e6d15009dfd5b6e39c"
+  },
+  "ci_after_change": {
+    "run_id": 51261355538,
+    "status_at_check": "in_progress",
+    "conclusion": null
+  },
+  "decision": {
+    "screenshot_visual_inspection": "COMPLETED_WITH_FINDINGS",
+    "automatic_chromium_at_prior_commit": "PASS",
+    "updated_harness_ci": "PENDING",
+    "screen_reader": "NOT_TESTED",
+    "student_readability": "NOT_TESTED",
+    "independent_signoff": "PENDING",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Verify CI for modified harness.",
+    "Increase SVG diagram text legibility or provide expandable image viewing and repeat 200% zoom inspection.",
+    "Conduct NVDA or VoiceOver test and learner readability evaluation."
+  ]
+}

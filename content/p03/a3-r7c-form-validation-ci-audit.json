@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7C",
+  "audited_commit": "3277531b3e8dec2e374f33e56cd811a832826939",
+  "workflow": "P03-A3 academic data integrity",
+  "ci_runs": {
+    "push": {
+      "id": 51246026861,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "id": 51246037565,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  },
+  "workflow_steps_verified_in_configuration": [
+    "python scripts/check_p03_a3_integrity.py",
+    "python scripts/check_p03_a3_review_signoff.py",
+    "python scripts/check_p03_a3_review_forms.py"
+  ],
+  "review_form_validator": {
+    "normative_rows": 31,
+    "prerequisite_edges": 39,
+    "synthetic_scenarios": 6,
+    "synthetic_scenarios_are_in_memory": true,
+    "form_decisions_present": 0,
+    "meaning": "CSV integrity and structural review state only; no independent reviewer authentication or normative correctness established"
+  },
+  "limitations": [
+    "Individual assertion logs not separately inspected",
+    "Reviewer identity and attestation cannot be authenticated by CSV validation",
+    "Form validator currently requires review forms to remain pending; future real submissions require a separate secure intake and validation process"
+  ],
+  "academic_gate": {
+    "independent_normative_signoffs": 0,
+    "independent_prerequisite_signoffs": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "main_branch_changed": false
+}
