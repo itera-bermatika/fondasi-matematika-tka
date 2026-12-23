@@ -34,7 +34,8 @@ for (const path of paths) {
   }
   if (!Array.isArray(d.objectives) || d.objectives.length === 0 || !Array.isArray(d.worked_examples) || d.worked_examples.length === 0) errors.push('missing instructional substance');
   if (!Array.isArray(d.diagnostic.choices) || !d.diagnostic.choices.some(c=>c.key===d.diagnostic.correct)) errors.push('invalid diagnostic key');
-  if (d.quality_checks.official_verbatim_verified !== false || d.quality_checks.independent_academic_signoff !== false) errors.push('unsupported signoff state');
+  if (d.quality_checks.official_verbatim_verified === true && (!Array.isArray(d.source_scope.verified_official_bullets) || d.source_scope.verified_official_bullets.length===0 || !Number.isInteger(d.source_scope.verified_printed_page))) errors.push('source verification missing evidence');
+  if (d.quality_checks.independent_academic_signoff !== false) errors.push('unsupported independent signoff');
   if (d.diagnostic.access_blocking !== false || d.quality_checks.diagnostic_access_blocking !== false) errors.push('diagnostic blocks access');
   if (d.freeze !== 'DO_NOT_FREEZE') errors.push('freeze gate mismatch');
   console.log(JSON.stringify({path,unit_id:d.unit_id,passed:errors.length===0,errors}));
