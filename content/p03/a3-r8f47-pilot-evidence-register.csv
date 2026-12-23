@@ -1,0 +1,3 @@
+record_type,record_id,unit,session_code,session_date,baseline_commit,consent_confirmed,observation_id,status,severity,description,evidence_reference,owner_role,fix_commit,retest_status,gate_decision
+SESSION_PLAN,PLAN-SD-01,SD,,,,,,NOT_TESTED,,,,,,,NO_GO
+SESSION_PLAN,PLAN-SMP-01,SMP,,,,,,NOT_TESTED,,,,,,,NO_GO
