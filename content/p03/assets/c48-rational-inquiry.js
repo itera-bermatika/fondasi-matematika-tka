@@ -20,7 +20,7 @@ function mount(host){
  let current=0,attempts=0;
  function select(index){current=index;attempts=0;answer.value='';feedback.textContent='';prompt.textContent=tasks[index].prompt;Array.from(nav.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));}
  tasks.forEach((task,i)=>{const b=d.createElement('button');b.type='button';b.textContent=task.title;b.addEventListener('click',()=>select(i));nav.append(b);});
- hint.addEventListener('click',()=>{attempts++;feedback.textContent=!answer.value.trim()?'Tuliskan pengamatan awal sebelum meminta petunjuk.':attempts===1?'Bandingkan dua keadaan dengan hanya satu parameter berubah.':tasks[current].hint;});
+ hint.addEventListener('click',()=>{if(!answer.value.trim()){feedback.textContent='Tuliskan pengamatan awal sebelum meminta petunjuk.';return;}attempts++;feedback.textContent=attempts===1?'Bandingkan dua keadaan dengan hanya satu parameter berubah.':tasks[current].hint;});
  verify.addEventListener('click',()=>{feedback.textContent=answer.value.trim().length<20?'Tambahkan dugaan dan alasan yang dapat diperiksa.':'Jawaban sudah dicatat pada halaman ini. Bandingkan dengan grafik; kelengkapan teks bukan bukti kebenaran matematis.';});
  panel.append(nav,prompt,label,answer,hint,verify,feedback);host.append(panel);select(0);return true;
 }
