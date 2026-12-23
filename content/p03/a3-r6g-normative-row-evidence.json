@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "stage": "P03-A3-R6L",
+  "version": "0.6.0",
+  "stage": "P03-A3-R6O",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -12,7 +12,7 @@
       "printed_pages": "14–18,26–28"
     }
   ],
-  "warning": "This pass adds actionable discrepancy triage. It does not claim row-level verbatim transcription or PDF-to-editorial exact comparison.",
+  "warning": "Page fingerprints are reproducibility evidence for primary-PDF page extraction, not a substitute for verbatim row comparison.",
   "rows": [
     {
       "id": "sd-s01",
@@ -38,6 +38,16 @@
         "status": "APPLIED_TO_MATRIX_AND_UNIT",
         "source_basis": "Perkaban 47/2025 halaman tercetak 13: representasi pecahan senilai secara gambar dan simbol dinyatakan eksplisit.",
         "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 13,
+        "extracted_page_sha256_prefix_16": "ef6b3d5bcceec4c6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -64,6 +74,16 @@
         "status": "APPLIED_TO_MATRIX_AND_UNIT",
         "source_basis": "Perkaban 47/2025 halaman tercetak 14: bentuk objek dan tiga arah tampak harus dipertahankan.",
         "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "9fe72ab8b7960c08",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -85,7 +105,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "9fe72ab8b7960c08",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sd-s04",
@@ -106,7 +136,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "e2d9d813dda7fd2e",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s01",
@@ -135,6 +175,16 @@
         "editorial_scope_corrected": true,
         "verbatim_full_row_verified": false,
         "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "extracted_page_sha256_prefix_16": "fbbf5a3acb3d008d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -156,7 +206,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "extracted_page_sha256_prefix_16": "fbbf5a3acb3d008d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s03",
@@ -177,7 +237,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s04",
@@ -198,7 +268,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s05",
@@ -219,7 +299,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 22,
+        "extracted_page_sha256_prefix_16": "86af3adfbd294545",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s06",
@@ -240,7 +330,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 23,
+        "extracted_page_sha256_prefix_16": "8c02d3d00ffcf1d6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s07",
@@ -261,7 +361,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 23,
+        "extracted_page_sha256_prefix_16": "8c02d3d00ffcf1d6",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s08",
@@ -282,7 +392,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 24,
+        "extracted_page_sha256_prefix_16": "b62611b2364f6b8a",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s09",
@@ -303,7 +423,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 24,
+        "extracted_page_sha256_prefix_16": "b62611b2364f6b8a",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "smp-s10",
@@ -324,7 +454,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 25,
+        "extracted_page_sha256_prefix_16": "f1f5bd6e607b90cc",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s01",
@@ -353,6 +493,16 @@
         "editorial_scope_corrected": true,
         "verbatim_full_row_verified": false,
         "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 14,
+        "extracted_page_sha256_prefix_16": "3882db4c5f8919ed",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -376,7 +526,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "4f32b4f4933a2e49",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s03",
@@ -399,7 +559,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 15,
+        "extracted_page_sha256_prefix_16": "4f32b4f4933a2e49",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s04",
@@ -422,7 +592,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s05",
@@ -448,6 +628,16 @@
         "status": "APPLIED_TO_MATRIX_AND_UNIT",
         "source_basis": "Perkaban 45/2025 halaman tercetak 16: kolom batasan menentukan kelas bangun datar dan ruang.",
         "verbatim_row_verified": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -471,7 +661,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 16,
+        "extracted_page_sha256_prefix_16": "bf9c3bff2f2f8eab",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s07",
@@ -494,7 +694,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s08",
@@ -517,7 +727,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s09",
@@ -540,7 +760,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 17,
+        "extracted_page_sha256_prefix_16": "d7c7f369739d4591",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_wajib-s10",
@@ -563,7 +793,17 @@
       },
       "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
       "r6l_previous_editorial_scope": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
-      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 18,
+        "extracted_page_sha256_prefix_16": "bc4604bc6cf5791d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s01",
@@ -584,7 +824,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 26,
+        "extracted_page_sha256_prefix_16": "e43c43bf6153f96c",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s02",
@@ -605,7 +855,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s03",
@@ -634,6 +894,16 @@
         "editorial_scope_corrected": true,
         "verbatim_full_row_verified": false,
         "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     },
     {
@@ -655,7 +925,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "extracted_page_sha256_prefix_16": "444a8572e0c93a33",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s05",
@@ -676,7 +956,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s06",
@@ -697,7 +987,17 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      }
     },
     {
       "id": "sma_lanjut-s07",
@@ -726,6 +1026,16 @@
         "editorial_scope_corrected": true,
         "verbatim_full_row_verified": false,
         "academic_signoff": false
+      },
+      "r6o_source_page_evidence": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "extracted_page_sha256_prefix_16": "e6eb68a633baaf5d",
+        "extraction_method": "pdftotext -layout; split on form feed; page index = printed page - 1",
+        "evidence_type": "PDF_PAGE_FINGERPRINT_NOT_ROW_VERBATIM",
+        "full_row_competency_transcribed": false,
+        "full_row_limitations_transcribed": false,
+        "review_status": "PENDING_ROW_TEXT_COMPARISON"
       }
     }
   ],
@@ -786,5 +1096,14 @@
     "method": "exact JSON comparison against current GitHub competency map",
     "normative_verbatim_verified": 0,
     "academic_signoff": 0
+  },
+  "r6o_summary": {
+    "page_evidence_rows": 31,
+    "missing_source_page_hashes": [],
+    "verified_complete_normative_rows": 0,
+    "extracted_source_pages_fingerprinted": 16,
+    "source_page_fingerprints_truncated_sha256": true,
+    "academic_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
   }
 }
