@@ -909,8 +909,8 @@
     "by_level": {
       "SD": 4,
       "SMP": 10,
-      "SMA Wajib": 0,
-      "SMA Lanjut": 0
+      "SMA_WAJIB": 10,
+      "SMA_LANJUT": 7
     },
     "edges": 39,
     "edge_classes": {
