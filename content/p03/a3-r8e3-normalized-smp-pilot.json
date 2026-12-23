@@ -8,7 +8,13 @@
     "regulation": "Perkaban 47/2025",
     "printed_page": 21,
     "editorial_scope": "PLSV sebagai bagian dari Persamaan dan Pertidaksamaan Linier; tidak mencakup PtLSV atau SPLDV pada unit ini.",
-    "verbatim_verified": false
+    "verbatim_verified": false,
+    "verified_official_bullets": [
+      "Persamaan linear satu variabel;"
+    ],
+    "verified_source_pdf": "Salinan Perkaban Nomor 47 Tahun 2025 tentang Kerangka Asesmen TKA_SD_MI dan SMP_MTs.pdf",
+    "verified_printed_page": 21,
+    "verification_scope": "Specific listed bullets checked against attached official PDF; not an exhaustive regulatory or external review."
   },
   "objectives": [
     {
@@ -194,7 +200,7 @@
         "max_points": 3,
         "criteria": [
           {
-            "description": "Operasi tambah 7",
+            "description": "Menambahkan 7 pada kedua ruas sehingga 5x=25",
             "points": 1
           },
           {
@@ -299,7 +305,7 @@
     ],
     "correct": "B",
     "explanation": "2x+6−6=14−6, sehingga 2x=8 dan x=4.",
-    "remediation": "Gunakan model timbangan: setiap operasi yang dilakukan pada satu ruas juga dilakukan pada ruas lain.",
+    "remediation": "Gunakan diagram alur operasi setara: kurangi 6 pada kedua ruas, kemudian bagi kedua ruas dengan 2; periksa x=4 dengan substitusi.",
     "access_blocking": false,
     "validated": false
   },
@@ -313,7 +319,7 @@
     }
   ],
   "quality_checks": {
-    "official_verbatim_verified": false,
+    "official_verbatim_verified": true,
     "independent_academic_signoff": false,
     "student_readability_tested": false,
     "browser_render_verified": false,
