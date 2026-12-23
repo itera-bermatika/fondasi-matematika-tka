@@ -32,6 +32,7 @@
 <script src="assets/c28-shared-learning.js"></script>
 <script src="assets/c33-math-oracle.js"></script>
 <script src="assets/c34-set-oracle.js"></script>
+<script src="assets/c36-unit-validator.js"></script>
 <script src="assets/c30-unit-template-config.js"></script>
 <script src="assets/c31-quadratic-template-config.js"></script>
 <script>
@@ -39,15 +40,11 @@
 const $=id=>document.getElementById(id);
 const selected=new URLSearchParams(window.location.search).get('unit')||'linear';
 const registry={linear:window.FondasiUnitTemplate,quadratic:window.FondasiQuadraticTemplate};
-if(!window.FondasiLearning||!window.FondasiMathOracle||!window.FondasiSetOracle||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){$('loadError').hidden=false;return;}
-let config;
-try{config=FondasiLearning.configure(registry[selected]);}catch(e){$('loadError').hidden=false;return;}
+if(!window.FondasiUnitValidator||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){$('loadError').hidden=false;return;}
 const unit=registry[selected];
-const validText=value=>typeof value==='string'&&value.trim().length>0;
-const validExample=Array.isArray(unit.example)&&unit.example.length>0&&unit.example.every(pair=>Array.isArray(pair)&&pair.length===2&&pair.every(v=>typeof v==='number'&&Number.isFinite(v)));
-if(!validText(unit.title)||!validText(unit.explore)||!validText(unit.guide)||!Array.isArray(unit.hints)||unit.hints.length===0||!unit.hints.every(validText)||!validExample){$('loadError').hidden=false;return;}
-const mathCheck=FondasiMathOracle.validate(unit);
-if(!mathCheck.ok||!FondasiSetOracle.validate(unit).ok){$('loadError').hidden=false;return;}
+const validation=FondasiUnitValidator.validate(unit);
+if(!validation.ok){$('loadError').hidden=false;return;}
+const config=FondasiLearning.configure(unit);
 document.documentElement.dataset.unitId=config.id;
 $('unitTitle').textContent=unit.title;
 $('unitMeta').textContent='ID: '+config.id+' · Topik: '+config.topic+' · Contoh template internal';
