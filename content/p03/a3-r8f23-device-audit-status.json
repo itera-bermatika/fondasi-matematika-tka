@@ -1,0 +1,30 @@
+{
+  "stage": "P03-A3-R8F23",
+  "title": "Real-device accessibility audit execution status",
+  "session_sheet": "content/p03/a3-r8f23-device-audit-session-sheet.md",
+  "reference_protocol": "content/p03/a3-r8f20-guided-manual-accessibility-test.md",
+  "status": "AWAITING_HUMAN_TESTER",
+  "automated_baseline": {
+    "stage": "P03-A3-R8F22",
+    "ci": "PASS",
+    "cases": 3
+  },
+  "manual": {
+    "required_checks": 16,
+    "executed_checks": 0,
+    "device_session_count": 0,
+    "assigned_tester": false,
+    "screen_reader": "NOT_TESTED",
+    "native_zoom": "NOT_TESTED",
+    "human_keyboard": "NOT_TESTED",
+    "findings_confirmed": 0
+  },
+  "blocker": "Cannot execute real-device browser zoom or NVDA/VoiceOver from the connected GitHub repository; requires tester on an actual device.",
+  "decision": {
+    "manual_audit": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": "Have a tester run the R8F23 session sheet and return nonidentifying results for triage and remediation."
+}
