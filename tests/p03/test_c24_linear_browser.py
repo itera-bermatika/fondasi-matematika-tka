@@ -101,6 +101,20 @@ class LinearBrowserTests(unittest.TestCase):
         self.assertTrue(self.page.locator("#plotLine").get_attribute("d").startswith("M "))
         self.assertIn("viewport",self.page.locator("section").first.inner_text())
 
+    def test_shared_learning_stage_navigation(self):
+        targets=[("linearFlowExplore","m"),("linearFlowGuide","linearGuideAnswer"),("linearFlowFormative","linearClaim"),("linearFlowReflect","linearReflectClaim")]
+        self.page.locator("#linearGuideAnswer").fill("Catatan eksplorasi gradien.")
+        for button,target in targets:
+            self.page.locator("#"+button).click()
+            self.assertEqual(self.page.evaluate("document.activeElement.id"),target)
+        self.assertEqual(self.page.locator("#linearGuideAnswer").input_value(),"Catatan eksplorasi gradien.")
+
+    def test_shared_reflection_criteria_labels(self):
+        labels=self.page.locator("#linearReflection label").all_inner_texts()
+        self.assertEqual(len(labels),4)
+        self.assertIn("Dugaan menyatakan hubungan matematis yang dapat diuji.",labels[0])
+        self.assertIn("Hubungan bukti dan kesimpulan dijelaskan.",labels[2])
+
     def test_mobile_no_horizontal_overflow(self):
         for width in [320,375]:
             self.page.set_viewport_size({"width":width,"height":812})
