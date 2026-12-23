@@ -12,5 +12,15 @@
     return Object.freeze({missing,short,checked,unchecked:4-checked});
   }
   function empty(){return {claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]};}
-  root.FondasiLearning=Object.freeze({inspect,empty});
+  function configure(spec){
+    if(!spec||typeof spec!=='object'||Array.isArray(spec))throw new TypeError('Learning configuration must be an object');
+    const id=spec.id,topic=spec.topic,stages=spec.stages;
+    if(typeof id!=='string'||!/^SMA-[A-Z0-9-]+$/.test(id))throw new TypeError('Invalid learning unit id');
+    if(typeof topic!=='string'||!topic.trim())throw new TypeError('Topic required');
+    if(!Array.isArray(stages)||stages.length!==4||stages.some((stage,i)=>stage!==['explore','guided','formative','reflection'][i])){
+      throw new TypeError('Expected four ordered learning stages');
+    }
+    return Object.freeze({id,topic:topic.trim(),stages:Object.freeze(stages.slice()),formativeFields:Object.freeze(['claim','evidence','revision']),reflectionCount:4});
+  }
+  root.FondasiLearning=Object.freeze({inspect,empty,configure});
 })(window);
