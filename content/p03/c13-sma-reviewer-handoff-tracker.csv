@@ -1,0 +1,2 @@
+handoff_id,scope,reviewer_id,independence_check,invitation_date,acceptance_status,acceptance_date,review_commit_sha,due_date,submission_date,submission_reference,review_status,triage_status,notes
+SMA-FK-REVIEW-01,SMA Quadratic Functions,,NOT_CHECKED,,NOT_REQUESTED,,,,,,NOT_STARTED,NOT_STARTED,
