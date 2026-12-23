@@ -97,6 +97,7 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <p class="meta">Status: DRAFT · UNREVIEWED · NOT_FOR_STUDENT_PILOT · DO_NOT_FREEZE / NO_GO. Berkas mandiri, tanpa pustaka eksternal, pelacakan, atau koneksi server.</p>
 <div id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
 </main>
+<script src="assets/c28-shared-learning.js"></script>
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id), ns='http://www.w3.org/2000/svg', xs=[0,1,2,3,4], bounds={xmin:-6,xmax:6,ymin:-12,ymax:12}, W=528,H=396,L=46,T=18;
@@ -240,7 +241,7 @@ const formativePrompts=[
 ];
 if(guideSteps.length!==formativePrompts.length)throw new Error('Learning unit alignment failed');
 document.documentElement.dataset.formativeSteps=String(formativePrompts.length);
-const formativeNotes=Array.from({length:formativePrompts.length},()=>({claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]}));
+const formativeNotes=Array.from({length:formativePrompts.length},()=>FondasiLearning.empty());
 const rubricIds=['rubricClaim','rubricEvidence','rubricLogic','rubricRevision'];
 let formativeIndex=0;
 const formativeFields=[['formativeClaim','claim'],['formativeEvidence','evidence'],['formativeRevision','revision']];
@@ -262,21 +263,19 @@ $('formativeFeedback').hidden=true;$('formativeFeedback').textContent='';
 });
 $('formativeCheck').addEventListener('click',()=>{
 const item=formativeNotes[formativeIndex];
-const missing=[];
-if(!item.claim.trim())missing.push('dugaan');
-if(!item.evidence.trim())missing.push('bukti');
-if(!item.revision.trim())missing.push('revisi');
+const inspection=FondasiLearning.inspect([item.claim,item.evidence,item.revision],item.reflection,18);
+const missing=inspection.missing;
 let msg;
 if(missing.length)msg='Lengkapi bagian '+missing.join(', ')+'. Periksa hubungan antara dugaan, bukti, dan revisi sebelum menyimpulkan.';
-else if([item.claim,item.evidence,item.revision].some(v=>v.trim().length<18))
+else if(inspection.short)
 msg='Ketiga bagian telah terisi, tetapi ada penjelasan yang masih singkat. Tambahkan nilai parameter, hasil pengamatan, dan alasan revisi.';
 else msg='Ketiga tahap proses sudah dituliskan. Bandingkan bukti dengan dugaan dan jelaskan mengapa kesimpulan dipertahankan atau direvisi. Sistem belum memverifikasi kebenaran matematisnya.';
-const unchecked=rubricIds.filter((id,i)=>!item.reflection[i]).length;
+const unchecked=inspection.unchecked;
 if(unchecked)msg+=' Ada '+unchecked+' indikator refleksi diri yang belum dicentang; gunakan sebagai pengingat untuk meninjau kembali tulisanmu, bukan sebagai skor.';
 else msg+=' Semua indikator refleksi diri dicentang, tetapi ini bukan bukti jawaban benar.';
 item.feedback=msg;$('formativeFeedback').textContent=msg;$('formativeFeedback').hidden=false;
 });
-$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]={claim:'',evidence:'',revision:'',feedback:'',reflection:[false,false,false,false]};formativeRender();$('formativeClaim').focus();});
+$('formativeClear').addEventListener('click',()=>{formativeNotes[formativeIndex]=FondasiLearning.empty();formativeRender();$('formativeClaim').focus();});
 formativeRender();
 for(const id of ['a','b','c','domain'])$(id).addEventListener('input',render);
 $('reset').addEventListener('click',()=>{$('a').value='1';$('b').value='-4';$('c').value='3';$('domain').value='real';render();$('a').focus()});
