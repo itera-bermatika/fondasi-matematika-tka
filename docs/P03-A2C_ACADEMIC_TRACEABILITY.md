@@ -57,3 +57,10 @@ PDF Perkaban 47 yang diunggah telah diperiksa pada tabel **Matematika SD/MI**, h
 Pengecualian prioritas: indikator SD **#23** menyebut **lingkaran**, sedangkan batasan `Objek Geometri` dalam tabel halaman 14 secara eksplisit menyebut segitiga, segiempat, dan segibanyak. Perlu memeriksa apakah lingkaran digunakan sekadar objek pembanding atau menjadi kompetensi yang diujikan. Indikator **#8–11** menggunakan persamaan sederhana yang tidak tercantum sebagai subbutir eksplisit, sehingga kesesuaiannya dinilai parsial sampai model soal diperiksa. Indikator **#18** memakai neraca yang tidak disebut eksplisit, walaupun terkait berat benda.
 
 Pengujian integritas: `tests/test_p03_a2c1b_sd.py`. **SMP 30, SMA Wajib 25, dan SMA Lanjut 25 belum diaudit pada kedalaman yang sama dalam tahap 1B.** Seluruh hasil masih menunggu penelaahan independen dan CI.
+
+## P03-A2C-1B — Audit substansi SMP (30 indikator)
+Tabel Matematika SMP/MTs Perkaban 47/2025 dibaca langsung pada halaman tercetak **21–25**. Audit indikator per indikator tersedia pada `content/p03/a2c1b-smp-competency-audit.json`: **20 sesuai, 8 sesuai sebagian, 2 perlu verifikasi, 0 tidak sesuai**. Seluruh klasifikasi **provisional**; rumusan indikator portal belum diverifikasi melalui isi contoh soal.
+
+Pengecualian utama: **#21** luas juring/panjang busur tidak disebut eksplisit dalam cakupan luas/keliling lingkaran (halaman 24); **#30** estimasi populasi dari pengambilan tanpa pengembalian dapat melibatkan model sampling di luar peluang kejadian tunggal (halaman 25). **#23–24** menyebut luas permukaan bangun ruang, sedangkan tabel Pengukuran menyebut volume prisma, limas, dan bola; **#28** menyebut dua kondisi dan perlu memastikan tidak menjadi kejadian majemuk. **#22** menggabungkan Pengukuran dan kesebangunan dari Objek Geometri. Portal mengeja `Linear`, sementara tabel SMP menggunakan `Linier`; pertahankan teks asli dan catat normalisasi terpisah.
+
+Pengujian integritas: `tests/test_p03_a2c1b_smp.py`. **SMA Wajib dan SMA Lanjut masih menunggu audit substansi pada kedalaman yang sama**. Sign-off akademik dan status CI tetap belum disahkan.
