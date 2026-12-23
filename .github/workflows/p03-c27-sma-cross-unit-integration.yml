@@ -1,0 +1,37 @@
+name: P03 C27 SMA cross-unit integration
+on:
+  push:
+    branches:
+      - feature/p03-a2c-academic-traceability
+    paths:
+      - 'content/p03/c04-sma-quadratic-interactive-lab.html'
+      - 'content/p03/c24-sma-linear-interactive-lab.html'
+      - 'content/p03/c26-shared-learning-component-contract.json'
+      - 'tests/p03/test_c27_sma_cross_unit_browser.py'
+      - 'tests/p03/test_c26_shared_component_contract.py'
+      - '.github/workflows/p03-c27-sma-cross-unit-integration.yml'
+  pull_request:
+    paths:
+      - 'content/p03/c04-sma-quadratic-interactive-lab.html'
+      - 'content/p03/c24-sma-linear-interactive-lab.html'
+      - 'content/p03/c26-shared-learning-component-contract.json'
+      - 'tests/p03/test_c27_sma_cross_unit_browser.py'
+      - 'tests/p03/test_c26_shared_component_contract.py'
+      - '.github/workflows/p03-c27-sma-cross-unit-integration.yml'
+jobs:
+  integrated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: Shared component contract
+        run: python -m unittest discover -s tests/p03 -p 'test_c26_shared_component_contract.py' -v
+      - name: Cross-unit browser integration
+        run: python -m unittest discover -s tests/p03 -p 'test_c27_sma_cross_unit_browser.py' -v
