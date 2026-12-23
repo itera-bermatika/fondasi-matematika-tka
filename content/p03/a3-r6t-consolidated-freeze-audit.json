@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R6T",
+  "audit_scope": "Consolidated matrix/unit/evidence crosswalk, latest CI, and provisional prerequisite gate",
+  "crosswalk": {
+    "matrix_rows": 31,
+    "unique_ids": 31,
+    "learning_units": 31,
+    "evidence_rows": 31,
+    "source_content_reviewed": 31,
+    "exact_scope_and_competency_mismatches": 0
+  },
+  "prerequisites": {
+    "total": 39,
+    "invalid_references": 0,
+    "conceptual_foundations_proposed": 9,
+    "supporting_knowledge_proposed": 25,
+    "remove_global_prerequisite_proposed": 5,
+    "independent_approvals": 0,
+    "mandatory_edges": false,
+    "access_policy": "NEVER_BLOCK_ACCESS_PENDING_APPROVAL"
+  },
+  "ci": {
+    "tested_commit": "78ae94804abdadde91491e7123d26ee19c61f454",
+    "push": {
+      "workflow": "P03-A3 academic data integrity",
+      "run_id": 51241927797,
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "workflow": "P03-A3 academic data integrity",
+      "run_id": 51241935772,
+      "conclusion": "success"
+    }
+  },
+  "remaining_gates": {
+    "verbatim_normative_full_rows": 31,
+    "independent_academic_signoffs": 31,
+    "prerequisite_decisions_pending": 39
+  },
+  "freeze_decision": "DO_NOT_FREEZE",
+  "main_untouched": true
+}
