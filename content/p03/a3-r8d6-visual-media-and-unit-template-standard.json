@@ -1,0 +1,80 @@
+{
+  "version": "0.1.0",
+  "stage": "P03-A3-R8D6",
+  "title": "Reusable mathematical learning unit content template",
+  "template_fields": {
+    "metadata": [
+      "unit_id",
+      "parent_subelement_id",
+      "level",
+      "title",
+      "source_scope",
+      "status"
+    ],
+    "objectives": [
+      "id",
+      "statement",
+      "observable_evidence"
+    ],
+    "lesson": [
+      "orientation",
+      "concepts",
+      "worked_examples",
+      "visual_assets"
+    ],
+    "practice": [
+      "exercises",
+      "answer_key",
+      "stepwise_solutions",
+      "item_level_rubric"
+    ],
+    "diagnostic": [
+      "question",
+      "response_type",
+      "correct_answer",
+      "feedback_per_option",
+      "remediation",
+      "access_blocking"
+    ],
+    "quality": [
+      "arithmetic_check",
+      "source_scope_check",
+      "visual_accuracy_check",
+      "independent_review",
+      "student_readability"
+    ]
+  },
+  "requirements": [
+    {
+      "id": "T01",
+      "rule": "Every worked example must show justified steps and a verified answer."
+    },
+    {
+      "id": "T02",
+      "rule": "Every figure must have equal-size referent wholes where equality of area fractions is asserted, plus textual description and non-color-only cues."
+    },
+    {
+      "id": "T03",
+      "rule": "Exercise item scoring must sum to declared total and support partial credit."
+    },
+    {
+      "id": "T04",
+      "rule": "Diagnostic response type must match what is actually requested and scored; diagnostics never block access."
+    },
+    {
+      "id": "T05",
+      "rule": "Each unit must respect official limitations, avoid invented regulatory claims, and retain source citation."
+    },
+    {
+      "id": "T06",
+      "rule": "Independent academic and learner-readability review required before publication approval."
+    }
+  ],
+  "pilot_asset": "content/p03/assets/r8d6-fraction-equivalence-grid.svg",
+  "pilot_unit": "content/p03/a3-r8d4-pilot-unit-sd-fractions-complete-draft.json",
+  "known_remaining_gaps": [
+    "Visual equivalence example does not yet provide exact C1 and L2 task diagrams.",
+    "Official verbatim check, independent academic review and student readability pilot remain undone."
+  ],
+  "gate": "DO_NOT_FREEZE"
+}
