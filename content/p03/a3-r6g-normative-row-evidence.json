@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "stage": "P03-A3-R6H",
+  "version": "0.3.0",
+  "stage": "P03-A3-R6I",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -18,7 +18,7 @@
       "id": "sd-s01",
       "source": "Perkaban 47/2025 halaman tercetak 13",
       "editorial_competency": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
-      "editorial_scope": "Pecahan senilai; perbandingan/pengurutan pecahan; pecahan-desimal-persen; operasi bilangan cacah; penjumlahan/pengurangan pecahan; perkalian/pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB.",
+      "editorial_scope": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
       "source_scope_summary": "Pecahan senilai, urutan, bentuk pecahan, operasi cacah dan pecahan, kelipatan/faktor/KPK/FPB.",
       "source_boundary_summary": null,
       "source_page_checked": true,
@@ -30,16 +30,21 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Verify pictorial representation for equivalent fractions explicitly retained in learning objectives.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 47/2025 halaman tercetak 13: representasi pecahan senilai secara gambar dan simbol dinyatakan eksplisit.",
+        "verbatim_row_verified": false
+      }
     },
     {
       "id": "sd-s02",
       "source": "Perkaban 47/2025 halaman tercetak 14",
       "editorial_competency": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
-      "editorial_scope": "Konstruksi bangun ruang dan visualisasi spasial (depan, atas, samping); bangun datar segitiga, segiempat, segibanyak; bangun ruang kubus, balok, gabungannya.",
+      "editorial_scope": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
       "source_scope_summary": "Bentuk bangun datar; konstruksi bangun ruang dan tampak depan/atas/samping; batas bentuk pada kolom catatan.",
       "source_boundary_summary": null,
       "source_page_checked": true,
@@ -51,10 +56,15 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Verify construction and three orthographic views, not only identifying shapes.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 47/2025 halaman tercetak 14: bentuk objek dan tiga arah tampak harus dipertahankan.",
+        "verbatim_row_verified": false
+      }
     },
     {
       "id": "sd-s03",
@@ -396,7 +406,7 @@
       "id": "sma_wajib-s05",
       "source": "Perkaban 45/2025 halaman tercetak 16",
       "editorial_competency": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
-      "editorial_scope": "Hubungan sudut, garis dan bidang; kesebangunan/kekongruenan; Teorema Pythagoras sesuai tabel SMA wajib.",
+      "editorial_scope": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
       "source_scope_summary": "Hubungan dua sudut, dua garis dan dua bidang; hubungan objek geometri pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; Pythagoras.",
       "source_boundary_summary": "Bangun datar segitiga, segiempat, lingkaran, gabungan segitiga dan lingkaran; bangun ruang beraturan sisi datar/lengkung.",
       "source_page_checked": true,
@@ -408,10 +418,15 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Retain geometry object restrictions in official limitation column.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_CORRECTION_APPLIED_PENDING_VERBATIM_AND_SIGNOFF",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6i_editorial_correction": {
+        "status": "APPLIED_TO_MATRIX_AND_UNIT",
+        "source_basis": "Perkaban 45/2025 halaman tercetak 16: kolom batasan menentukan kelas bangun datar dan ruang.",
+        "verbatim_row_verified": false
+      }
     },
     {
       "id": "sma_wajib-s06",
@@ -690,5 +705,16 @@
     "unflagged_rows": 21,
     "verbatim_verified": 0,
     "open_signoff": 31
+  },
+  "r6i_summary": {
+    "source_grounded_scope_corrections": [
+      "sd-s01",
+      "sd-s02",
+      "sma_wajib-s05"
+    ],
+    "corrected_count": 3,
+    "remaining_explicit_detail_checks": 4,
+    "verbatim_verified": 0,
+    "academic_signoff": 0
   }
 }
