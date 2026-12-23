@@ -17,16 +17,18 @@
 | SD-L02 | SD | Menyederhanakan pecahan dari 9/12 petak | Latihan mandiri L2 | Pecahan awal, bentuk sederhana, alasan faktor | DRAFT |
 | SD-T01 | SD | Transfer ke model 4 dari 10 petak | Latihan transfer | Notasi, penyederhanaan, alasan | DRAFT |
 | SMP-E01 | SMP | Menerapkan operasi setara | Contoh 2x + 6 = 14 | Operasi sama pada kedua ruas, solusi, substitusi | DRAFT |
-| SMP-P01 | SMP | Menjelaskan prinsip kesetaraan | Pertanyaan alasan pengurangan 6 | Penalaran bukan sekadar 'pindah ruas' | DRAFT |
+| SMP-P01 | SMP | Menjelaskan prinsip kesetaraan dan mendiagnosis operasi sepihak | Pertanyaan alasan pengurangan 6 dan langkah keliru 2x+6=14 → 2x=14 | Menemukan operasi yang tidak dilakukan pada kedua ruas dan menjelaskan perbaikan | DRAFT |
 | SMP-L01 | SMP | Menyelesaikan persamaan berbeda | Latihan 3x + 5 = 20 | Langkah operasi, hasil, pemeriksaan | DRAFT |
 | SMP-T01 | SMP | Memodelkan situasi sederhana | Soal cerita 4 kali bilangan + 7 = 31 | Pemodelan, solusi, verifikasi | DRAFT |
 
 ## Rubrik generik latihan mandiri — untuk penelaah, bukan kunci siswa
 **SD L2 / SD T1 (total 4 poin):**
-- 1 poin: mengidentifikasi banyak bagian diarsir dan keseluruhan secara benar.
-- 1 poin: menuliskan pecahan dari model secara benar.
-- 1 poin: menyederhanakan dengan benar.
-- 1 poin: menjelaskan penggunaan faktor sama pada pembilang dan penyebut.
+- 1 poin: menyebutkan **secara verbal/tertulis dengan kata-kata** jumlah bagian diarsir dan total bagian, misalnya '... diarsir dari ... bagian sama luas'. **Tidak diberikan** bila hanya ada notasi pecahan tanpa uraian jumlah bagian.
+- 1 poin: menuliskan notasi pecahan awal dengan pembilang/penyebut yang benar. **Tidak diberikan** hanya karena uraian jumlah bagian pada kriteria pertama benar.
+- 1 poin: menuliskan bentuk pecahan paling sederhana yang benar.
+- 1 poin: menjelaskan **pembagian pembilang dan penyebut oleh faktor sama** dan mengapa nilainya tetap; tidak cukup hanya menuliskan hasil akhir.
+
+Setiap poin memerlukan **bukti jawaban berbeda**. Jika satu bukti hanya memenuhi satu kriteria, jangan memberikan skor ganda. Kriteria ini adalah rancangan internal dan masih menunggu validasi ahli.
 
 **SMP L1 / SMP T1 (total 4 poin):**
 - 1 poin: menuliskan persamaan awal yang tepat.
@@ -35,6 +37,15 @@
 - 1 poin: memverifikasi dengan substitusi.
 
 **Catatan keamanan konten:** rubrik umum ini tidak mencantumkan kunci numerik latihan. Jika repositori publik, kunci lengkap harus berada di penyimpanan privat guru; memisahkan ke berkas lain dalam repo publik **tidak cukup** untuk mencegah bocoran.
+
+## Keterlacakan cakupan resmi vs indikator internal
+
+| Butir internal | Cakupan resmi yang dirujuk | Sumber primer | Klasifikasi proses (internal, bukan kode TKA resmi) |
+|---|---|---|---|
+| SD-P01, SD-P02, SD-C01, SD-L02, SD-T01 | Bilangan → Bilangan Rasional → pecahan senilai menggunakan gambar dan simbol matematika | https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/sd/matematika | Pemahaman representasi, penerapan, dan alasan kesetaraan |
+| SMP-E01, SMP-P01, SMP-L01, SMP-T01 | Aljabar → Persamaan dan Pertidaksamaan Linier → persamaan linear satu variabel | https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/smp | Penerapan operasi setara, diagnosis kesalahan, pemodelan |
+
+**Penting:** Rumusan sasaran dan kode butir di atas merupakan **kode internal proyek**, bukan kode kompetensi resmi. Pemetaan baru menunjukkan kesesuaian **topik**; kesesuaian kedalaman asesmen, level kognitif, dan tuntutan TKA belum disahkan ahli.
 
 ## Daftar telaah independen
 - [ ] Kesetaraan luas keseluruhan terlihat jelas pada diagram SD.
