@@ -55,7 +55,7 @@ svg{width:100%;height:auto;background:#fff;border:1px solid #b8c9d8;border-radiu
 <label for="guideAnswer"><strong>Catatan penalaran (tersimpan hanya selama halaman terbuka)</strong></label>
 <textarea id="guideAnswer" rows="4" placeholder="Tuliskan dugaan, alasan, atau pertanyaanmu..."></textarea>
 <div class="row"><button id="guideCheck" type="button" aria-controls="guideFeedback">Periksa penalaran</button><button id="guideHint" type="button" aria-controls="guideHintText" aria-expanded="false">Tampilkan petunjuk</button><button id="guidePrev" type="button" disabled>Langkah sebelumnya</button><button id="guideNext" type="button">Langkah berikutnya</button></div>
-<p id="guideFeedback" class="hint" role="status" aria-live="polite" hidden></p><p id="guideHintText" class="hint" hidden></p>
+<p id="guideDiagnosis" class="note" role="status" aria-live="polite" hidden></p><p id="guideFeedback" class="hint" role="status" aria-live="polite" hidden></p><p id="guideHintText" class="hint" hidden></p>
 <p id="guideStatus" class="note" role="status" aria-live="polite"></p>
 </div>
 <p class="note">Catatan tiap langkah dipertahankan saat berpindah langkah, tetapi akan hilang saat halaman ditutup atau dimuat ulang. Tidak ada penyimpanan ke server maupun perangkat.</p>
@@ -102,11 +102,14 @@ const guideSteps=[
 ];
 let guideIndex=0;const guideNotes=['','',''];
 const guideFeedbackNotes=['','',''];
+const guideDiagnosisNotes=['','',''];
+const guideAttempts=[0,0,0];
 function guideRender(){
 const step=guideSteps[guideIndex];$('guideProgress').textContent='Langkah '+(guideIndex+1)+' dari '+guideSteps.length;
 $('guideTitle').textContent=step.title;$('guidePrompt').textContent=step.prompt;
 $('guideAnswer').value=guideNotes[guideIndex];$('guideHintText').textContent=step.hint;
 $('guideFeedback').textContent=guideFeedbackNotes[guideIndex];$('guideFeedback').hidden=!guideFeedbackNotes[guideIndex];
+$('guideDiagnosis').textContent=guideDiagnosisNotes[guideIndex];$('guideDiagnosis').hidden=!guideDiagnosisNotes[guideIndex];
 $('guideHintText').hidden=true;$('guideHint').setAttribute('aria-expanded','false');$('guideHint').textContent='Tampilkan petunjuk';
 $('guidePrev').disabled=guideIndex===0;$('guideNext').disabled=guideIndex===guideSteps.length-1;
 $('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Umpan balik tidak menentukan benar atau salah.';
@@ -117,7 +120,7 @@ if(!raw)return 'Tuliskan dulu pengamatan dan alasanmu. Bandingkan paling sedikit
 if(raw.length<18)return 'Penjelasanmu masih singkat. Tambahkan bukti dari grafik, tabel, atau nilai parameter; sistem belum dapat memeriksa kebenarannya.';
 // Pemeriksaan konservatif: hanya frasa eksplisit; bukan penilai benar/salah atau NLP semantik.
 const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
-const uncertainty=/(?:tidak yakin|belum yakin|ragu|mungkin|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
+const uncertainty=/(?:tidak yakin|belum yakin|ragu|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
 const incorrectA=/(?:a\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
 const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\s+diskret[^.!?;]{0,45}(?:kurva\s+kontinu|semua\s+bilangan\s+real))/.test(lower);
 if(negated||uncertainty)return 'Ada penyangkalan atau keraguan dalam tulisanmu. Sistem tidak dapat menentukan maksudnya dengan pasti. Tulis ulang dugaan dalam kalimat positif, lalu bandingkan dengan bukti grafik atau tabel.';
@@ -138,8 +141,31 @@ if(/\b(?:domain|diskret|real|titik)\b/.test(lower)&&/\b(?:range|kodomain|keluara
 return 'Kamu membahas domain dan keluaran. Periksa apakah range hanya berisi keluaran yang muncul dan apakah seluruh kodomain harus terpakai; ini bukan verifikasi jawaban.';
 return 'Bandingkan banyak titik pada domain diskret dengan kurva domain real, lalu bedakan kodomain yang dideklarasikan dari range yang dihasilkan.';
 }
-$('guideCheck').addEventListener('click',()=>{const feedback=guidedFeedback(guideIndex,guideNotes[guideIndex]);guideFeedbackNotes[guideIndex]=feedback;$('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;});
-$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;guideFeedbackNotes[guideIndex]='';$('guideFeedback').textContent='';$('guideFeedback').hidden=true});
+function diagnoseReasoning(step,text){
+const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID').replace(/\s+/g,' ');
+if(!raw||raw.length<18)return {kind:'INCOMPLETE',label:'Penjelasan belum cukup untuk dianalisis'};
+const uncertain=/(?:tidak yakin|belum yakin|ragu|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
+const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
+if(uncertain||negated)return {kind:'CLARIFICATION',label:'Perlu klarifikasi maksud pernyataan'};
+const incorrectA=/(?:a\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
+const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\s+diskret[^.!?;]{0,45}(?:kurva\s+kontinu|semua\s+bilangan\s+real))/.test(lower);
+if((step===0&&incorrectA)||(step===2&&incorrectRange))return {kind:'POSSIBLE_MISCONCEPTION',label:'Ada indikasi miskonsepsi yang perlu diuji'};
+return {kind:'UNVERIFIED',label:'Penalaran perlu dibuktikan, belum dinilai benar/salah'};
+}
+$('guideCheck').addEventListener('click',()=>{
+const step=guideIndex,raw=guideNotes[step],diagnosis=diagnoseReasoning(step,raw);
+guideAttempts[step]+=1;
+let feedback=guidedFeedback(step,raw);
+if(guideAttempts[step]>=2&&raw.trim().length>=18){
+const extra=step===0?' Bandingkan contoh a=1 dan a=−1 dengan b,c tetap; catat arah buka dan ekstrem pada domain real.':step===1?' Pilih b=0 dan b=2 dengan a tetap, lalu hitung −b/(2a) untuk keduanya.':' Gunakan tabel lima masukan, tuliskan seluruh keluaran berbeda, lalu bandingkan dengan kodomain ℝ.';
+feedback+=extra;
+}
+guideFeedbackNotes[step]=feedback;
+guideDiagnosisNotes[step]='Diagnosis sementara: '+diagnosis.label+'. Tahap bantuan '+(guideAttempts[step]>=2?'2':'1')+'; bukan nilai atau keputusan kebenaran.';
+$('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;
+$('guideDiagnosis').textContent=guideDiagnosisNotes[step];$('guideDiagnosis').hidden=false;
+});
+$('guideAnswer').addEventListener('input',()=>{guideNotes[guideIndex]=$('guideAnswer').value;guideFeedbackNotes[guideIndex]='';guideDiagnosisNotes[guideIndex]='';guideAttempts[guideIndex]=0;$('guideFeedback').textContent='';$('guideFeedback').hidden=true;$('guideDiagnosis').textContent='';$('guideDiagnosis').hidden=true});
 $('guideHint').addEventListener('click',()=>{const shown=$('guideHintText').hidden;$('guideHintText').hidden=!shown;$('guideHint').setAttribute('aria-expanded',String(shown));$('guideHint').textContent=shown?'Sembunyikan petunjuk':'Tampilkan petunjuk'});
 for(const [id,delta] of [['guidePrev',-1],['guideNext',1]])$(id).addEventListener('click',()=>{const next=guideIndex+delta;if(next<0||next>=guideSteps.length)return;guideIndex=next;guideRender();$('guideTitle').focus()});
 guideRender();
