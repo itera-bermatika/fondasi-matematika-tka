@@ -28,7 +28,7 @@ class PostRemediation(unittest.TestCase):
 
     def test_smp_diagnosis_synchronized(self):
         for text in (self.page, self.lesson, self.rubric):
-            self.assertIn("2x = 14", text)
+            self.assertRegex(text, r"2x\\s*=\\s*14")
         self.assertIn("Identifikasi kesalahan", self.page)
         self.assertIn("prinsip kesetaraan", self.page)
 
