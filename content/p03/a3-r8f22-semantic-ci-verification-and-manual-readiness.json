@@ -1,0 +1,68 @@
+{
+  "stage": "P03-A3-R8F22",
+  "title": "Semantic math CI verification and manual accessibility audit readiness",
+  "tested_commit": "767445e4ae4979dbc4e76b61eb829c77ea40870b",
+  "verified_evidence": {
+    "push": {
+      "run_id": 51266482284,
+      "job_conclusion": "success",
+      "artifact_id": 17635420399
+    },
+    "pull_request": {
+      "run_id": 51266492611,
+      "job_conclusion": "success",
+      "artifact_id": 17633319181
+    },
+    "source": "GitHub Actions jobs and push log output inspected; artifact metadata checked, screenshots not opened in this stage"
+  },
+  "automated_results": {
+    "configurations": [
+      "mobile-360",
+      "desktop-1280",
+      "mobile-360-zoom-200"
+    ],
+    "passed": 3,
+    "total": 3,
+    "failures": 0,
+    "regionNamesValid": true,
+    "mathStructureValid": true,
+    "keyboardOrderValid": true,
+    "keyboardPanValid": true,
+    "reverseFocus": true,
+    "exerciseAnswerLeaked": false,
+    "jsErrors": 0,
+    "meaning": "DOM assertions, not verified NVDA/VoiceOver pronunciation or mathematical comprehension"
+  },
+  "manual_readiness": {
+    "guided_instructions": "content/p03/a3-r8f20-guided-manual-accessibility-test.md",
+    "checklist": "content/p03/a3-r8f18-manual-accessibility-execution-checklist.md",
+    "evidence_register": "content/p03/a3-r8f19-manual-audit-evidence-record.json",
+    "tests_required": 16,
+    "tests_executed": 0,
+    "tester_assigned": false,
+    "native_zoom": "NOT_TESTED",
+    "screen_reader": "NOT_TESTED",
+    "human_keyboard": "NOT_TESTED",
+    "student_sessions": 0,
+    "academic_signoff": "PENDING"
+  },
+  "risks": [
+    "Native browser zoom at 200% and 400% is not the CSS zoom simulation used in CI.",
+    "Mathematical speech and user comprehension require human assistive-technology testing.",
+    "Four distinct ARIA labels are checked in DOM, but announced behavior is not checked.",
+    "Accessible preview harness is not yet validated as student-facing renderer."
+  ],
+  "next_actions": [
+    "Assign named local accessibility tester and record nonidentifying tester code, device, OS and browser versions.",
+    "Run Z01-Z06, K01-K05 and S01-S05 and record evidence, failures and remediation.",
+    "Do not store identifiable student data or consent forms in public repository.",
+    "Obtain independent academic signoff and conduct consenting learner tests before publication."
+  ],
+  "decision": {
+    "automated_semantic_ci": "PASS",
+    "manual_audit": "NOT_TESTED",
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  }
+}
