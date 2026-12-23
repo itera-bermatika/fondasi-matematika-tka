@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "stage": "P03-A3-R6C",
+  "version": "0.4.0",
+  "stage": "P03-A3-R6I",
   "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
   "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
   "source_distinction": {
@@ -16,7 +16,7 @@
       "subelement_id": "sd-s01",
       "title": "Bilangan Rasional",
       "learning_objective_draft": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
-      "content_scope_draft": "Pecahan senilai; perbandingan/pengurutan pecahan; pecahan-desimal-persen; operasi bilangan cacah; penjumlahan/pengurangan pecahan; perkalian/pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB.",
+      "content_scope_draft": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
       "sequence_within_level": 1,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -47,7 +47,7 @@
       "subelement_id": "sd-s02",
       "title": "Objek Geometri",
       "learning_objective_draft": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
-      "content_scope_draft": "Konstruksi bangun ruang dan visualisasi spasial (depan, atas, samping); bangun datar segitiga, segiempat, segibanyak; bangun ruang kubus, balok, gabungannya.",
+      "content_scope_draft": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
       "sequence_within_level": 2,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -574,7 +574,7 @@
       "subelement_id": "sma_wajib-s05",
       "title": "Objek Geometri",
       "learning_objective_draft": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
-      "content_scope_draft": "Hubungan dua sudut, garis dan bidang; hubungan objek pada bangun datar/ruang; kesebangunan atau kekongruenan bangun datar; Pythagoras. Bentuk sesuai batasan tabel Perkaban 45/2025 h.16.",
+      "content_scope_draft": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
       "sequence_within_level": 19,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
