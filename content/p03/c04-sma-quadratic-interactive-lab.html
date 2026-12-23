@@ -152,14 +152,26 @@ const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|k
 if((step===0&&incorrectA)||(step===2&&incorrectRange))return {kind:'POSSIBLE_MISCONCEPTION',label:'Ada indikasi miskonsepsi yang perlu diuji'};
 return {kind:'UNVERIFIED',label:'Penalaran perlu dibuktikan, belum dinilai benar/salah'};
 }
+function remedialPrompt(step,kind,level){
+const base={
+INCOMPLETE:['Mulai dengan menuliskan parameter yang kamu ubah dan satu hal yang kamu amati.','Buat dua baris pengamatan: keadaan awal, keadaan setelah parameter diubah; sebutkan apa yang tetap.'],
+CLARIFICATION:['Pilih satu dugaan yang ingin kamu uji dan tulis sebagai kalimat yang tidak ambigu.','Pisahkan kalimat menjadi dugaan, contoh penguji, dan bukti yang kamu temukan.'],
+POSSIBLE_MISCONCEPTION:[
+'Jangan langsung menyimpulkan. Bandingkan dugaanmu dengan satu contoh yang dapat menyangkalnya.',
+step===0?'Gunakan a=1 dan a=−1, b=c=0. Catat arah buka serta jenis ekstrem masing-masing tanpa menebak dari istilah.':
+'Gunakan domain {0,1,2} dan kodomain ℝ pada f(x)=x². Daftarkan keluaran yang muncul; apakah semua bilangan real muncul?'
+],
+UNVERIFIED:['Tambahkan bukti numerik atau grafik yang mendukung dugaanmu.','Uji satu contoh kedua yang berbeda dan jelaskan apakah dugaanmu masih berlaku.']
+};
+const options=base[kind]||base.UNVERIFIED;
+if(kind==='UNVERIFIED'&&step===1&&level>=2)return 'Pertahankan a=1 dan c=0; bandingkan b=0 dan b=2. Hitung −b/(2a), lalu cocokkan dengan garis simetri.';
+return options[level>=2?1:0];
+}
 $('guideCheck').addEventListener('click',()=>{
 const step=guideIndex,raw=guideNotes[step],diagnosis=diagnoseReasoning(step,raw);
 guideAttempts[step]+=1;
 let feedback=guidedFeedback(step,raw);
-if(guideAttempts[step]>=2&&raw.trim().length>=18){
-const extra=step===0?' Bandingkan contoh a=1 dan a=−1 dengan b,c tetap; catat arah buka dan ekstrem pada domain real.':step===1?' Pilih b=0 dan b=2 dengan a tetap, lalu hitung −b/(2a) untuk keduanya.':' Gunakan tabel lima masukan, tuliskan seluruh keluaran berbeda, lalu bandingkan dengan kodomain ℝ.';
-feedback+=extra;
-}
+feedback+=' '+remedialPrompt(step,diagnosis.kind,guideAttempts[step]);
 guideFeedbackNotes[step]=feedback;
 guideDiagnosisNotes[step]='Diagnosis sementara: '+diagnosis.label+'. Tahap bantuan '+(guideAttempts[step]>=2?'2':'1')+'; bukan nilai atau keputusan kebenaran.';
 $('guideFeedback').textContent=feedback;$('guideFeedback').hidden=false;
