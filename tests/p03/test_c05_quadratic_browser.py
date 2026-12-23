@@ -1,0 +1,71 @@
+"""P03-C05 browser validation. Run with python -m unittest tests/p03/test_c05_quadratic_browser.py after installing playwright and Chromium."""
+import pathlib
+import unittest
+from playwright.sync_api import sync_playwright
+
+URL = (pathlib.Path(__file__).resolve().parents[2] / "content/p03/c04-sma-quadratic-interactive-lab.html").as_uri()
+
+
+class QuadraticBrowserTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch(headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.pw.stop()
+
+    def setUp(self):
+        self.page = self.browser.new_page(viewport={"width": 1280, "height": 800})
+        self.errors = []
+        self.page.on("pageerror", lambda error: self.errors.append(str(error)))
+        self.page.goto(URL)
+
+    def tearDown(self):
+        self.assertEqual(self.errors, [])
+        self.page.close()
+
+    def test_default_function(self):
+        self.assertEqual(self.page.locator("#symText").inner_text(), "x = 2")
+        self.assertEqual(self.page.locator("#vertexText").inner_text(), "(2, −1)")
+        self.assertEqual(self.page.locator("#rangeText").inner_text(), "[−1, ∞)")
+        self.assertEqual(self.page.locator("#codomainText").inner_text(), "ℝ")
+        self.assertEqual(self.page.locator("#values td:nth-child(2)").all_inner_texts(), ["3", "0", "−1", "0", "3"])
+        self.assertTrue(self.page.locator("#curve").get_attribute("d").startswith("M"))
+
+    def test_downward_parabola(self):
+        for selector, value in [("#a", "-1"), ("#b", "4"), ("#c", "-3")]:
+            self.page.locator(selector).evaluate("(el,v)=>{el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}))}", value)
+        self.assertEqual(self.page.locator("#vertexText").inner_text(), "(2, 1)")
+        self.assertEqual(self.page.locator("#rangeText").inner_text(), "(−∞, 1]")
+        self.assertIn("Ke bawah", self.page.locator("#openingText").inner_text())
+
+    def test_discrete_domain_is_not_curve(self):
+        self.page.locator("#domain").select_option("sample")
+        self.assertEqual(self.page.locator("#rangeText").inner_text(), "{−1, 0, 3}")
+        self.assertEqual(self.page.locator("#curve").get_attribute("d"), "")
+        self.assertEqual(self.page.locator("#samples circle").count(), 5)
+        self.assertEqual(self.page.locator("#codomainText").inner_text(), "ℝ")
+
+    def test_zero_a_is_rejected(self):
+        self.page.locator("#a").evaluate("(el)=>{el.value='0';el.dispatchEvent(new Event('input',{bubbles:true}))}")
+        self.assertNotEqual(self.page.locator("#a").input_value(), "0")
+        self.assertEqual(self.page.locator("#vertexText").inner_text(), "(2, −1)")
+
+    def test_reset_and_keyboard(self):
+        self.page.locator("#b").fill("2")
+        self.page.locator("#reset").click()
+        self.assertEqual(self.page.locator("#b").input_value(), "-4")
+        self.assertEqual(self.page.locator("#domain").input_value(), "real")
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "a")
+
+    def test_mobile_no_horizontal_overflow(self):
+        self.page.set_viewport_size({"width": 375, "height": 812})
+        self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
+        self.assertTrue(self.page.locator("#plot").is_visible())
+
+
+if __name__ == "__main__":
+    unittest.main()
