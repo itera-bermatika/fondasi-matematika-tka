@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7H",
+  "audited_commit": "96110a45ba43f3bd04c91f5f58ef00e1cd675f28",
+  "ci": {
+    "push": {
+      "run_id": 51248170213,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "pull_request": {
+      "run_id": 51248178532,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "scope": "workflow completion and exit status; individual assertion logs not separately inspected"
+  },
+  "crosswalk": {
+    "r7d": "a3-r7d-secure-review-intake-and-decision-design.json",
+    "r7g": "a3-r7g-secure-review-architecture-and-acceptance.json",
+    "verified_consistencies": [
+      "R7D requires private intake; R7G separates GitHub Pages and private service",
+      "R7D human academic approver maps to R7G ACADEMIC_APPROVER",
+      "R7D evidence and identity verifiers map to R7G dedicated roles",
+      "R7D prohibits self-approval and CI-based approval; R7G repeats both safeguards",
+      "R7D DO_NOT_FREEZE and R7G academic_freeze DO_NOT_FREEZE",
+      "R7G real_review_intake BLOCKED; R7D is design only"
+    ],
+    "gaps": [
+      {
+        "id": "G01",
+        "severity": "BLOCKING_FOR_PRODUCTION",
+        "finding": "No institutional owner or deployment approval assigned",
+        "remedy": "Name technical and academic owners and secure institutional approval"
+      },
+      {
+        "id": "G02",
+        "severity": "BLOCKING_FOR_PRODUCTION",
+        "finding": "R7D state machine has no defined correction/re-submission transitions from INCOMPLETE or REVISE_REQUESTED",
+        "remedy": "Specify immutable revision-based resubmission and identity/evidence re-verification"
+      },
+      {
+        "id": "G03",
+        "severity": "BLOCKING_FOR_PRODUCTION",
+        "finding": "R7D abstract actor 'intake' is not mapped to an authenticated service principal in R7G RBAC",
+        "remedy": "Specify machine identity, authorization, and scoped intake permissions"
+      },
+      {
+        "id": "G04",
+        "severity": "BLOCKING_FOR_PRODUCTION",
+        "finding": "R7G lists security acceptance criteria but no implemented service, test evidence, or verified private storage",
+        "remedy": "Implement controls and independently validate AC01–AC10"
+      },
+      {
+        "id": "G05",
+        "severity": "BLOCKING_FOR_PRODUCTION",
+        "finding": "No verified binding between a human signature, exact source text, artifact digest and authority decision",
+        "remedy": "Specify signature custody, digest provenance, and dual verification"
+      }
+    ]
+  },
+  "status": {
+    "technical_ci": "PASS",
+    "design_consistency": "CONSISTENT_WITH_DOCUMENTED_GAPS",
+    "production_readiness": "NOT_READY",
+    "real_review_intake": "BLOCKED",
+    "normative_signoffs": 0,
+    "edge_signoffs": 0,
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "recommended_next": "R7I — close architecture gaps in the design and define security verification matrix; no production intake or academic freeze"
+}
