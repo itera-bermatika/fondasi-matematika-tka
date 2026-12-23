@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "stage": "P03-A3-R6I",
+  "version": "0.4.0",
+  "stage": "P03-A3-R6J",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -112,7 +112,7 @@
       "id": "smp-s01",
       "source": "Perkaban 47/2025 halaman tercetak 21",
       "editorial_competency": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
-      "editorial_scope": "Jenis, sifat dan operasi bilangan real; perbandingan senilai/berbalik nilai; bilangan berpangkat bulat, bentuk akar dan notasi ilmiah sesuai tabel SMP.",
+      "editorial_scope": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
       "source_scope_summary": "Perbandingan dan operasi bilangan, estimasi, faktorisasi prima, rasio, senilai/berbalik nilai; catatan jenis bilangan.",
       "source_boundary_summary": null,
       "source_page_checked": true,
@@ -124,10 +124,18 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Verify estimation, prime factorization, and ratio against full source row; editorial coverage may omit details.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 47/2025",
+        "printed_page": 21,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      }
     },
     {
       "id": "smp-s02",
@@ -322,9 +330,9 @@
       "id": "sma_wajib-s01",
       "source": "Perkaban 45/2025 halaman tercetak 14",
       "editorial_competency": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
-      "editorial_scope": "Jenis/sifat bilangan real dan operasi; bilangan berpangkat serta sifat operasi sesuai tabel SMA wajib.",
+      "editorial_scope": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
       "source_scope_summary": "Jenis dan sifat bilangan; operasi bilangan dan sifat komutatif, asosiatif, distributif.",
-      "source_boundary_summary": "Bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "source_boundary_summary": "bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
@@ -334,10 +342,18 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Check exact restriction on powers and real-number types.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 14,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      }
     },
     {
       "id": "sma_wajib-s02",
@@ -579,9 +595,9 @@
       "id": "sma_lanjut-s03",
       "source": "Perkaban 45/2025 halaman tercetak 27",
       "editorial_competency": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
-      "editorial_scope": "Domain, kodomain, range, grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri; polinom derajat maksimum 4; basis eksponensial bilangan asli.",
+      "editorial_scope": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
       "source_scope_summary": "Domain/kodomain/range/grafik tujuh keluarga fungsi; polinom orde maksimal 4, basis eksponensial bilangan asli.",
-      "source_boundary_summary": null,
+      "source_boundary_summary": "fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
@@ -591,10 +607,18 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Verify exact seven function classes and natural-number exponential bases.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 27,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      }
     },
     {
       "id": "sma_lanjut-s04",
@@ -663,9 +687,9 @@
       "id": "sma_lanjut-s07",
       "source": "Perkaban 45/2025 halaman tercetak 28",
       "editorial_competency": "Menggunakan konsep limit dalam penyelesaian masalah.",
-      "editorial_scope": "Limit fungsi aljabar dan trigonometri yang dapat diselesaikan tanpa Teorema L’Hôpital.",
+      "editorial_scope": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
       "source_scope_summary": "Limit fungsi aljabar/trigonometri; tanpa Teorema L’Hôpital.",
-      "source_boundary_summary": null,
+      "source_boundary_summary": "limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
@@ -675,10 +699,18 @@
       "r6h_discrepancy": {
         "category": "CHECK_DETAIL",
         "note": "Confirm exact form of limits and exclusions; no L'Hopital.",
-        "resolution": "REVIEW_REQUIRED",
+        "resolution": "EDITORIAL_SCOPE_CORRECTED_SOURCE_CHECKED_SIGNOFF_PENDING",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6j_source_check": {
+        "document": "Perkaban 45/2025",
+        "printed_page": 28,
+        "method": "pdftotext -layout, direct official table reading",
+        "editorial_scope_corrected": true,
+        "verbatim_full_row_verified": false,
+        "academic_signoff": false
+      }
     }
   ],
   "integrity": {
@@ -716,5 +748,11 @@
     "remaining_explicit_detail_checks": 4,
     "verbatim_verified": 0,
     "academic_signoff": 0
+  },
+  "r6j_summary": {
+    "remaining_four_detail_issues_source_checked_and_corrected": 4,
+    "full_verbatim_rows_verified": 0,
+    "independent_signoff": 0,
+    "freeze_decision": "DO_NOT_FREEZE"
   }
 }
