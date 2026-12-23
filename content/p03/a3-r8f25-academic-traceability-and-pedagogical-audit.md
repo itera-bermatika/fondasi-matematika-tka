@@ -3,7 +3,7 @@
 **Status: DRAFT / REVIEW_REQUIRED / DO_NOT_FREEZE / NO_GO.**
 
 ## Metode dan batasan
-Pemeriksaan ini menggunakan konten yang benar-benar tampil dalam `a3-r8f5-visual-test-harness.html`, temuan `a3-r8f24-pilot-hardening-review.md`, serta protokol `a3-r8f18-manual-accessibility-execution-checklist.md`. **Dokumen kompetensi/indikator asesmen TKA resmi belum berhasil diverifikasi dalam sesi ini.** Karena itu, kolom kompetensi di bawah adalah **usulan pemetaan internal**, bukan klaim kesesuaian resmi. Tidak ada signoff ahli.
+Pemeriksaan ini menggunakan konten yang benar-benar tampil dalam `a3-r8f5-visual-test-harness.html`, temuan `a3-r8f24-pilot-hardening-review.md`, serta protokol `a3-r8f18-manual-accessibility-execution-checklist.md`. **Kerangka asesmen resmi telah ditemukan pada laman Pusmendik** (rujukan di bagian F). Kolom calon indikator tetap merupakan **rumusan operasional internal**, bukan kode indikator resmi; keterkaitan topik kini didukung matriks resmi, tetapi kualitas unit dan validasi ahli belum dinyatakan lulus. Tidak ada signoff ahli.
 
 ## A. Matriks keterlacakan calon indikator
 
@@ -49,17 +49,30 @@ Pemeriksaan ini menggunakan konten yang benar-benar tampil dalam `a3-r8f5-visual
 ## D. Bukti yang harus dilengkapi untuk alignment resmi
 | Elemen | SD | SMP |
 |---|---|---|
-| Nama dan versi dokumen kerangka asesmen resmi | BELUM_DIVERIFIKASI | BELUM_DIVERIFIKASI |
-| Kode domain/elemen/kompetensi resmi | BELUM_DIVERIFIKASI | BELUM_DIVERIFIKASI |
-| Rumusan indikator yang dikutip/dirujuk | BELUM_DIVERIFIKASI | BELUM_DIVERIFIKASI |
+| Nama dan versi dokumen kerangka asesmen resmi | Laman matriks Pusmendik SD ditemukan; versi dokumen tidak tertera dalam kutipan yang diperiksa | Laman matriks Pusmendik SMP ditemukan; versi dokumen tidak tertera dalam kutipan yang diperiksa |
+| Kode domain/elemen/kompetensi resmi | Elemen Bilangan; sub-elemen Bilangan Rasional; tidak ada kode unik yang diverifikasi | Elemen Aljabar; sub-elemen Persamaan dan Pertidaksamaan Linier; tidak ada kode unik yang diverifikasi |
+| Rumusan indikator yang dikutip/dirujuk | Cakupan pecahan senilai dengan gambar dan simbol, terverifikasi | Cakupan persamaan linear satu variabel, terverifikasi |
 | Pemetaan ke unit, contoh dan latihan | USULAN_INTERNAL | USULAN_INTERNAL |
 | Nama/kode reviewer dan tanggal signoff | PENDING | PENDING |
 | Hasil uji siswa dan perbaikan | PENDING | PENDING |
 
+## F. Verifikasi terhadap matriks resmi Pusmendik (R8F26)
+
+**Sumber primer resmi:**
+- SD: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/sd/matematika — Matriks Asesmen, baris **1**, elemen **Bilangan**, sub-elemen **Bilangan Rasional**, mencantumkan cakupan **pecahan senilai menggunakan gambar dan simbol matematika**.
+- SMP: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/smp — Matriks Asesmen, baris **2**, elemen **Aljabar**, sub-elemen **Persamaan dan Pertidaksamaan Linier**, mencantumkan **persamaan linear satu variabel**.
+
+| Unit | Pemetaan topik terhadap cakupan resmi | Hasil | Batas klaim |
+|---|---|---|---|
+| SD pecahan senilai (SD-P01, SD-P02, SD-C01, SD-L02) | Bilangan → Bilangan Rasional → pecahan senilai menggunakan gambar dan simbol matematika | **TOPIC_MATCH_VERIFIED** | Bukan verifikasi kualitas visual, kedalaman kompetensi, atau signoff akademik. |
+| SMP operasi setara (SMP-E01) | Aljabar → Persamaan dan Pertidaksamaan Linier → persamaan linear satu variabel | **TOPIC_MATCH_VERIFIED** | Contoh prosedural belum cukup membuktikan cakupan aplikasi, penalaran, dan pemecahan masalah. |
+
+**Catatan:** Nomor 1 dan 2 di atas adalah **nomor baris matriks asesmen**, bukan kode kompetensi nasional yang unik. Pemetaan indikator rinci dan level kognitif tiap latihan memerlukan penelaahan ahli. Tidak menyalin soal resmi maupun mengklaim contoh percontohan sebagai soal TKA resmi.
+
 ## E. Keputusan
 - **Audit konsep awal:** tidak ditemukan kesalahan aritmetika/aljabar pada ekspresi yang diperiksa.
 - **Audit pedagogis:** temuan dan rekomendasi dicatat; belum divalidasi oleh reviewer independen.
-- **Alignment TKA resmi:** NOT_VERIFIED. Tidak boleh ditafsirkan sebagai PASS.
+- **Alignment topik dengan matriks TKA resmi:** TOPIC_MATCH_VERIFIED untuk kedua unit berdasarkan sumber primer Pusmendik. **Alignment kompetensi secara menyeluruh dan validasi akademik:** PENDING; bukan PASS.
 - **Aksesibilitas:** pengujian manual belum lengkap; pembacaan pecahan NVDA belum diuji ulang setelah remediasi.
 - **Freeze/publikasi:** DO_NOT_FREEZE / NO_GO.
 - **Cabang:** `feature/p03-a2c-academic-traceability`; jangan merge `main` tanpa persetujuan eksplisit.
