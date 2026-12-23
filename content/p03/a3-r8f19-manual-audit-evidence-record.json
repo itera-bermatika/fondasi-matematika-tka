@@ -1,0 +1,143 @@
+{
+  "stage": "P03-A3-R8F19",
+  "title": "Manual accessibility audit evidence register",
+  "status": "AWAITING_HUMAN_EXECUTION",
+  "source_checklist": "content/p03/a3-r8f18-manual-accessibility-execution-checklist.md",
+  "target": "content/p03/a3-r8f5-visual-test-harness.html",
+  "tester_code": null,
+  "execution_date": null,
+  "device": null,
+  "os": null,
+  "browser_and_version": null,
+  "assistive_technology_and_version": null,
+  "test_cases": [
+    {
+      "id": "Z01",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "Z02",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "Z03",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "Z04",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "Z05",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "Z06",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "K01",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "K02",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "K03",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "K04",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "K05",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "S01",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "S02",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "S03",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "S04",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    },
+    {
+      "id": "S05",
+      "result": "NOT_TESTED",
+      "evidence_reference": null,
+      "notes": null
+    }
+  ],
+  "source_inspection_findings": [
+    {
+      "id": "R8F19-OBS-01",
+      "type": "STATIC_CODE_OBSERVATION",
+      "severity": "REVIEW_REQUIRED",
+      "finding": "All four keyboard-focusable diagram regions share the same aria-label ('Ilustrasi matematika, dapat digeser horizontal'); screen-reader context may be ambiguous.",
+      "verification": "Read actual harness HTML; no screen-reader run performed.",
+      "recommended_action": "Use distinct region names associated with each section heading and validate manually."
+    },
+    {
+      "id": "R8F19-OBS-02",
+      "type": "STATIC_CODE_OBSERVATION",
+      "severity": "REVIEW_REQUIRED",
+      "finding": "Mathematical expressions are plain-text spans such as '6/8 = 3/4' and '2x + 6 = 14'; pronunciation and meaning by assistive technology remain unverified.",
+      "verification": "Read actual harness HTML; no screen-reader run performed.",
+      "recommended_action": "Have NVDA/VoiceOver users check announcements and comprehension; adjust accessible mathematical wording if necessary."
+    }
+  ],
+  "human_test_findings": [],
+  "gate": {
+    "mandatory_test_count": 16,
+    "executed_count": 0,
+    "passed_count": 0,
+    "failed_count": 0,
+    "manual_accessibility": "NOT_TESTED",
+    "native_zoom": "NOT_TESTED",
+    "screen_reader": "NOT_TESTED",
+    "human_keyboard": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "privacy": "No personal data, identifiable participant notes or raw recordings in public repository."
+}
