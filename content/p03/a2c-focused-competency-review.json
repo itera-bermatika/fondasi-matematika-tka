@@ -1,0 +1,81 @@
+{
+  "version": "0.1",
+  "status": "PRELIMINARY_ITEM_REVIEW_NOT_FROZEN",
+  "source": "uploaded Perkaban 45/2025 PDF, printed pages",
+  "scope": "Selected high-value indicators; other rows remain pending",
+  "case_count": 9,
+  "cases": [
+    {
+      "dataset_id": "sma-smk-matematika",
+      "indicator_number": 1,
+      "decision": "requires-scope-justification",
+      "normative_reference": "Perkaban 45/2025, Matematika Wajib, Bilangan Real, hlm. 14–15",
+      "basis": "Normative table lists kinds/properties of numbers and arithmetic operations; set union/intersection is not explicitly named in this subelement.",
+      "action": "Academic reviewer must justify sets as representation of number sets or mark out-of-scope; do not infer match from portal label."
+    },
+    {
+      "dataset_id": "sma-smk-matematika",
+      "indicator_number": 14,
+      "decision": "topic-aligned-boundary-check",
+      "normative_reference": "Perkaban 45/2025, Matematika Wajib, Transformasi Geometri, hlm. 16–17",
+      "basis": "Normative scope explicitly includes compositions of point transformations (translation, reflection, rotation, dilation).",
+      "action": "Verify original item uses point coordinates and allowed composition."
+    },
+    {
+      "dataset_id": "sma-smk-matematika",
+      "indicator_number": 20,
+      "decision": "topic-aligned-element-relabel",
+      "normative_reference": "Perkaban 45/2025, Matematika Wajib, Trigonometri, hlm. 17",
+      "basis": "Normative Trigonometri is a separate element with subelement Perbandingan Trigonometri.",
+      "action": "Keep portal element separately; normative element must be Trigonometri."
+    },
+    {
+      "dataset_id": "sma-smk-matematika",
+      "indicator_number": 22,
+      "decision": "topic-aligned",
+      "normative_reference": "Perkaban 45/2025, Matematika Wajib, Data, hlm. 17–18",
+      "basis": "Normative Data includes counting rules: addition, multiplication, permutations and combinations.",
+      "action": "Do not reclassify counting rules to Peluang merely by intuition."
+    },
+    {
+      "dataset_id": "sma-smk-matematika",
+      "indicator_number": 25,
+      "decision": "topic-aligned",
+      "normative_reference": "Perkaban 45/2025, Matematika Wajib, Peluang, hlm. 18",
+      "basis": "Normative Peluang explicitly includes compound events.",
+      "action": "Review item-level event model and assumptions."
+    },
+    {
+      "dataset_id": "sma-smk-matematika-lanjut",
+      "indicator_number": 1,
+      "decision": "topic-aligned-boundary-check",
+      "normative_reference": "Perkaban 45/2025, Matematika Lanjut, Matriks, hlm. 26",
+      "basis": "Determinant/inverse matrices are limited to 2×2 or 3×3 with real entries.",
+      "action": "Confirm item is 2×2 and real entries."
+    },
+    {
+      "dataset_id": "sma-smk-matematika-lanjut",
+      "indicator_number": 5,
+      "decision": "topic-aligned-boundary-check",
+      "normative_reference": "Perkaban 45/2025, Matematika Lanjut, Polinomial, hlm. 27",
+      "basis": "Normative polynomial degree at most 4, real coefficients.",
+      "action": "Check cubic polynomial and coefficient domain."
+    },
+    {
+      "dataset_id": "sma-smk-matematika-lanjut",
+      "indicator_number": 9,
+      "decision": "topic-aligned-boundary-check",
+      "normative_reference": "Perkaban 45/2025, Matematika Lanjut, Fungsi, hlm. 27",
+      "basis": "Normative exponential function has natural-number base.",
+      "action": "Check whether growth model base satisfies explicit restriction."
+    },
+    {
+      "dataset_id": "sma-smk-matematika-lanjut",
+      "indicator_number": 12,
+      "decision": "topic-aligned-boundary-check",
+      "normative_reference": "Perkaban 45/2025, Matematika Lanjut, Vektor, hlm. 27",
+      "basis": "Normative vector components at most three.",
+      "action": "Check 3D diagonal vector representation."
+    }
+  ]
+}
