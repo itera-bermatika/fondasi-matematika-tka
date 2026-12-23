@@ -1,0 +1,155 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R7D",
+  "status": "DESIGN_ONLY_NO_REAL_REVIEW_SUBMITTED",
+  "sources": {
+    "normative_template": "a3-r7a-normative-review-form.csv",
+    "edge_template": "a3-r7a-prerequisite-review-form.csv",
+    "baseline_packet": "a3-r6u-independent-academic-review-packet.json"
+  },
+  "separation": {
+    "template": "Immutable reference and blank review fields; never overwritten by submissions",
+    "submission": "Private intake, unique submission ID, immutable revision and evidence references; never committed with personal signatures to public repo",
+    "verification": "Independent source/evidence and reviewer-authenticity checks by authorized personnel",
+    "decision": "Explicit academic authority records approval or revision with audit trail; no CI-based approval",
+    "publication": "Only approved non-sensitive editorial updates via separate controlled PR"
+  },
+  "states": [
+    "NOT_SUBMITTED",
+    "RECEIVED_UNVERIFIED",
+    "INCOMPLETE",
+    "EVIDENCE_CHECK_PENDING",
+    "IDENTITY_CHECK_PENDING",
+    "READY_FOR_ACADEMIC_DECISION",
+    "REVISE_REQUESTED",
+    "REJECTED",
+    "APPROVED_BY_AUTHORITY"
+  ],
+  "transition_rules": [
+    {
+      "from": "NOT_SUBMITTED",
+      "to": "RECEIVED_UNVERIFIED",
+      "actor": "intake",
+      "requires": [
+        "submission_id",
+        "record_id",
+        "kind",
+        "submission_timestamp",
+        "artifact_digest"
+      ]
+    },
+    {
+      "from": "RECEIVED_UNVERIFIED",
+      "to": "INCOMPLETE",
+      "actor": "validator",
+      "requires": [
+        "missing_fields_report"
+      ]
+    },
+    {
+      "from": "RECEIVED_UNVERIFIED",
+      "to": "EVIDENCE_CHECK_PENDING",
+      "actor": "validator",
+      "requires": [
+        "schema_valid",
+        "record_id_in_baseline"
+      ]
+    },
+    {
+      "from": "EVIDENCE_CHECK_PENDING",
+      "to": "IDENTITY_CHECK_PENDING",
+      "actor": "evidence_verifier",
+      "requires": [
+        "source_checked",
+        "evidence_verified",
+        "verification_record"
+      ]
+    },
+    {
+      "from": "IDENTITY_CHECK_PENDING",
+      "to": "READY_FOR_ACADEMIC_DECISION",
+      "actor": "authorized_identity_verifier",
+      "requires": [
+        "reviewer_authenticated",
+        "identity_verification_record"
+      ]
+    },
+    {
+      "from": "READY_FOR_ACADEMIC_DECISION",
+      "to": "APPROVED_BY_AUTHORITY",
+      "actor": "authorized_academic_approver",
+      "requires": [
+        "explicit_decision",
+        "decision_timestamp",
+        "approver_identity",
+        "decision_evidence",
+        "separation_of_duties"
+      ]
+    },
+    {
+      "from": "READY_FOR_ACADEMIC_DECISION",
+      "to": "REVISE_REQUESTED",
+      "actor": "authorized_academic_approver",
+      "requires": [
+        "specific_revisions",
+        "decision_timestamp"
+      ]
+    },
+    {
+      "from": "READY_FOR_ACADEMIC_DECISION",
+      "to": "REJECTED",
+      "actor": "authorized_academic_approver",
+      "requires": [
+        "rejection_reason",
+        "decision_timestamp"
+      ]
+    }
+  ],
+  "invariants": [
+    "Submission fields alone never set APPROVED_BY_AUTHORITY",
+    "CI only validates structure and policies; never authenticates reviewer or approves",
+    "Reviewer and approver must be distinct persons",
+    "All signed artifacts and personal identities stored outside public GitHub with access controls",
+    "All audit events append-only and include timestamp, actor, old/new status, evidence digest",
+    "Global blocking prerequisite never enabled by an edge reviewer decision alone",
+    "Freeze gate remains DO_NOT_FREEZE until separate project-wide explicit authorization"
+  ],
+  "review_submission_schema": {
+    "submission_id": "string unique",
+    "kind": "NORMATIVE|PREREQUISITE",
+    "record_id": "existing normative ID or edge ID",
+    "baseline_version": "string",
+    "reviewer_reference": "private opaque ID",
+    "review_payload_reference": "private restricted URI or record ID",
+    "evidence_reference": "private restricted reference",
+    "artifact_sha256": "hex digest",
+    "submitted_at": "ISO-8601 timestamp",
+    "state": "RECEIVED_UNVERIFIED"
+  },
+  "verification_schema": {
+    "submission_id": "string",
+    "source_verified": "boolean",
+    "evidence_verified": "boolean",
+    "reviewer_authenticated": "boolean",
+    "verifier_reference": "private ID",
+    "verification_timestamp": "ISO-8601",
+    "discrepancies": "array",
+    "state": "pending/ready"
+  },
+  "decision_schema": {
+    "submission_id": "string",
+    "authority_reference": "private ID distinct from reviewer",
+    "decision": "APPROVE|REVISE|REJECT",
+    "decision_timestamp": "ISO-8601",
+    "decision_evidence_reference": "private reference",
+    "signed_decision_digest": "sha256",
+    "publication_authorized": "boolean (separate gate)"
+  },
+  "review_counts": {
+    "normative_expected": 31,
+    "edge_expected": 39,
+    "verified": 0,
+    "approved": 0
+  },
+  "freeze": "DO_NOT_FREEZE"
+}
