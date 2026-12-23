@@ -1,0 +1,127 @@
+{
+  "stage": "P03-A3-R8E2",
+  "version": "0.1.0",
+  "title": "Comparative audit of two pilot units and production template readiness",
+  "sources": [
+    "content/p03/a3-r8d4-pilot-unit-sd-fractions-complete-draft.json",
+    "content/p03/a3-r8e-second-pilot-smp-linear-equations.json",
+    "content/p03/a3-r8d6-visual-media-and-unit-template-standard.json"
+  ],
+  "comparison": [
+    {
+      "id": "sd-s01-v2-u01",
+      "level": "SD",
+      "focus": "Fraction representations and equivalence",
+      "objectives": 3,
+      "examples": 3,
+      "exercises": 5,
+      "rubric_total": 12,
+      "assets": 3,
+      "diagnostics": 1
+    },
+    {
+      "id": "smp-s02-v2-u01",
+      "level": "SMP",
+      "focus": "One-variable linear equations",
+      "objectives": 3,
+      "examples": 3,
+      "exercises": 5,
+      "rubric_total": 16,
+      "assets": 1,
+      "diagnostics": 1
+    }
+  ],
+  "structural_checks": {
+    "both_have_three_objectives": true,
+    "both_have_three_worked_examples": true,
+    "both_have_five_exercises": true,
+    "both_have_item_level_rubric": true,
+    "both_have_one_diagnostic": true,
+    "score_totals_match_exercise_points": true,
+    "all_diagnostics_nonblocking": true,
+    "official_verbatim_verified": false,
+    "independent_signoff": false,
+    "student_usability_tested": false,
+    "browser_render_verified": false
+  },
+  "findings": [
+    {
+      "id": "E2-01",
+      "severity": "LOW",
+      "status": "FIXED",
+      "finding": "PLSV visual metadata called the asset a physical balance, but SVG actually shows a text-and-arrow equation flowchart.",
+      "resolution": "Updated metadata to describe actual SVG accurately.",
+      "commit": "2cb2c1a742ac4594a572d0c77709151fe3ed0c8e"
+    },
+    {
+      "id": "E2-02",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "finding": "Two pilot units use different field names for scoring (rubric vs assessment_rubric) and assets (visual_asset vs visual_assets).",
+      "resolution": "Require canonical schema mapping before batch generation."
+    },
+    {
+      "id": "E2-03",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "finding": "No browser rendering, accessibility assistive-technology testing or student readability test has been evidenced.",
+      "resolution": "Perform representative device and learner tests."
+    },
+    {
+      "id": "E2-04",
+      "severity": "HIGH",
+      "status": "OPEN",
+      "finding": "Official source verbatim review and independent academic approval are not complete.",
+      "resolution": "Maintain DO_NOT_FREEZE and do not publish as approved curriculum."
+    }
+  ],
+  "canonical_template_v2": {
+    "required_fields": [
+      "unit_id",
+      "parent_subelement_id",
+      "level",
+      "title",
+      "source_scope",
+      "objectives",
+      "orientation",
+      "concepts",
+      "worked_examples",
+      "exercises",
+      "assessment_rubric",
+      "diagnostic",
+      "visual_assets",
+      "quality_checks",
+      "status"
+    ],
+    "normalization_rules": [
+      "Use assessment_rubric with total_points and item_criteria for both units.",
+      "Use visual_assets array even for a single diagram.",
+      "Every exercise must reference its rubric item by ID.",
+      "Every worked example and exercise that depends on a diagram must reference its asset ID.",
+      "Use a separate verified boolean and reviewer identity for mathematical, regulatory and readability checks.",
+      "Maintain nonblocking diagnostics and do not encode global prerequisite locks."
+    ],
+    "quality_gate": [
+      "Check all answer arithmetic and substitution independently.",
+      "Verify visual semantics against SVG contents, not filename or metadata alone.",
+      "Validate all rubric subtotals against exercise points.",
+      "Perform official source and academic signoff separately.",
+      "Test browser rendering and accessibility before student publication."
+    ]
+  },
+  "decision": {
+    "controlled_draft_production": "CONDITIONAL_GO_AFTER_SCHEMA_NORMALIZATION",
+    "bulk_86_unit_generation": "NO_GO",
+    "student_publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next_actions": [
+    "Normalize both pilot units to canonical schema without losing old data.",
+    "Validate schema and rubric consistency automatically.",
+    "Perform independent academic and source review.",
+    "Test diagrams and pilot content with representative students.",
+    "Only then authorize staged content authoring."
+  ],
+  "plsv_metadata_fix_commit": "2cb2c1a742ac4594a572d0c77709151fe3ed0c8e"
+}
