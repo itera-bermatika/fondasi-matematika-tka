@@ -12,6 +12,7 @@ function mount(host,graphHost,note){
   const label=d.createElement('label');label.htmlFor='rationalParam'+key;label.textContent=key+' = ';
   const input=d.createElement('input');input.id='rationalParam'+key;input.type='range';input.min=min;input.max=max;input.step=step;input.value=model[key];
   const value=d.createElement('output');value.id='rationalParamValue'+key;value.htmlFor=input.id;outputs[key]=value;
+  input.setAttribute('aria-describedby','rationalParamValue'+key);
   label.append(input,value);controls.append(label);
   input.addEventListener('input',()=>{
    const next=Number(input.value);
@@ -27,8 +28,14 @@ function mount(host,graphHost,note){
  host.append(panel);
  function render(){
   for(const key of ['a','h','k'])outputs[key].textContent=String(model[key]);
+  const previousViewport=d.getElementById('rationalViewport');
+  const viewportValue=previousViewport?previousViewport.value:null;
+  const restoreViewportFocus=previousViewport&&d.activeElement===previousViewport;
   graphHost.replaceChildren();
   if(!root.FondasiRationalGraph.mount(graphHost,model)){status.textContent='Grafik tidak dapat dimuat.';return;}
+  const viewport=d.getElementById('rationalViewport');
+  if(viewport&&viewportValue!==null){viewport.value=viewportValue;viewport.dispatchEvent(new Event('input',{bubbles:true}));}
+  if(viewport&&restoreViewportFocus)viewport.focus({preventScroll:true});
   const domain='semua real kecuali '+model.h,range='semua real kecuali '+model.k;
   status.textContent='f(x) = '+model.a+'/(x − ('+model.h+')) + ('+model.k+'). Domain: '+domain+'. Range: '+range+'. Asimtot tegak x='+model.h+'; asimtot datar y='+model.k+'.';
   if(note)note.textContent='Eksplorasi parameter di atas mengubah grafik dan tabel interaktif. Tabel contoh pembelajaran di bawah tetap menggunakan fungsi awal f(x)=2/(x−1)+3, bukan parameter hasil eksplorasi.';
