@@ -1,6 +1,6 @@
 # P03-C06 — CI Verification & Functional Stabilization
 
-**Status: ROOT_CAUSE_IDENTIFIED / CI_RETEST_RUNNING / BROWSER_RESULT_PENDING / DO_NOT_FREEZE / NO_GO**
+**Status: ROOT_CAUSE_FIXED / CI_12_OF_12_PASS_ON_FIX_SHA / MANUAL_QA_PENDING / DO_NOT_FREEZE / NO_GO**
 
 ## Evidence from GitHub Actions
 - C05 original workflow on SHA `638d07474b99138b75ab423106d47ceb74a95b19`: push run **51289946973** FAILED; PR run **51289960825** FAILED.
@@ -11,10 +11,10 @@
 ## Corrective action
 Pinned `.github/workflows/p03-c05-quadratic-functional-validation.yml` from `runs-on: ubuntu-latest` to `runs-on: ubuntu-24.04`. Fix commit `a5c7ab1cf86dd45696bd4c08b866f64d6a7dea90`.
 
-## Retest snapshot
-- Push workflow run **51290729572** on fix SHA: **IN_PROGRESS** at time checked.
-- Static checks step: **SUCCESS**; browser installation: **IN_PROGRESS**; functional tests: **PENDING**.
-- No final PASS is claimed. Inspect final run and logs; repair any new failures before stabilization signoff.
+## Retest verified after completion
+- Push workflow run **51290729572** on fix SHA `a5c7ab1cf86dd45696bd4c08b866f64d6a7dea90`: **COMPLETED / SUCCESS**.
+- Job `static-and-browser`: **SUCCESS**; six static tests **PASS**; Playwright Chromium installation **SUCCESS**; six browser tests **PASS** (log: `Ran 6 tests in 1.186s — OK`).
+- **12/12 automated checks PASS on the exact fix SHA.** This evidence is commit-specific and does not automatically certify subsequent documentation-only commits or manual accessibility.
 
 ## Remaining gates
 - Confirm Chromium browser suite and CI complete successfully on exact tested SHA.
