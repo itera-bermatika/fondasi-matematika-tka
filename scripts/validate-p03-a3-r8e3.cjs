@@ -29,7 +29,7 @@ for (const path of paths) {
     else {
       const svg = fs.readFileSync(a.path,'utf8');
       if (!/<svg\b/.test(svg) || !/<title\b/.test(svg) || !/<desc\b/.test(svg)) errors.push('SVG missing title/desc '+a.id);
-      if (/<script\b|<foreignObject\b|\bon\w+\s*=|\bhref\s*=\s*["\x27]https?:/i.test(svg)) errors.push('SVG contains disallowed active/external content '+a.id);
+      if (/<script\b|<foreignObject\b|\bon\w+\s*=|\bhref\s*=\s*["']https?:/i.test(svg)) errors.push('SVG contains disallowed active/external content '+a.id);
     }
   }
   if (!Array.isArray(d.objectives) || d.objectives.length === 0 || !Array.isArray(d.worked_examples) || d.worked_examples.length === 0) errors.push('missing instructional substance');
