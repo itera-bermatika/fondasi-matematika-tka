@@ -6,8 +6,8 @@
 - Repositori: `itera-bermatika/fondasi-matematika-tka`
 - PR: https://github.com/itera-bermatika/fondasi-matematika-tka/pull/8 (draft)
 - Cabang: `feature/p03-a2c-academic-traceability`
-- **Baseline konten untuk penilaian:** `16d346ba6d5076582f96c8d0000e2c5cc1a5baf2` (HEAD R8F36; 9/9 push dan 13/13 PR workflow PASS menurut R8F37).
-- Dokumen koordinasi R8F37 dan R8F38 ditambahkan setelah baseline. Bila reviewer menggunakan versi HEAD terkini, koordinator **wajib** mencatat SHA baru dan memeriksa kembali CI.
+- **Baseline konten untuk penilaian:** `6f590715afd9a3102329dc96fdc2998a8bb83705` (HEAD R8F44; 9/9 push dan 14/14 PR workflow PASS menurut verifikasi R8F45).
+- Dokumen koordinasi hingga R8F51 ditambahkan setelah baseline. Bila reviewer menggunakan versi HEAD terkini, koordinator **wajib** mencatat SHA baru dan memeriksa kembali CI.
 - Dokumen sumber: R8F25 (pemetaan), R8F27 (naskah dan rubrik), R8F28 (HTML), R8F32 (audit), R8F33 (remediasi), R8F34/R8F37 (CI), R8F35 (formulir penilaian).
 
 ## Dua paket penugasan terpisah
@@ -23,7 +23,7 @@ Yth. Bapak/Ibu [nama reviewer],
 
 Kami memohon kesediaan Bapak/Ibu melakukan telaah independen terhadap draf unit **[SD Pecahan Senilai / SMP Persamaan Linear Satu Variabel]** dalam proyek Fondasi Matematika TKA.
 
-Bahan telaah tersedia pada PR #8 (tautan di atas). Mohon menggunakan baseline konten `16d346ba6d5076582f96c8d0000e2c5cc1a5baf2` dan mengisi instrumen `content/p03/a3-r8f35-independent-academic-review-form.md`. Penilaian mencakup enam dimensi (0–2), bukti tiap skor, kesesuaian cakupan TKA, temuan yang memerlukan perbaikan, serta keputusan tertulis.
+Bahan telaah tersedia pada PR #8 (tautan di atas). Mohon menggunakan baseline konten `6f590715afd9a3102329dc96fdc2998a8bb83705` dan mengisi instrumen `content/p03/a3-r8f35-independent-academic-review-form.md`. Penilaian mencakup enam dimensi (0–2), bukti tiap skor, kesesuaian cakupan TKA, temuan yang memerlukan perbaikan, serta keputusan tertulis.
 
 Mohon konfirmasi kesediaan dan perkiraan waktu penyelesaian. Penugasan ini belum merupakan persetujuan akademik atau izin rilis.
 
@@ -45,4 +45,4 @@ Hormat kami,
 - Semua temuan mayor ditutup dengan bukti perbaikan dan verifikasi reviewer.
 - Uji siswa dan aksesibilitas manual tetap gate terpisah; NVDA belum dijadwalkan ulang.
 
-**Keputusan saat paket disusun:** kedua unit **UNREVIEWED**, reviewer **BELUM_DITUNJUK**, tidak ada undangan yang dikirim, tidak ada signoff, **DO_NOT_FREEZE / NO_GO**.
+**Pembaruan R8F51:** SHA pada teks undangan dan register R8F38 disinkronkan dengan baseline konten R8F45; ini bukan bukti review, dan harus diperiksa ulang jika materi berubah.\n\n**Keputusan saat paket disusun:** kedua unit **UNREVIEWED**, reviewer **BELUM_DITUNJUK**, tidak ada undangan yang dikirim, tidak ada signoff, **DO_NOT_FREEZE / NO_GO**.
