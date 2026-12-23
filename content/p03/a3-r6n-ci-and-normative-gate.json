@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "stage": "P03-A3-R6N",
+  "status": "CI_CONFIRMED_NORMATIVE_VERBATIM_OPEN",
+  "head_commit_checked": "85563c240878e2ebb8bca958b34dc6812fc91c42",
+  "verified_workflows": [
+    {
+      "name": "P03-A3 academic data integrity",
+      "event": "push",
+      "run_id": 51238295472,
+      "conclusion": "success",
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51238295472"
+    },
+    {
+      "name": "P03-A3 academic data integrity",
+      "event": "pull_request",
+      "run_id": 51238303683,
+      "conclusion": "success",
+      "url": "https://github.com/itera-bermatika/fondasi-matematika-tka/actions/runs/51238303683"
+    }
+  ],
+  "other_checks": "P02-A, P02-C, P02-D, P02-E, and other PR workflows reported success on same head commit.",
+  "source_inspection": {
+    "method": "pdftotext -layout from supplied official PDF copies",
+    "sources": [
+      "Perkaban 45/2025",
+      "Perkaban 47/2025"
+    ],
+    "result": "Primary PDF extraction confirmed available for subsequent row-by-row comparison; no completed 31-row verbatim audit asserted.",
+    "complete_normative_rows_verified": 0
+  },
+  "gates": {
+    "structural_ci": "PASS",
+    "normative_full_row_comparison": "OPEN",
+    "independent_academic_signoff": "OPEN",
+    "prerequisite_39_decisions": "OPEN"
+  },
+  "freeze_decision": "DO_NOT_FREEZE"
+}
