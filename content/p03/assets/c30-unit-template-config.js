@@ -11,5 +11,8 @@ window.FondasiUnitTemplate=Object.freeze({
     'Pada fungsi f(x)=mx+k, selisih f(x+1)−f(x) sama dengan m. Uji menggunakan angka pada tabel.'
   ],
   model:{kind:'linear',coefficients:[2,1]},
+  domain:{kind:'finite',values:[-1,0,1]},
+  codomain:{kind:'real'},
+  range:{kind:'finite',values:[-1,1,3]},
   example:[[-1,-1],[0,1],[1,3]]
 });
