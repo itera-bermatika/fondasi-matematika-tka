@@ -1,0 +1,865 @@
+{
+  "version": "0.1.0",
+  "stage": "P03-A3-R6V",
+  "scope": "Internal preliminary academic screening, not independent review or normative verbatim verification",
+  "normative_rows": [
+    {
+      "id": "sd-s01",
+      "level": "SD",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sd-s02",
+      "level": "SD",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sd-s03",
+      "level": "SD",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        15
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sd-s04",
+      "level": "SD",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s01",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s02",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s03",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s04",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s05",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s06",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s07",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s08",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s09",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "smp-s10",
+      "level": "SMP",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        25,
+        25
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        18,
+        18
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        26,
+        26
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_scope_review": "PREVIOUS_SOURCE_COVERAGE_CHECK_RECORDED",
+      "verbatim_competency_verified": false,
+      "verbatim_limitations_verified": false,
+      "independent_reviewer_decision": null,
+      "next_action": "Independent reviewer to compare full official row and Batasan/Catatan, record findings and signoff"
+    }
+  ],
+  "edge_triage": [
+    {
+      "edge_id": "E01",
+      "from": "sd-s01",
+      "to": "sd-s03",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E02",
+      "from": "sd-s02",
+      "to": "sd-s03",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E03",
+      "from": "sd-s01",
+      "to": "sd-s04",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E04",
+      "from": "sd-s01",
+      "to": "smp-s01",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E05",
+      "from": "smp-s01",
+      "to": "smp-s02",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E06",
+      "from": "smp-s01",
+      "to": "smp-s03",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E07",
+      "from": "smp-s02",
+      "to": "smp-s04",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E08",
+      "from": "smp-s03",
+      "to": "smp-s04",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E09",
+      "from": "smp-s01",
+      "to": "smp-s05",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E10",
+      "from": "smp-s03",
+      "to": "smp-s05",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E11",
+      "from": "sd-s02",
+      "to": "smp-s06",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E12",
+      "from": "smp-s01",
+      "to": "smp-s06",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E13",
+      "from": "smp-s06",
+      "to": "smp-s07",
+      "internal_proposal": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E14",
+      "from": "smp-s06",
+      "to": "smp-s08",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E15",
+      "from": "smp-s01",
+      "to": "smp-s08",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E16",
+      "from": "sd-s04",
+      "to": "smp-s09",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E17",
+      "from": "smp-s01",
+      "to": "smp-s09",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E18",
+      "from": "smp-s01",
+      "to": "smp-s10",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E19",
+      "from": "smp-s01",
+      "to": "sma_wajib-s01",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E20",
+      "from": "smp-s02",
+      "to": "sma_wajib-s02",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E21",
+      "from": "smp-s03",
+      "to": "sma_wajib-s02",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E22",
+      "from": "smp-s04",
+      "to": "sma_wajib-s03",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E23",
+      "from": "sma_wajib-s02",
+      "to": "sma_wajib-s03",
+      "internal_proposal": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E24",
+      "from": "smp-s05",
+      "to": "sma_wajib-s04",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E25",
+      "from": "smp-s06",
+      "to": "sma_wajib-s05",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E26",
+      "from": "smp-s07",
+      "to": "sma_wajib-s06",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E27",
+      "from": "smp-s08",
+      "to": "sma_wajib-s07",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E28",
+      "from": "smp-s06",
+      "to": "sma_wajib-s08",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E29",
+      "from": "smp-s09",
+      "to": "sma_wajib-s09",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E30",
+      "from": "smp-s10",
+      "to": "sma_wajib-s10",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E31",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s01",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E32",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s02",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E33",
+      "from": "sma_wajib-s03",
+      "to": "sma_lanjut-s03",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E34",
+      "from": "sma_lanjut-s02",
+      "to": "sma_lanjut-s03",
+      "internal_proposal": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E35",
+      "from": "smp-s06",
+      "to": "sma_lanjut-s04",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E36",
+      "from": "sma_wajib-s01",
+      "to": "sma_lanjut-s04",
+      "internal_proposal": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E37",
+      "from": "sma_wajib-s05",
+      "to": "sma_lanjut-s05",
+      "internal_proposal": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E38",
+      "from": "sma_wajib-s06",
+      "to": "sma_lanjut-s06",
+      "internal_proposal": "RECOMMENDED_SUPPORT",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    },
+    {
+      "edge_id": "E39",
+      "from": "sma_lanjut-s03",
+      "to": "sma_lanjut-s07",
+      "internal_proposal": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "universal_mandatory": false,
+      "reviewer_decision": null,
+      "reviewer_justification": null,
+      "implementation_policy": "DO_NOT_BLOCK_ACCESS"
+    }
+  ],
+  "priority_review": [
+    {
+      "edge_id": "E13",
+      "issue": "Object geometry is too broad as a universal prerequisite for every geometry transformation; evaluate per transform skill."
+    },
+    {
+      "edge_id": "E23",
+      "issue": "Linear systems are not universally necessary before all function concepts; use topic-level diagnostics."
+    },
+    {
+      "edge_id": "E34",
+      "issue": "Polynomial mastery is not a universal prerequisite for all seven function families."
+    },
+    {
+      "edge_id": "E36",
+      "issue": "Real-number topic as a whole is overly broad as a prerequisite for vectors; specify scalar operations instead."
+    },
+    {
+      "edge_id": "E37",
+      "issue": "Whole plane/solid geometry domain is overly broad for circle topics; target circle-specific concepts."
+    }
+  ],
+  "summary": {
+    "normative_rows_screened": 31,
+    "prerequisite_edges_screened": 39,
+    "conceptual_foundation_proposals": 9,
+    "supporting_knowledge_proposals": 25,
+    "remove_global_prerequisite_proposals": 5,
+    "independent_normative_signoffs": 0,
+    "independent_edge_signoffs": 0,
+    "decision": "DO_NOT_FREEZE"
+  }
+}
