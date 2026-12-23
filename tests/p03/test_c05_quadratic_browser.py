@@ -61,6 +61,31 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertEqual(self.page.locator("#domain").input_value(), "real")
         self.assertEqual(self.page.evaluate("document.activeElement.id"), "a")
 
+    def test_guided_steps_and_hints(self):
+        self.assertIn("Langkah 1 dari 3", self.page.locator("#guideProgress").inner_text())
+        self.assertTrue(self.page.locator("#guideHintText").is_hidden())
+        self.page.locator("#guideHint").click()
+        self.assertTrue(self.page.locator("#guideHintText").is_visible())
+        self.assertEqual(self.page.locator("#guideHint").get_attribute("aria-expanded"), "true")
+        self.page.locator("#guideNext").click()
+        self.assertIn("Langkah 2 dari 3", self.page.locator("#guideProgress").inner_text())
+        self.assertTrue(self.page.locator("#guideHintText").is_hidden())
+        self.page.locator("#guideNext").click()
+        self.assertTrue(self.page.locator("#guideNext").is_disabled())
+        self.page.locator("#guidePrev").click()
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "guideTitle")
+
+    def test_guided_notes_transient_and_per_step(self):
+        self.page.locator("#guideAnswer").fill("Dugaan saya: bentuk grafik berubah.")
+        self.page.locator("#guideNext").click()
+        self.assertEqual(self.page.locator("#guideAnswer").input_value(), "")
+        self.page.locator("#guideAnswer").fill("Saya mengamati sumbu simetri.")
+        self.page.locator("#guidePrev").click()
+        self.assertEqual(self.page.locator("#guideAnswer").input_value(), "Dugaan saya: bentuk grafik berubah.")
+        self.page.reload()
+        self.assertEqual(self.page.locator("#guideAnswer").input_value(), "")
+        self.assertEqual(self.page.locator("#guideProgress").inner_text(), "Langkah 1 dari 3")
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
