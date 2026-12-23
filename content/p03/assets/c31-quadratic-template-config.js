@@ -11,5 +11,8 @@ window.FondasiQuadraticTemplate=Object.freeze({
  'Hitung f(0), f(1), f(2), f(3), dan f(4); pada domain diskret ini minimum −1 dicapai ketika x=2. Kesimpulan domain real memerlukan argumen tambahan.'
  ],
  model:{kind:'quadratic',coefficients:[1,-4,3]},
+ domain:{kind:'finite',values:[0,1,2,3,4]},
+ codomain:{kind:'real'},
+ range:{kind:'finite',values:[-1,0,3]},
  example:[[0,3],[1,0],[2,-1],[3,0],[4,3]]
 });
