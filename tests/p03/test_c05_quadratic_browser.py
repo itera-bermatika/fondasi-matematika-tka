@@ -175,7 +175,7 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertIn("Tahap bantuan 1", self.page.locator("#guideDiagnosis").inner_text())
         self.page.locator("#guideCheck").click()
         self.assertIn("Tahap bantuan 2", self.page.locator("#guideDiagnosis").inner_text())
-        self.assertIn("Bandingkan contoh a=1", self.page.locator("#guideFeedback").inner_text())
+        self.assertIn("Gunakan a=1 dan a=−1", self.page.locator("#guideFeedback").inner_text())
 
     def test_diagnostic_clarification_and_reset_on_edit(self):
         self.page.locator("#guideAnswer").fill("Saya tidak yakin apakah puncak minimum ketika a positif.")
@@ -196,6 +196,34 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertIn("indikasi miskonsepsi", self.page.locator("#guideDiagnosis").inner_text())
         self.page.reload()
         self.assertTrue(self.page.locator("#guideDiagnosis").is_hidden())
+
+    def test_remedial_incomplete_and_clarification_paths(self):
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Mulai dengan menuliskan parameter", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Buat dua baris pengamatan", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideAnswer").fill("Saya tidak yakin apakah nilai minimum berpindah saat a berubah.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Pilih satu dugaan", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Pisahkan kalimat", self.page.locator("#guideFeedback").inner_text())
+
+    def test_remedial_range_misconception_path(self):
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideAnswer").fill("Range selalu sama dengan kodomain untuk semua fungsi.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Bandingkan dugaanmu", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("domain {0,1,2}", self.page.locator("#guideFeedback").inner_text())
+
+    def test_remedial_unverified_b_axis_path(self):
+        self.page.locator("#guideNext").click()
+        self.page.locator("#guideAnswer").fill("Saya mengamati perubahan grafik ketika satu parameter digeser.")
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Tambahkan bukti numerik", self.page.locator("#guideFeedback").inner_text())
+        self.page.locator("#guideCheck").click()
+        self.assertIn("Pertahankan a=1", self.page.locator("#guideFeedback").inner_text())
 
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
