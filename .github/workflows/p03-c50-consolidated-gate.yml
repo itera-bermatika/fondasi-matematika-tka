@@ -1,0 +1,21 @@
+name: P03-C50 consolidated rational gate
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'tests/p03/**'
+      - 'scripts/p03/c50-consolidated-gate.cjs'
+      - '.github/workflows/p03-c50-consolidated-gate.yml'
+jobs:
+  structural:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate C43-C49 structural and deterministic gate
+        run: node scripts/p03/c50-consolidated-gate.cjs
