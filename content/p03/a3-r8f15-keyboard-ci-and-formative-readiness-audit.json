@@ -1,0 +1,85 @@
+{
+  "stage": "P03-A3-R8F15",
+  "title": "Keyboard CI evaluation, accessibility limitations and formative learner test readiness",
+  "evidence": {
+    "tested_commit": "898b4fc9befa3fed2a11e5cd085c7b8eade923d2",
+    "push": {
+      "run_id": 51263185373,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17631959179
+    },
+    "pull_request": {
+      "run_id": 51263194316,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact_id": 17633301764
+    },
+    "source": "Chromium job JSON stdout and workflow statuses; screenshots not re-inspected at this stage"
+  },
+  "automated": {
+    "cases": [
+      "mobile-360",
+      "desktop-1280",
+      "mobile-360-zoom-200"
+    ],
+    "passed": 3,
+    "failed": 0,
+    "keyboard_order_valid_all": true,
+    "keyboard_pan_valid_all": true,
+    "mobile_scroll_left_after_arrow_right": 40,
+    "mobile_zoom_200_scroll_left_after_arrow_right": 20,
+    "desktop_scroll_left_after_arrow_right": 0,
+    "notes": [
+      "Seven focus stops alternate region and link; final eighth link is not covered by the seven-stop assertion.",
+      "ArrowRight was checked on first focused image only; ArrowLeft and each other image region were not individually tested.",
+      "CSS zoom emulation is not native browser zoom.",
+      "Desktop region has no horizontal overflow and does not need to pan."
+    ]
+  },
+  "accessibility_gaps": [
+    {
+      "id": "R8F15-A11Y-01",
+      "status": "OPEN",
+      "issue": "Native browser zoom 200% and 400% not executed."
+    },
+    {
+      "id": "R8F15-A11Y-02",
+      "status": "OPEN",
+      "issue": "NVDA/VoiceOver manual screen reader walkthrough not executed."
+    },
+    {
+      "id": "R8F15-A11Y-03",
+      "status": "OPEN",
+      "issue": "Full bidirectional keyboard panning, Shift+Tab, focus trap, final image link and WCAG audit not executed."
+    }
+  ],
+  "formative_pilot": {
+    "protocol": "content/p03/a3-r8f3-student-readability-and-accessibility-test-protocol.json",
+    "implementation_plan": "content/p03/a3-r8f14-interactive-accessibility-and-learner-validation-plan.json",
+    "unit_ids": [
+      "sd-s01-v2-u01",
+      "smp-s02-v2-u01"
+    ],
+    "recruitment": "NOT_STARTED",
+    "consent": "NOT_COLLECTED",
+    "testing": "NOT_EXECUTED",
+    "academic_review": "NOT_SIGNED",
+    "ready_for_supervised_planning": true,
+    "ready_for_unsupervised_student_publication": false
+  },
+  "decision": {
+    "automated_keyboard_gate": "PASS_WITH_LIMITATIONS",
+    "human_accessibility_gate": "NOT_TESTED",
+    "formative_learner_gate": "NOT_TESTED",
+    "publication": "NO_GO",
+    "freeze": "DO_NOT_FREEZE",
+    "main_unchanged": true
+  },
+  "next": [
+    "Complete eighth focus stop, Shift+Tab, ArrowLeft and all four regions in automated tests.",
+    "Carry out real browser native zoom and manual screen reader validation.",
+    "Recruit consenting learners under institutional safeguards and execute SD/SMP formative tasks.",
+    "Request independent academic signoff after findings are resolved."
+  ]
+}
