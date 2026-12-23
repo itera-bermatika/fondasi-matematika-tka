@@ -44,7 +44,7 @@ class RationalInquiryIntegration(unittest.TestCase):
   self.page.get_by_role("button",name="Parameter h").click()
   self.assertEqual(self.page.locator("#rationalInquiryAnswer").input_value(),"")
   self.assertEqual(self.page.locator("#rationalInquiryFeedback").inner_text(),"")
-  self.assertIn("penyebut",self.page.locator("#rationalInquiryPrompt").inner_text())
+  self.assertIn("Ubah h",self.page.locator("#rationalInquiryPrompt").inner_text())
  def test_no_automatic_correctness_claim(self):
   self.visit()
   self.page.locator("#rationalInquiryAnswer").fill("Pernyataan ini sengaja salah tetapi panjang sekali.")
