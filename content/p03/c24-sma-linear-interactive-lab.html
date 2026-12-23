@@ -8,6 +8,12 @@
 <body><a class="skip" href="#main">Lewati ke konten</a><main id="main">
 <h1>Laboratorium Fungsi Linear SMA</h1>
 <p class="warn">DRAF INTERNAL — UNREVIEWED — NOT_FOR_STUDENT_PILOT — DO_NOT_FREEZE / NO_GO. Bukan penilaian otomatis.</p>
+<nav aria-labelledby="linearFlowTitle"><h2 id="linearFlowTitle">Alur pembelajaran terpadu</h2><ol>
+<li><button type="button" id="linearFlowExplore">Eksplorasi grafik dan tabel</button></li>
+<li><button type="button" id="linearFlowGuide">Eksplorasi terbimbing</button></li>
+<li><button type="button" id="linearFlowFormative">Dugaan, bukti, revisi</button></li>
+<li><button type="button" id="linearFlowReflect">Refleksi diri</button></li>
+</ol><p class="note">Navigasi tidak mengunci tahap. Jawaban tetap dapat diperbaiki; tidak ada skor atau kelulusan.</p></nav>
 <section aria-labelledby="explore"><h2 id="explore">1. Eksplorasi fungsi linear</h2>
 <p>Amati <strong>f(x)=mx+k</strong>. Gradien m mengubah kemiringan garis; k menentukan titik potong sumbu y. Domain dan kodomain yang dinyatakan adalah ℝ, kecuali ketika domain diskret dipilih.</p>
 <fieldset><legend>Parameter dan domain</legend>
@@ -29,16 +35,18 @@
 <label for="linearClaim">Dugaan yang dapat diuji</label><textarea id="linearClaim"></textarea>
 <label for="linearEvidence">Bukti dari dua keadaan atau tabel</label><textarea id="linearEvidence"></textarea>
 <label for="linearRevision">Revisi atau pertahanan kesimpulan beserta alasan</label><textarea id="linearRevision"></textarea>
-<fieldset><legend>Refleksi diri, bukan skor</legend>
-<label><input id="linearReflectClaim" type="checkbox"> Dugaan dapat diuji.</label>
+<fieldset id="linearReflection"><legend>Refleksi diri, bukan skor</legend>
+<label><input id="linearReflectClaim" type="checkbox"> Dugaan menyatakan hubungan matematis yang dapat diuji.</label>
 <label><input id="linearReflectEvidence" type="checkbox"> Bukti relevan dan dapat diperiksa.</label>
-<label><input id="linearReflectLogic" type="checkbox"> Bukti dihubungkan dengan kesimpulan.</label>
+<label><input id="linearReflectLogic" type="checkbox"> Hubungan bukti dan kesimpulan dijelaskan.</label>
 <label><input id="linearReflectRevision" type="checkbox"> Revisi atau pemertahanan disertai alasan.</label></fieldset>
 <div class="row"><button type="button" id="linearFormCheck">Periksa kelengkapan</button><button type="button" id="linearFormClear">Kosongkan evaluasi</button></div><p id="linearFormFeedback" role="status" hidden></p>
 </section>
 <p class="note">Semua isian hanya ada dalam memori halaman. Tidak ada pengiriman, penyimpanan permanen, skor, ataupun keputusan benar/salah.</p>
 </main><script>
 (()=>{'use strict';
+const flowTargets=[['linearFlowExplore','m'],['linearFlowGuide','linearGuideAnswer'],['linearFlowFormative','linearClaim'],['linearFlowReflect','linearReflectClaim']];
+flowTargets.forEach(([button,target])=>$(button).addEventListener('click',()=>{$(target).focus({preventScroll:true});$(target).scrollIntoView({block:'center',behavior:'auto'});}));
 const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
 const f=(m,k,x)=>m*x+k, px=x=>285+x*48,py=y=>200-y*18;
 function render(){
