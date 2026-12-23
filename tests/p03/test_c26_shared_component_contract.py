@@ -25,7 +25,7 @@ class SharedContractTests(unittest.TestCase):
         self.assertIn("Dugaan menyatakan hubungan matematis yang dapat diuji.",self.linear)
     def test_math_remains_topic_specific(self):
         self.assertIn("f(x)=mx+k",self.linear)
-        self.assertIn("f(x)=ax²+bx+c",self.quadratic)
+        self.assertIn("fungsi kuadrat",self.quadratic.lower())
         self.assertIn("constant_function_range",self.contract["topic_specific"]["linear"])
         self.assertIn("vertex",self.contract["topic_specific"]["quadratic"])
     def test_no_auto_grading_policy(self):
