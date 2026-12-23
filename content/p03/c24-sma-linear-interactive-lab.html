@@ -43,8 +43,12 @@
 <div class="row"><button type="button" id="linearFormCheck">Periksa kelengkapan</button><button type="button" id="linearFormClear">Kosongkan evaluasi</button></div><p id="linearFormFeedback" role="status" hidden></p>
 </section>
 <p class="note">Semua isian hanya ada dalam memori halaman. Tidak ada pengiriman, penyimpanan permanen, skor, ataupun keputusan benar/salah.</p>
-</main><script src="assets/c28-shared-learning.js"></script><script>
+</main><p id="moduleWarning" role="alert" hidden>Modul pembelajaran bersama tidak ditemukan. Pastikan berkas HTML dan folder assets/c28-shared-learning.js disimpan bersama, kemudian muat ulang halaman. Aktivitas belum dapat digunakan.</p>
+<script src="assets/c28-shared-learning.js"></script><script>
 (()=>{'use strict';
+if(!window.FondasiLearning){document.getElementById('moduleWarning').hidden=false;document.querySelector('main')?.setAttribute('aria-disabled','true');return;}
+const learningConfig=FondasiLearning.configure({id:'SMA-FL-LINEAR-01',topic:'fungsi-linear',stages:['explore','guided','formative','reflection']});
+document.documentElement.dataset.learningConfig=learningConfig.id;
 const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
 const flowTargets=[['linearFlowExplore','m'],['linearFlowGuide','linearGuideAnswer'],['linearFlowFormative','linearClaim'],['linearFlowReflect','linearReflectClaim']];
 flowTargets.forEach(([button,target])=>$(button).addEventListener('click',()=>{$(target).focus({preventScroll:true});$(target).scrollIntoView({block:'center',behavior:'auto'});}));
