@@ -1,0 +1,32 @@
+name: P02-RC integration gate
+on:
+  push:
+    branches: [main, "release/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python syntax checks
+        run: python3 -m compileall -q scripts tests
+      - name: Content validation
+        run: python3 scripts/validate_content.py
+      - name: Python unit tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: MVP v0.1 regression
+        run: python3 tests/smoke.py
+      - name: JavaScript syntax checks
+        run: |
+          node --check assets/js/learning.js
+          node --check assets/js/practice-engine.js
+          node --check assets/js/learning-progress.js
+          node --check assets/js/app.js
+      - name: JavaScript unit tests
+        run: node --test tests/practice-engine.test.cjs tests/learning-progress.test.cjs

@@ -1,0 +1,20 @@
+name: P02-C practice engine tests
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  practice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run practice engine tests
+        run: node --test tests/practice-engine.test.cjs
+      - name: Run content validator
+        run: python3 scripts/validate_content.py

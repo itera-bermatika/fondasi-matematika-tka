@@ -1,0 +1,84 @@
+{
+  "version": "0.1.0",
+  "review_status": "preliminary-source-mapping",
+  "accessed_at": "2026-12-23",
+  "sources": [
+    {
+      "id": "official-sd",
+      "publisher": "Pusat Asesmen Pendidikan, Kemendikdasmen",
+      "title": "Kerangka Asesmen TKA Matematika SD",
+      "url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "id": "official-smp",
+      "publisher": "Pusat Asesmen Pendidikan, Kemendikdasmen",
+      "title": "Kerangka Asesmen TKA Matematika SMP",
+      "url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/"
+    },
+    {
+      "id": "official-sma",
+      "publisher": "Pusat Asesmen Pendidikan, Kemendikdasmen",
+      "title": "Kerangka Asesmen TKA Matematika SMA",
+      "url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sma/"
+    },
+    {
+      "id": "official-faq",
+      "publisher": "Pusat Asesmen Pendidikan, Kemendikdasmen",
+      "title": "Tanya jawab TKA",
+      "url": "https://pusmendik.kemendikdasmen.go.id/tka/"
+    }
+  ],
+  "levels": [
+    {
+      "level": "SD",
+      "source_id": "official-sd",
+      "elements": [
+        "Bilangan",
+        "Geometri dan Pengukuran",
+        "Data"
+      ]
+    },
+    {
+      "level": "SMP",
+      "source_id": "official-smp",
+      "elements": [
+        "Bilangan",
+        "Aljabar",
+        "Geometri dan Pengukuran",
+        "Data dan Peluang"
+      ]
+    },
+    {
+      "level": "SMA",
+      "source_id": "official-sma",
+      "elements": [
+        "Bilangan",
+        "Aljabar",
+        "Geometri dan Pengukuran",
+        "Data dan Peluang",
+        "Trigonometri"
+      ]
+    }
+  ],
+  "content_audit": [
+    {
+      "unit_id": "demo-fractions",
+      "level": "SD",
+      "mapped_element": "Bilangan",
+      "mapped_sub_element": "Bilangan Rasional",
+      "scope_observation": "Penjumlahan pecahan tercakup dalam matriks asesmen SD.",
+      "source_id": "official-sd",
+      "status": "scope-aligned-preliminary",
+      "math_review": "pending",
+      "assessment_review": "pending",
+      "publication_decision": "retain-draft",
+      "notes": "Keselarasan topik tidak membuktikan bahwa soal contoh sesuai format, level kognitif, atau kualitas TKA."
+    }
+  ],
+  "open_issues": [
+    "Perlu telaah rinci matriks dan batasan tiap sub-elemen SD/SMP/SMA.",
+    "Perlu identifikasi format butir dan level kognitif per unit.",
+    "SMA Matematika wajib perlu dibedakan dari Matematika Lanjutan pilihan.",
+    "Semua soal contoh memerlukan pemeriksaan matematis dan editorial sebelum status published."
+  ]
+}

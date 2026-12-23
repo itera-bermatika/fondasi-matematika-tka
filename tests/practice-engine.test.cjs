@@ -1,0 +1,16 @@
+"use strict";
+const assert=require("node:assert/strict");
+const test=require("node:test");
+const {evaluate,parseFraction}=require("../assets/js/practice-engine.js");
+test("exact fraction",()=>assert.equal(evaluate("3/4","3/4").correct,true));
+test("equivalent fraction",()=>assert.equal(evaluate("6/8","3/4").correct,true));
+test("spaces and signs",()=>assert.equal(evaluate(" -6 / -8 ","3/4").correct,true));
+test("wrong answer",()=>assert.equal(evaluate("1/2","3/4").correct,false));
+test("integer answer",()=>assert.equal(evaluate("2","4/2").correct,true));
+test("zero denominator",()=>assert.equal(evaluate("1/0","3/4").valid,false));
+test("empty answer",()=>assert.equal(evaluate("","3/4").valid,false));
+test("decimal unsupported",()=>assert.equal(evaluate("0.75","3/4").valid,false));
+test("injection string rejected",()=>assert.equal(evaluate("<img src=x>","3/4").valid,false));
+test("bad answer key",()=>assert.equal(evaluate("3/4","x").valid,false));
+test("large exact integers",()=>assert.equal(evaluate("100000000000000000000/200000000000000000000","1/2").correct,true));
+test("negative denominator",()=>assert.equal(parseFraction("1/-2").n,-1n));
