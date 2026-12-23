@@ -305,6 +305,35 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.page.reload()
         self.assertIn("0 dari 3 langkah", self.page.locator("#learningProgress").inner_text())
 
+    def test_integrated_progress_tracks_selected_task_only(self):
+        self.page.locator("#formativeClaim").fill("Dugaan awal untuk tugas pertama.")
+        self.page.locator("#rubricClaim").check()
+        self.assertIn("tugas formatif 1: 1 dari 3",self.page.locator("#learningProgress").inner_text())
+        self.page.locator("#formativeTask").select_option("2")
+        progress=self.page.locator("#learningProgress").inner_text()
+        self.assertIn("tugas formatif 3: 0 dari 3",progress)
+        self.assertIn("0 dari 4 indikator",progress)
+        self.page.locator("#formativeTask").select_option("0")
+        self.assertIn("tugas formatif 1: 1 dari 3",self.page.locator("#learningProgress").inner_text())
+        self.assertTrue(self.page.locator("#rubricClaim").is_checked())
+
+    def test_learning_navigation_preserves_notes(self):
+        self.page.locator("#guideAnswer").fill("Pengamatan saat tanda a berubah.")
+        self.page.locator("#flowFormative").click()
+        self.page.locator("#formativeEvidence").fill("Bukti dari grafik dan tabel.")
+        self.page.locator("#flowGuide").click()
+        self.assertEqual(self.page.locator("#guideAnswer").input_value(),"Pengamatan saat tanda a berubah.")
+        self.page.locator("#flowFormative").click()
+        self.assertEqual(self.page.locator("#formativeEvidence").input_value(),"Bukti dari grafik dan tabel.")
+
+    def test_learning_flow_mobile_reflow_320_and_375(self):
+        for width in [320,375]:
+            self.page.set_viewport_size({"width":width,"height":812})
+            self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),width)
+            self.page.locator("#flowReflect").click()
+            self.assertEqual(self.page.evaluate("document.activeElement.id"),"rubricClaim")
+            self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),width)
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
