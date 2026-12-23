@@ -39,27 +39,37 @@ const server=http.createServer((req,res)=>{
         const exerciseAnswerLeaked=/9\s*\/\s*12\s*=\s*3\s*\/\s*4/.test(exercise);
         return {images,viewport,horizontalOverflow,clipped,regions,alternativesCount:alternatives.length,alternativesVisible:alternatives.every(x=>x.withinViewport),exerciseAnswerLeaked,links:document.querySelectorAll('a').length};
       });
-      await page.keyboard.press('Tab');
-      const keyboardFocus=await page.evaluate(()=>document.activeElement?.classList.contains('diagram-viewport')===true);
-      const initialScroll=await page.evaluate(()=>document.activeElement?.scrollLeft||0);
-      await page.keyboard.press('ArrowRight');
-      await page.waitForTimeout(150);
-      const keyboardPan=await page.evaluate(()=>({scrollLeft:document.activeElement?.scrollLeft||0,activeRegion:document.activeElement?.classList.contains('diagram-viewport')===true}));
       const focusSequence=[];
-      for(let k=0;k<7;k++){
-        focusSequence.push(await page.evaluate(()=>({tag:document.activeElement?.tagName,region:document.activeElement?.classList.contains('diagram-viewport')===true,href:document.activeElement?.getAttribute('href')})));
-        await page.keyboard.press('Tab');
+      const panChecks=[];
+      await page.keyboard.press('Tab');
+      for(let k=0;k<8;k++){
+        const focus=await page.evaluate(()=>({tag:document.activeElement?.tagName,region:document.activeElement?.classList.contains('diagram-viewport')===true,href:document.activeElement?.getAttribute('href')}));
+        focusSequence.push(focus);
+        if(k%2===0){
+          const before=await page.evaluate(()=>document.activeElement.scrollLeft);
+          await page.keyboard.press('ArrowRight');
+          await page.waitForTimeout(180);
+          const right=await page.evaluate(()=>document.activeElement.scrollLeft);
+          await page.keyboard.press('ArrowLeft');
+          await page.waitForTimeout(180);
+          const left=await page.evaluate(()=>document.activeElement.scrollLeft);
+          panChecks.push({region:k/2,before,right,left,forward:item.width>500||right>before,reverse:item.width>500||left<right});
+        }
+        if(k<7)await page.keyboard.press('Tab');
       }
-      const keyboardOrderValid=focusSequence.length===7&&focusSequence.every((x,i)=>i%2===0?x.region:x.tag==='A');
-      const keyboardPanValid=item.width<=500?keyboardPan.activeRegion&&keyboardPan.scrollLeft>initialScroll:keyboardPan.activeRegion;
-      const passed=response.status()===200&&check.images.length===4&&check.images.every(i=>i.loaded&&i.alt&&i.width>0)&&!check.horizontalOverflow&&!check.clipped&&check.links===4&&check.alternativesCount===4&&check.alternativesVisible&&!check.exerciseAnswerLeaked&&check.regions.length===4&&check.regions.every(x=>x.keyboardFocusable)&&(item.width<=500?check.regions.every(x=>x.scrollable):true)&&keyboardFocus&&keyboardOrderValid&&keyboardPanValid&&pageErrors.length===0;
+      const keyboardFocus=focusSequence[0]?.region===true;
+      const keyboardOrderValid=focusSequence.length===8&&focusSequence.every((x,i)=>i%2===0?x.region:x.tag==='A'&&x.href?.endsWith('.svg'));
+      await page.keyboard.press('Shift+Tab');
+      const reverseFocus=await page.evaluate(()=>document.activeElement?.classList.contains('diagram-viewport')===true);
+      const keyboardPanValid=panChecks.length===4&&panChecks.every(x=>x.forward&&x.reverse);
+      const passed=response.status()===200&&check.images.length===4&&check.images.every(i=>i.loaded&&i.alt&&i.width>0)&&!check.horizontalOverflow&&!check.clipped&&check.links===4&&check.alternativesCount===4&&check.alternativesVisible&&!check.exerciseAnswerLeaked&&check.regions.length===4&&check.regions.every(x=>x.keyboardFocusable)&&(item.width<=500?check.regions.every(x=>x.scrollable):true)&&keyboardFocus&&keyboardOrderValid&&reverseFocus&&keyboardPanValid&&pageErrors.length===0;
       if(!passed)failures++;
       await page.screenshot({path:path.join(out,item.name+'.png'),fullPage:true});
-      results.push({case:item.name,passed,http_status:response.status(),...check,keyboardFocus,keyboardPan,keyboardPanValid,keyboardOrderValid,focusSequence,pageErrors});
+      results.push({case:item.name,passed,http_status:response.status(),...check,keyboardFocus,keyboardPanValid,keyboardOrderValid,reverseFocus,focusSequence,panChecks,pageErrors});
       await page.close();
     }
   }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
-  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({stage:'P03-A3-R8F6',browser:'Chromium headless',results,failures},null,2)+'\n');
-  console.log(JSON.stringify({stage:'P03-A3-R8F6',results,failures}));
+  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({stage:'P03-A3-R8F16',browser:'Chromium headless',results,failures},null,2)+'\n');
+  console.log(JSON.stringify({stage:'P03-A3-R8F16',results,failures}));
   if(failures)process.exitCode=1;
 })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
