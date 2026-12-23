@@ -1,0 +1,42 @@
+name: P03 C44 three-model internal preview
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/c44-three-model-internal-preview.html'
+      - 'content/p03/assets/c28-shared-learning.js'
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'content/p03/assets/c43-*'
+      - 'tests/p03/test_c44_three_model_preview.py'
+      - '.github/workflows/p03-c44-three-model-preview.yml'
+  pull_request:
+    paths:
+      - 'content/p03/c44-three-model-internal-preview.html'
+      - 'content/p03/assets/c28-shared-learning.js'
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'content/p03/assets/c36-unit-validator.js'
+      - 'content/p03/assets/c42-rational-prototype-oracle.js'
+      - 'content/p03/assets/c43-*'
+      - 'tests/p03/test_c44_three_model_preview.py'
+      - '.github/workflows/p03-c44-three-model-preview.yml'
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests/p03 -p 'test_c44_three_model_preview.py' -v
