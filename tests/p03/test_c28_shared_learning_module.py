@@ -45,6 +45,38 @@ class SharedModuleTests(unittest.TestCase):
         self.open("c04-sma-quadratic-interactive-lab.html")
         self.page.locator("#formativeCheck").click()
         self.assertIn("Lengkapi bagian dugaan, bukti, revisi",self.page.locator("#formativeFeedback").inner_text())
+    def test_validated_topic_configurations(self):
+        for name,unit in [("c04-sma-quadratic-interactive-lab.html","SMA-FK-QUADRATIC-01"),("c24-sma-linear-interactive-lab.html","SMA-FL-LINEAR-01")]:
+            with self.subTest(name=name):
+                self.open(name)
+                self.assertEqual(self.page.locator("html").get_attribute("data-learning-config"),unit)
+                self.assertTrue(self.page.locator("#moduleWarning").is_hidden())
+                self.assertEqual(self.page.evaluate("learningConfig.stages.length"),4)
+
+    def test_invalid_configurations_rejected(self):
+        self.open("c24-sma-linear-interactive-lab.html")
+        result=self.page.evaluate("""() => {
+            const valid={id:'SMA-NEW-01',topic:'fungsi-rasional',stages:['explore','guided','formative','reflection']};
+            const c=FondasiLearning.configure(valid);
+            valid.stages[0]='broken';
+            const checks=[c.stages[0]==='explore',Object.isFrozen(c),Object.isFrozen(c.stages)];
+            for(const wrong of [{...valid,id:'bad'},{...valid,stages:['explore']},{...valid,topic:''}]){
+                try{FondasiLearning.configure(wrong);checks.push(false)}catch(e){checks.push(e instanceof TypeError)}
+            }
+            return checks;
+        }""")
+        self.assertEqual(result,[True]*6)
+
+    def test_missing_shared_module_has_actionable_warning(self):
+        for name in ["c04-sma-quadratic-interactive-lab.html","c24-sma-linear-interactive-lab.html"]:
+            with self.subTest(name=name):
+                self.page.route("**/c28-shared-learning.js",lambda route:route.abort())
+                self.open(name)
+                self.assertTrue(self.page.locator("#moduleWarning").is_visible())
+                self.assertIn("folder assets",self.page.locator("#moduleWarning").inner_text())
+                self.assertEqual(self.page.locator("main").get_attribute("aria-disabled"),"true")
+                self.page.unroute("**/c28-shared-learning.js")
+
     def test_empty_state_is_not_shared_reference(self):
         self.open("c04-sma-quadratic-interactive-lab.html")
         self.assertTrue(self.page.evaluate("(()=>{const a=FondasiLearning.empty(),b=FondasiLearning.empty();a.reflection[0]=true;return !b.reflection[0]})()"))
