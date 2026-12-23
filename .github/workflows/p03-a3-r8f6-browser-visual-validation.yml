@@ -1,0 +1,41 @@
+name: P03-A3 R8F6 Chromium visual validation
+on:
+  push:
+    branches:
+      - feature/p03-a2c-academic-traceability
+    paths:
+      - 'content/p03/assets/**'
+      - 'content/p03/a3-r8f5-visual-test-harness.html'
+      - 'scripts/test-p03-a3-r8f6-browser.cjs'
+      - '.github/workflows/p03-a3-r8f6-browser-visual-validation.yml'
+  pull_request:
+    paths:
+      - 'content/p03/assets/**'
+      - 'content/p03/a3-r8f5-visual-test-harness.html'
+      - 'scripts/test-p03-a3-r8f6-browser.cjs'
+      - '.github/workflows/p03-a3-r8f6-browser-visual-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium-visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Run actual browser visual checks
+        run: node scripts/test-p03-a3-r8f6-browser.cjs
+      - name: Upload screenshots and result JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p03-a3-r8f6-chromium-visual
+          path: artifacts/p03-a3-r8f6/
+          if-no-files-found: warn
