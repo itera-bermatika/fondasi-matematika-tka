@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "stage": "P03-A3-R6P",
+  "version": "0.8.0",
+  "stage": "P03-A3-R6Q",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -252,7 +252,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -279,6 +279,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "Bilangan bulat, rasional, irasional, berpangkat bulat, bentuk akar, notasi ilmiah",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -291,7 +310,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -310,6 +329,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          21
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -322,7 +360,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -341,6 +379,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -353,7 +410,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -372,6 +429,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -384,7 +460,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -403,19 +479,38 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          22
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
       "id": "smp-s06",
       "source": "Perkaban 47/2025 halaman tercetak 23",
       "editorial_competency": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
-      "editorial_scope": "Hubungan sudut pada garis berpotongan/sejajar dan transversal; Pythagoras; kekongruenan/kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, kerucut.",
+      "editorial_scope": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
       "source_scope_summary": "Hubungan sudut, Pythagoras, kongruensi/kesebangunan, jaring-jaring prisma/tabung/limas/kerucut.",
       "source_boundary_summary": null,
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -434,6 +529,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -446,7 +560,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -465,6 +579,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          23
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -477,7 +610,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -496,19 +629,38 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
       "id": "smp-s09",
       "source": "Perkaban 47/2025 halaman tercetak 24",
       "editorial_competency": "Menyajikan dan menafsirkan data serta ukuran statistik.",
-      "editorial_scope": "Perumusan pertanyaan, penyajian dan interpretasi data; mean, median, modus, jangkauan; perbandingan beberapa kelompok; diagram batang/garis/lingkaran dan tabel.",
+      "editorial_scope": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
       "source_scope_summary": "Perumusan pertanyaan dan interpretasi data; mean/median/modus/jangkauan; perbandingan kelompok; jenis diagram.",
       "source_boundary_summary": null,
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -527,6 +679,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          24
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "Diagram batang, diagram garis, diagram lingkaran, dan tabel",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -539,7 +710,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -558,6 +729,25 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6q_primary_source_comparison": {
+        "regulation": "Perkaban 47/2025",
+        "printed_pages": [
+          25
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checked": true,
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE_SCOPE",
+        "editorial_competency_relation": "PARAPHRASE_NOT_VERBATIM",
+        "explicit_source_limitations": "No separate Batasan/Catatan text for this row",
+        "review_method": "manual source-table content comparison with pdftotext -layout pages 21–25",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_ACADEMIC_SIGNOFF",
+        "full_verbatim_transcription": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1211,5 +1401,17 @@
     "independent_signoff": 0,
     "verbatim_full_row_transcribed": 0,
     "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "r6q_summary": {
+    "smp_rows_checked": 10,
+    "smp_rows_coverage_match_after_corrections": 10,
+    "corrected_ids": [
+      "smp-s06",
+      "smp-s09"
+    ],
+    "cumulative_source_content_checked": 14,
+    "remaining_source_rows": 17,
+    "independent_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
   }
 }
