@@ -1,0 +1,87 @@
+{
+  "stage": "P03-A3-R8F",
+  "title": "Internal academic and official-source audit of two normalized pilot units",
+  "review_type": "Author-side internal audit, not independent academic signoff",
+  "official_source": {
+    "file": "Salinan Perkaban Nomor 47 Tahun 2025 tentang Kerangka Asesmen TKA_SD_MI dan SMP_MTs.pdf",
+    "sd": {
+      "printed_page": 13,
+      "verified_bullets": [
+        "Pecahan senilai menggunakan gambar dan simbol matematika;",
+        "Relasi berbagai bentuk pecahan (pecahan sederhana, desimal, persen);"
+      ],
+      "unit": "sd-s01-v2-u01",
+      "finding": "Both pilot themes explicitly present in SD official scope; pilot is narrower than full Bilangan Rasional subelement."
+    },
+    "smp": {
+      "printed_page": 21,
+      "verified_bullet": "Persamaan linear satu variabel;",
+      "unit": "smp-s02-v2-u01",
+      "finding": "PLSV explicitly present; PtLSV and SPLDV belong to broader subelement but not this pilot."
+    }
+  },
+  "mathematics": {
+    "sd": "Reviewed 3 examples, 5 exercises, 1 diagnostic; fraction conversions and equivalence calculations consistent.",
+    "smp": "Reviewed 3 examples, 5 exercises, 1 diagnostic; linear-equation solutions and substitutions consistent.",
+    "review_limit": "Internal human-readable inspection; no independent subject expert review or classroom assessment."
+  },
+  "findings": [
+    {
+      "id": "R8F-F01",
+      "severity": "MEDIUM",
+      "status": "FIXED",
+      "unit": "smp-s02-v2-u01",
+      "description": "L2 rubric said 'Operasi tambah 7' without specifying both sides; clarified addition to both sides and resulting 5x=25."
+    },
+    {
+      "id": "R8F-F02",
+      "severity": "LOW",
+      "status": "FIXED",
+      "unit": "smp-s02-v2-u01",
+      "description": "Diagnostic remediation recommended physical balance though actual visual is a symbolic flow diagram; aligned remediation to actual visual."
+    },
+    {
+      "id": "R8F-F03",
+      "severity": "HIGH",
+      "status": "PARTIALLY_RESOLVED",
+      "description": "Previously no official verbatim verification. Checked only topic bullets against original official PDF and recorded exact bullet wording and printed page; full independent regulatory review still outstanding."
+    },
+    {
+      "id": "R8F-F04",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "description": "Objective TP1 in SMP asks distinguishing non-PLSV but only one positive identification exercise exists; add contrasting nonexamples for coverage."
+    },
+    {
+      "id": "R8F-F05",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "description": "SD C3 refers to 20 colored boxes without a linked figure; can be solved textually but should explicitly present a diagram or rephrase as a verbal quantity."
+    },
+    {
+      "id": "R8F-F06",
+      "severity": "HIGH",
+      "status": "OPEN",
+      "description": "No independent academic signoff, student testing, or browser and screen reader verification."
+    }
+  ],
+  "updated_files": [
+    "content/p03/a3-r8e3-normalized-sd-pilot.json",
+    "content/p03/a3-r8e3-normalized-smp-pilot.json",
+    "scripts/validate-p03-a3-r8e3.cjs"
+  ],
+  "quality_gates": {
+    "official_bullet_source_checked": true,
+    "independent_academic_signoff": false,
+    "student_readability_tested": false,
+    "browser_render_verified": false,
+    "publication_ready": false,
+    "freeze": "DO_NOT_FREEZE"
+  },
+  "next_actions": [
+    "Expand SMP contrastive nonexamples and verify objective coverage.",
+    "Clarify SD C3 textual versus diagram dependency.",
+    "Run CI for latest head after modifications.",
+    "Arrange independent academic review and student readability tests."
+  ]
+}
