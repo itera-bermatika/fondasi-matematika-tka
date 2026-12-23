@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
-  "stage": "P03-A3-R6R",
+  "version": "1.0.0",
+  "stage": "P03-A3-R6S",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -1325,7 +1325,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1344,6 +1344,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          26
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "determinan matriks",
+          "invers matriks",
+          "operasi matriks"
+        ],
+        "source_limitations_or_notes": "Elemen matriks bilangan real; determinan dan invers matriks 2×2 atau 3×3.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1356,7 +1379,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1375,6 +1398,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "operasi polinomial",
+          "pemfaktoran polinomial",
+          "suku sisa"
+        ],
+        "source_limitations_or_notes": "Orde polinomial maksimum 4; semua koefisien real.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1387,7 +1433,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1414,6 +1460,27 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "domain, kodomain, range dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri"
+        ],
+        "source_limitations_or_notes": "Fungsi polinom orde maksimum 4; basis eksponensial bilangan asli.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1426,7 +1493,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1445,6 +1512,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          27
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "vektor bidang dan ruang",
+          "panjang vektor",
+          "operasi vektor"
+        ],
+        "source_limitations_or_notes": "Komponen vektor maksimum tiga.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1457,7 +1547,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1476,6 +1566,29 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "persamaan lingkaran",
+          "persamaan garis singgung lingkaran",
+          "luas dan keliling lingkaran atau bagian lingkaran"
+        ],
+        "source_limitations_or_notes": "Tidak ada batasan terpisah pada kolom catatan.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1488,7 +1601,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1507,6 +1620,28 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "translasi, refleksi, rotasi, dilatasi dan komposisi",
+          "matriks transformasi"
+        ],
+        "source_limitations_or_notes": "Objek geometri titik, garis, bangun datar.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     },
     {
@@ -1519,7 +1654,7 @@
       "source_page_checked": true,
       "normative_exact_competency": null,
       "normative_exact_limitations": null,
-      "comparison": "AWAITING_FULL_ROW_TRANSCRIPTION",
+      "comparison": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
       "reviewer": null,
       "approval": null,
       "r6h_discrepancy": {
@@ -1546,6 +1681,28 @@
         "full_row_competency_transcribed": false,
         "full_row_limitations_transcribed": false,
         "review_status": "PENDING_ROW_TEXT_COMPARISON"
+      },
+      "r6s_primary_source_comparison": {
+        "regulation": "Perkaban 45 Tahun 2025",
+        "printed_pages": [
+          28
+        ],
+        "source_columns": [
+          "Sub-elemen/Submateri",
+          "Kompetensi",
+          "Batasan/Catatan"
+        ],
+        "source_coverage_checklist": [
+          "limit fungsi aljabar",
+          "limit fungsi trigonometri"
+        ],
+        "source_limitations_or_notes": "Hanya limit yang dapat diselesaikan tanpa Teorema L’Hôpital.",
+        "editorial_scope_coverage": "MATCHES_PRIMARY_SOURCE",
+        "editorial_competency_relation": "EDITORIAL_PARAPHRASE_NOT_VERBATIM",
+        "method": "Direct text comparison with supplied official PDF, pdftotext -layout printed pages 26–28",
+        "review_status": "SOURCE_CONTENT_CHECKED_PENDING_INDEPENDENT_SIGNOFF",
+        "verbatim_full_row_transcribed": false,
+        "independent_reviewer": null
       }
     }
   ],
@@ -1646,6 +1803,16 @@
     "cumulative_source_content_checked": 24,
     "remaining_source_rows": 7,
     "academic_signoff": 0,
+    "decision": "DO_NOT_FREEZE"
+  },
+  "r6s_summary": {
+    "sma_lanjut_rows_checked": 7,
+    "editorial_scope_corrections": 0,
+    "cumulative_source_content_checked": 31,
+    "remaining_source_rows": 0,
+    "full_verbatim_transcribed": 0,
+    "independent_academic_signoff": 0,
+    "prerequisite_edges_approved": 0,
     "decision": "DO_NOT_FREEZE"
   }
 }
