@@ -7,7 +7,7 @@
 <h1 id="unitTitle">Template Unit Pembelajaran Multi-Materi</h1>
 <p class="notice">DRAF TEKNIS INTERNAL — bukan unit siswa siap pakai; belum melalui review akademik, uji siswa, atau NVDA. DO_NOT_FREEZE / NO_GO.</p>
 <p id="loadError" role="alert" hidden>Modul bersama atau konfigurasi unit tidak dapat dimuat. Simpan template HTML bersama folder assets yang berisi c28-shared-learning.js dan c30-unit-template-config.js.</p>
-<p id="unitMeta" class="muted"></p>
+<p id="unitMeta" class="muted"></p><p><a href="?unit=linear">Contoh fungsi linear</a> · <a href="?unit=quadratic">Contoh fungsi kuadrat</a></p>
 <nav aria-label="Tahap pembelajaran"><ol>
 <li><button type="button" data-go="explore">Eksplorasi</button></li>
 <li><button type="button" data-go="guided">Guided Learning</button></li>
@@ -31,13 +31,16 @@
 </main>
 <script src="assets/c28-shared-learning.js"></script>
 <script src="assets/c30-unit-template-config.js"></script>
+<script src="assets/c31-quadratic-template-config.js"></script>
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id);
-if(!window.FondasiLearning||!window.FondasiUnitTemplate){$('loadError').hidden=false;return;}
+const selected=new URLSearchParams(window.location.search).get('unit')||'linear';
+const registry={linear:window.FondasiUnitTemplate,quadratic:window.FondasiQuadraticTemplate};
+if(!window.FondasiLearning||!Object.prototype.hasOwnProperty.call(registry,selected)||!registry[selected]){$('loadError').hidden=false;return;}
 let config;
-try{config=FondasiLearning.configure(FondasiUnitTemplate);}catch(e){$('loadError').hidden=false;return;}
-const unit=FondasiUnitTemplate;
+try{config=FondasiLearning.configure(registry[selected]);}catch(e){$('loadError').hidden=false;return;}
+const unit=registry[selected];
 if(!unit.explore||!unit.guide||!Array.isArray(unit.hints)||!unit.hints.length||!Array.isArray(unit.example)||!unit.example.length){$('loadError').hidden=false;return;}
 document.documentElement.dataset.unitId=config.id;
 $('unitTitle').textContent=unit.title;
