@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "stage": "P03-A3-R1",
-  "status": "DRAFT_NOT_FROZEN",
+  "version": "0.3.0",
+  "stage": "P03-A3-R2",
+  "status": "PROVISIONAL_NOT_FROZEN",
   "purpose": "Peta subelemen untuk desain konten orisinal; bukan bank soal contoh resmi",
   "source_provenance": "Editorial paraphrases informed by normative subelement rules and prior audits; NOT verbatim regulation. Verify exact competence and limits against primary PDFs before publication.",
   "entries": [
@@ -514,6 +514,10 @@
     "all_scope_fields_filled": true,
     "verbatim_normative_validation": false,
     "independent_signoff": false,
-    "ci_verified": false
-  }
+    "ci_verified": false,
+    "all_learning_units_mapped": true,
+    "prerequisite_sequence_validated": false
+  },
+  "learning_units_path": "content/p03/a3-r2-learning-units.json",
+  "normative_validation_status": "source-pages-located-verbatim-row-validation-pending"
 }
