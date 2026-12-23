@@ -59,6 +59,19 @@ class TwoTopicTemplateTests(unittest.TestCase):
         self.page.route("**/c31-quadratic-template-config.js",lambda route:route.abort())
         self.open("quadratic")
         self.assertTrue(self.page.locator("#loadError").is_visible())
+    def test_invalid_quadratic_example_rejected(self):
+        bad="""window.FondasiQuadraticTemplate={id:'SMA-TEMPLATE-QUADRATIC-01',topic:'fungsi-kuadrat',stages:['explore','guided','formative','reflection'],title:'Contoh',explore:'Eksplorasi',guide:'Pertanyaan',hints:['Petunjuk'],example:[[0,3],[1,'not-a-number']]};"""
+        self.page.route("**/c31-quadratic-template-config.js",lambda route:route.fulfill(status=200,content_type="application/javascript",body=bad))
+        self.open("quadratic")
+        self.assertTrue(self.page.locator("#loadError").is_visible())
+        self.assertEqual(self.page.locator("#example tr").count(),0)
+
+    def test_invalid_quadratic_hints_rejected(self):
+        bad="""window.FondasiQuadraticTemplate={id:'SMA-TEMPLATE-QUADRATIC-01',topic:'fungsi-kuadrat',stages:['explore','guided','formative','reflection'],title:'Contoh',explore:'Eksplorasi',guide:'Pertanyaan',hints:[null],example:[[0,3]]};"""
+        self.page.route("**/c31-quadratic-template-config.js",lambda route:route.fulfill(status=200,content_type="application/javascript",body=bad))
+        self.open("quadratic")
+        self.assertTrue(self.page.locator("#loadError").is_visible())
+
     def test_mobile_both_topics(self):
         for unit in ("linear","quadratic"):
             for width in (320,375):
