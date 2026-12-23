@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A3-R2",
-  "status": "PROVISIONAL_NOT_FROZEN",
+  "version": "0.2.0",
+  "stage": "P03-A3-R5",
+  "status": "SYNCHRONIZED_PROVISIONAL_NOT_FROZEN",
   "normative_validation_method": "31 entries linked to Perkaban printed pages from A2C rules; actual table content is available in project PDF but verbatim row-level comparison and scope signoff are not complete.",
   "source_distinction": {
     "normative": "Perkaban 45/2025 and 47/2025",
@@ -16,7 +16,7 @@
       "subelement_id": "sd-s01",
       "title": "Bilangan Rasional",
       "learning_objective_draft": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
-      "content_scope_draft": "Pecahan senilai; urutan pecahan; desimal dan persen; operasi bilangan cacah; operasi pecahan; KPK dan FPB.",
+      "content_scope_draft": "Pecahan senilai; perbandingan/pengurutan pecahan; pecahan-desimal-persen; operasi bilangan cacah; penjumlahan/pengurangan pecahan; perkalian/pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB.",
       "sequence_within_level": 1,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -36,7 +36,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sd-s02",
@@ -45,7 +47,7 @@
       "subelement_id": "sd-s02",
       "title": "Objek Geometri",
       "learning_objective_draft": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
-      "content_scope_draft": "Segitiga, segiempat, segibanyak; kubus, balok, gabungannya; tampak depan, atas, dan samping.",
+      "content_scope_draft": "Konstruksi bangun ruang dan visualisasi spasial (depan, atas, samping); bangun datar segitiga, segiempat, segibanyak; bangun ruang kubus, balok, gabungannya.",
       "sequence_within_level": 2,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -65,7 +67,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sd-s03",
@@ -74,7 +78,7 @@
       "subelement_id": "sd-s03",
       "title": "Pengukuran",
       "learning_objective_draft": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
-      "content_scope_draft": "Panjang, berat, volume, waktu, kecepatan, keliling, luas, volume kubus/balok, sudut, penaksiran.",
+      "content_scope_draft": "Satuan baku panjang, berat, volume, waktu dan hubungan antarsatuan; keliling/luas bangun datar, volume kubus/balok, besar sudut, kecepatan dan penaksiran sesuai tabel SD.",
       "sequence_within_level": 3,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -94,7 +98,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sd-s04",
@@ -103,7 +109,7 @@
       "subelement_id": "sd-s04",
       "title": "Penyajian dan Penggunaan Data",
       "learning_objective_draft": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
-      "content_scope_draft": "Piktogram, diagram batang, tabel frekuensi, dan interpretasi data.",
+      "content_scope_draft": "Penyajian, pembacaan dan penggunaan data pada gambar, piktogram, diagram batang dan tabel frekuensi sesuai tabel SD.",
       "sequence_within_level": 4,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -123,7 +129,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s01",
@@ -132,7 +140,7 @@
       "subelement_id": "smp-s01",
       "title": "Bilangan Real",
       "learning_objective_draft": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
-      "content_scope_draft": "Bilangan real, representasi, operasi dan sifat-sifatnya.",
+      "content_scope_draft": "Jenis, sifat dan operasi bilangan real; perbandingan senilai/berbalik nilai; bilangan berpangkat bulat, bentuk akar dan notasi ilmiah sesuai tabel SMP.",
       "sequence_within_level": 5,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -152,7 +160,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s02",
@@ -161,7 +171,7 @@
       "subelement_id": "smp-s02",
       "title": "Persamaan dan Pertidaksamaan Linier",
       "learning_objective_draft": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
-      "content_scope_draft": "Persamaan dan pertidaksamaan linier serta sistem yang tercakup pada kerangka SMP.",
+      "content_scope_draft": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
       "sequence_within_level": 6,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -181,7 +191,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s03",
@@ -190,7 +202,7 @@
       "subelement_id": "smp-s03",
       "title": "Bentuk Aljabar",
       "learning_objective_draft": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
-      "content_scope_draft": "Bentuk aljabar, operasi dan manipulasi bentuk aljabar.",
+      "content_scope_draft": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
       "sequence_within_level": 7,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -210,7 +222,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s04",
@@ -219,7 +233,7 @@
       "subelement_id": "smp-s04",
       "title": "Fungsi",
       "learning_objective_draft": "Menafsirkan fungsi dan berbagai representasinya.",
-      "content_scope_draft": "Relasi fungsi, nilai fungsi, representasi tabel, grafik, dan rumus.",
+      "content_scope_draft": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
       "sequence_within_level": 8,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -239,7 +253,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s05",
@@ -248,7 +264,7 @@
       "subelement_id": "smp-s05",
       "title": "Barisan dan Deret",
       "learning_objective_draft": "Menganalisis pola bilangan, barisan, dan deret.",
-      "content_scope_draft": "Pola, suku barisan, dan jumlah deret dalam cakupan SMP.",
+      "content_scope_draft": "Barisan berhingga bilangan dan deret berhingga bilangan.",
       "sequence_within_level": 9,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -268,7 +284,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s06",
@@ -277,7 +295,7 @@
       "subelement_id": "smp-s06",
       "title": "Objek Geometri",
       "learning_objective_draft": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
-      "content_scope_draft": "Bangun datar/ruang, hubungan sudut dan garis, kesebangunan, kekongruenan, dan Pythagoras sesuai cakupan.",
+      "content_scope_draft": "Hubungan sudut pada garis berpotongan/sejajar dan transversal; Pythagoras; kekongruenan/kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, kerucut.",
       "sequence_within_level": 10,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -297,7 +315,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s07",
@@ -306,7 +326,7 @@
       "subelement_id": "smp-s07",
       "title": "Transformasi Geometri",
       "learning_objective_draft": "Menganalisis hasil transformasi geometri.",
-      "content_scope_draft": "Translasi, refleksi, rotasi, dan dilatasi sesuai cakupan SMP.",
+      "content_scope_draft": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
       "sequence_within_level": 11,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -326,7 +346,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s08",
@@ -335,7 +357,7 @@
       "subelement_id": "smp-s08",
       "title": "Pengukuran",
       "learning_objective_draft": "Menghitung dan menafsirkan besaran geometri.",
-      "content_scope_draft": "Keliling, luas, volume, dan ukuran geometri dalam cakupan SMP.",
+      "content_scope_draft": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
       "sequence_within_level": 12,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -355,7 +377,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s09",
@@ -364,7 +388,7 @@
       "subelement_id": "smp-s09",
       "title": "Data",
       "learning_objective_draft": "Menyajikan dan menafsirkan data serta ukuran statistik.",
-      "content_scope_draft": "Penyajian data dan ukuran pemusatan/penyebaran sesuai cakupan SMP.",
+      "content_scope_draft": "Perumusan pertanyaan, penyajian dan interpretasi data; mean, median, modus, jangkauan; perbandingan beberapa kelompok; diagram batang/garis/lingkaran dan tabel.",
       "sequence_within_level": 13,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -384,7 +408,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-smp-s10",
@@ -393,7 +419,7 @@
       "subelement_id": "smp-s10",
       "title": "Peluang",
       "learning_objective_draft": "Menentukan dan menafsirkan peluang kejadian.",
-      "content_scope_draft": "Ruang sampel dan peluang kejadian dalam cakupan SMP.",
+      "content_scope_draft": "Peluang dan frekuensi relatif kejadian tunggal.",
       "sequence_within_level": 14,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -413,7 +439,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s01",
@@ -422,7 +450,7 @@
       "subelement_id": "sma_wajib-s01",
       "title": "Bilangan Real",
       "learning_objective_draft": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
-      "content_scope_draft": "Jenis bilangan real, operasi, sifat, dan bilangan berpangkat.",
+      "content_scope_draft": "Jenis/sifat bilangan real dan operasi; bilangan berpangkat serta sifat operasi sesuai tabel SMA wajib.",
       "sequence_within_level": 15,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -442,7 +470,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s02",
@@ -451,7 +481,7 @@
       "subelement_id": "sma_wajib-s02",
       "title": "Persamaan dan Pertidaksamaan Linear",
       "learning_objective_draft": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
-      "content_scope_draft": "Sistem linear multivariabel dan program linear sesuai batasan kerangka.",
+      "content_scope_draft": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
       "sequence_within_level": 16,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -471,7 +501,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s03",
@@ -480,7 +512,7 @@
       "subelement_id": "sma_wajib-s03",
       "title": "Fungsi",
       "learning_objective_draft": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
-      "content_scope_draft": "Fungsi, komposisi fungsi, invers fungsi, domain dan representasi yang relevan.",
+      "content_scope_draft": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
       "sequence_within_level": 17,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -500,7 +532,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s04",
@@ -509,7 +543,7 @@
       "subelement_id": "sma_wajib-s04",
       "title": "Barisan dan Deret",
       "learning_objective_draft": "Menggunakan barisan dan deret untuk memodelkan masalah.",
-      "content_scope_draft": "Barisan dan deret aritmetika maupun geometri.",
+      "content_scope_draft": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
       "sequence_within_level": 18,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -529,7 +563,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s05",
@@ -538,7 +574,7 @@
       "subelement_id": "sma_wajib-s05",
       "title": "Objek Geometri",
       "learning_objective_draft": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
-      "content_scope_draft": "Garis, sudut, bidang, kesebangunan, kekongruenan, dan Pythagoras.",
+      "content_scope_draft": "Hubungan sudut, garis dan bidang; kesebangunan/kekongruenan; Teorema Pythagoras sesuai tabel SMA wajib.",
       "sequence_within_level": 19,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -558,7 +594,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s06",
@@ -567,7 +605,7 @@
       "subelement_id": "sma_wajib-s06",
       "title": "Transformasi Geometri",
       "learning_objective_draft": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
-      "content_scope_draft": "Transformasi pada bidang sesuai cakupan SMA wajib.",
+      "content_scope_draft": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
       "sequence_within_level": 20,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -587,7 +625,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s07",
@@ -596,7 +636,7 @@
       "subelement_id": "sma_wajib-s07",
       "title": "Pengukuran",
       "learning_objective_draft": "Menggunakan pengukuran geometri untuk menentukan besaran.",
-      "content_scope_draft": "Panjang, luas, volume, jarak, dan ukuran geometri sesuai cakupan SMA wajib.",
+      "content_scope_draft": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
       "sequence_within_level": 21,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -616,7 +656,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s08",
@@ -625,7 +667,7 @@
       "subelement_id": "sma_wajib-s08",
       "title": "Perbandingan Trigonometri",
       "learning_objective_draft": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
-      "content_scope_draft": "Perbandingan trigonometri dan aplikasinya sesuai cakupan SMA wajib.",
+      "content_scope_draft": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
       "sequence_within_level": 22,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -645,7 +687,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s09",
@@ -654,7 +698,7 @@
       "subelement_id": "sma_wajib-s09",
       "title": "Data",
       "learning_objective_draft": "Menganalisis penyajian data dan ukuran statistik.",
-      "content_scope_draft": "Representasi data dan statistika deskriptif sesuai cakupan SMA wajib.",
+      "content_scope_draft": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
       "sequence_within_level": 23,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -674,7 +718,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_wajib-s10",
@@ -683,7 +729,7 @@
       "subelement_id": "sma_wajib-s10",
       "title": "Peluang",
       "learning_objective_draft": "Menggunakan konsep peluang untuk menalar kejadian.",
-      "content_scope_draft": "Pencacahan dan peluang sesuai cakupan SMA wajib.",
+      "content_scope_draft": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
       "sequence_within_level": 24,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -703,7 +749,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s01",
@@ -712,7 +760,7 @@
       "subelement_id": "sma_lanjut-s01",
       "title": "Matriks",
       "learning_objective_draft": "Menggunakan operasi, determinan, dan invers matriks.",
-      "content_scope_draft": "Elemen real; determinan dan invers matriks 2×2 atau 3×3.",
+      "content_scope_draft": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
       "sequence_within_level": 25,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -732,7 +780,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s02",
@@ -741,7 +791,7 @@
       "subelement_id": "sma_lanjut-s02",
       "title": "Polinomial",
       "learning_objective_draft": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
-      "content_scope_draft": "Polinomial berderajat paling tinggi 4 dengan koefisien real.",
+      "content_scope_draft": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
       "sequence_within_level": 26,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -761,7 +811,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s03",
@@ -770,7 +822,7 @@
       "subelement_id": "sma_lanjut-s03",
       "title": "Fungsi",
       "learning_objective_draft": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
-      "content_scope_draft": "Fungsi polinom (derajat ≤4), rasional, akar, eksponensial (basis bilangan asli), logaritma, mutlak, trigonometri.",
+      "content_scope_draft": "Domain, kodomain, range, grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri; polinom derajat maksimum 4; basis eksponensial bilangan asli.",
       "sequence_within_level": 27,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -790,7 +842,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s04",
@@ -799,7 +853,7 @@
       "subelement_id": "sma_lanjut-s04",
       "title": "Vektor",
       "learning_objective_draft": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
-      "content_scope_draft": "Vektor dengan paling banyak tiga komponen; panjang dan operasi vektor.",
+      "content_scope_draft": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
       "sequence_within_level": 28,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -819,7 +873,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s05",
@@ -828,7 +884,7 @@
       "subelement_id": "sma_lanjut-s05",
       "title": "Lingkaran",
       "learning_objective_draft": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
-      "content_scope_draft": "Persamaan lingkaran, garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "content_scope_draft": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
       "sequence_within_level": 29,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -848,7 +904,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s06",
@@ -857,7 +915,7 @@
       "subelement_id": "sma_lanjut-s06",
       "title": "Transformasi Geometri",
       "learning_objective_draft": "Menganalisis transformasi geometri pada objek yang sesuai.",
-      "content_scope_draft": "Transformasi geometri dan objek titik/bangun sesuai batasan tabel normatif.",
+      "content_scope_draft": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
       "sequence_within_level": 30,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -877,7 +935,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     },
     {
       "unit_id": "unit-sma_lanjut-s07",
@@ -886,7 +946,7 @@
       "subelement_id": "sma_lanjut-s07",
       "title": "Limit",
       "learning_objective_draft": "Menggunakan konsep limit dalam penyelesaian masalah.",
-      "content_scope_draft": "Limit fungsi sesuai cakupan Kalkulus Matematika Tingkat Lanjut.",
+      "content_scope_draft": "Limit fungsi aljabar dan trigonometri yang dapat diselesaikan tanpa Teorema L’Hôpital.",
       "sequence_within_level": 31,
       "sequence_status": "catalog-order-not-prerequisite-validated",
       "module_parts": [
@@ -906,7 +966,9 @@
         ]
       },
       "normative_row_verified": false,
-      "academic_signoff": null
+      "academic_signoff": null,
+      "scope_sync_source": "content/p03/a3-learning-competency-map.json v0.4.0",
+      "scope_validation": "editorial-reconciled-not-academically-signed-off"
     }
   ],
   "coverage": {
@@ -922,6 +984,7 @@
     "verbatim_normative_row_check": false,
     "prerequisite_sequence_validated": false,
     "academic_signoff": false,
-    "ci_verified": false
+    "ci_verified": false,
+    "scope_synchronized_with_matrix": true
   }
 }
