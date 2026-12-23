@@ -6,7 +6,7 @@ function mount(host,model){
  const d=host.ownerDocument,ns='http://www.w3.org/2000/svg';
  const el=(tag,attrs={})=>{const x=d.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,String(v));return x;};
  const controls=d.createElement('div'),label=d.createElement('label');label.textContent='Rentang tampilan x (simetris): ';
- const slider=d.createElement('input');slider.type='range';slider.min='3';slider.max='12';slider.step='1';slider.value='6';slider.id='rationalViewport';
+ const slider=d.createElement('input');slider.type='range';slider.min='3';slider.max='12';slider.step='1';slider.value='6';slider.id='rationalViewport';slider.setAttribute('aria-describedby','rationalViewportValue');
  label.htmlFor=slider.id;const output=d.createElement('output');output.id='rationalViewportValue';controls.append(label,slider,output);
  const svg=el('svg',{viewBox:'0 0 640 360',role:'img','aria-labelledby':'rationalGraphTitle rationalGraphDesc'});
  const title=el('title',{id:'rationalGraphTitle'});title.textContent='Grafik fungsi rasional dengan dua cabang';
