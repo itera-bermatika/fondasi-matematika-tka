@@ -112,29 +112,29 @@ $('guidePrev').disabled=guideIndex===0;$('guideNext').disabled=guideIndex===guid
 $('guideStatus').textContent='Langkah '+(guideIndex+1)+' aktif. Umpan balik tidak menentukan benar atau salah.';
 }
 function guidedFeedback(step,text){
-const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID').replace(/\\s+/g,' ');
+const raw=text.trim(),lower=raw.toLocaleLowerCase('id-ID').replace(/\s+/g,' ');
 if(!raw)return 'Tuliskan dulu pengamatan dan alasanmu. Bandingkan paling sedikit dua keadaan pada grafik atau tabel.';
 if(raw.length<18)return 'Penjelasanmu masih singkat. Tambahkan bukti dari grafik, tabel, atau nilai parameter; sistem belum dapat memeriksa kebenarannya.';
 // Pemeriksaan konservatif: hanya frasa eksplisit; bukan penilai benar/salah atau NLP semantik.
-const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
+const negated=/(?:tidak|bukan|belum|tanpa|salah|keliru|jangan|tak)\s+(?:(?:selalu|pernah|ada|merupakan|menjadi)\s+)?(?:minimum|maksimum|simetri|sumbu|range|kodomain|domain|atas|bawah|terkecil|terbesar)/.test(lower);
 const uncertainty=/(?:tidak yakin|belum yakin|ragu|mungkin|apakah|sepertinya|saya belum tahu|saya tidak tahu)/.test(lower);
-const incorrectA=/(?:a\\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
-const incorrectRange=/(?:range\\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\\s+diskret[^.!?;]{0,45}(?:kurva\\s+kontinu|semua\\s+bilangan\\s+real))/.test(lower);
+const incorrectA=/(?:a\s*(?:>|positif)[^.!?;]{0,65}(?:bawah|maksimum)|a\s*(?:<|negatif)[^.!?;]{0,65}(?:atas|minimum)|(?:positif)[^.!?;]{0,45}(?:bawah|maksimum)|(?:negatif)[^.!?;]{0,45}(?:atas|minimum))/.test(lower);
+const incorrectRange=/(?:range\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}kodomain|kodomain\s*(?:selalu|adalah|=|sama)[^.!?;]{0,25}range|domain\s+diskret[^.!?;]{0,45}(?:kurva\s+kontinu|semua\s+bilangan\s+real))/.test(lower);
 if(negated||uncertainty)return 'Ada penyangkalan atau keraguan dalam tulisanmu. Sistem tidak dapat menentukan maksudnya dengan pasti. Tulis ulang dugaan dalam kalimat positif, lalu bandingkan dengan bukti grafik atau tabel.';
 if(step===0){
 if(incorrectA)return 'Periksa kembali hubungan tanda a, arah buka, dan jenis ekstrem pada domain real. Coba dua nilai a yang berbeda tanda dan bandingkan titik puncaknya; sistem tidak memutuskan benar/salah.';
-if(/\\b(?:atas|bawah)\\b/.test(lower)&&/\\b(?:minimum|maksimum|minimal|maksimal|terkecil|terbesar)\\b/.test(lower))
+if(/\b(?:atas|bawah)\b/.test(lower)&&/\b(?:minimum|maksimum|minimal|maksimal|terkecil|terbesar)\b/.test(lower))
 return 'Kamu menyebut arah buka dan ekstrem. Uji kesesuaian hubungan itu untuk a positif dan negatif menggunakan grafik; ini bukan verifikasi jawaban.';
-if(/\\b(?:atas|bawah)\\b/.test(lower))return 'Kamu membahas arah buka. Bandingkan juga jenis ekstrem pada domain real.';
+if(/\b(?:atas|bawah)\b/.test(lower))return 'Kamu membahas arah buka. Bandingkan juga jenis ekstrem pada domain real.';
 return 'Bandingkan dua tanda a, lalu nyatakan arah buka dan apakah puncak menjadi minimum atau maksimum pada domain real.';
 }
 if(step===1){
-if(/\\b(?:simetri|sumbu)\\b/.test(lower)&&/(?:\\bb\\b|koefisien|geser|berubah|pindah)/.test(lower))
+if(/\b(?:simetri|sumbu)\b/.test(lower)&&/(?:\bb\b|koefisien|geser|berubah|pindah)/.test(lower))
 return 'Kamu membahas sumbu simetri dan perubahan parameter. Uji dengan dua nilai b dan periksa x = −b/(2a); ini bukan verifikasi jawaban.';
 return 'Tuliskan dua nilai b yang dicoba, lalu bandingkan posisi x pada sumbu simetri ketika a dan c tetap.';
 }
 if(incorrectRange)return 'Periksa kembali apakah kodomain dan range harus sama. Bandingkan himpunan keluaran yang benar-benar diperoleh dengan kodomain yang dideklarasikan; sistem tidak memutuskan benar/salah.';
-if(/\\b(?:domain|diskret|real|titik)\\b/.test(lower)&&/\\b(?:range|kodomain|keluaran|hasil)\\b/.test(lower))
+if(/\b(?:domain|diskret|real|titik)\b/.test(lower)&&/\b(?:range|kodomain|keluaran|hasil)\b/.test(lower))
 return 'Kamu membahas domain dan keluaran. Periksa apakah range hanya berisi keluaran yang muncul dan apakah seluruh kodomain harus terpakai; ini bukan verifikasi jawaban.';
 return 'Bandingkan banyak titik pada domain diskret dengan kurva domain real, lalu bedakan kodomain yang dideklarasikan dari range yang dihasilkan.';
 }
