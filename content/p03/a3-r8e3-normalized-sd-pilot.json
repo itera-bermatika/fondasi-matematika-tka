@@ -1,0 +1,320 @@
+{
+  "schema_version": "P03-A3-R8E3-v1",
+  "unit_id": "sd-s01-v2-u01",
+  "parent_subelement_id": "sd-s01",
+  "level": "SD",
+  "title": "Pecahan Senilai serta Hubungan Pecahan, Desimal, dan Persen",
+  "source_scope": {
+    "regulation": "Perkaban 47/2025",
+    "printed_page": 13,
+    "editorial_not_verbatim": true
+  },
+  "objectives": [
+    {
+      "id": "TP1",
+      "statement": "Diberikan gambar daerah yang dibagi sama besar, peserta didik menentukan pecahan bagian yang diarsir dan pecahan senilainya dengan tepat.",
+      "evidence": "Penyebut menyatakan jumlah bagian sama besar; pembilang bagian terpilih."
+    },
+    {
+      "id": "TP2",
+      "statement": "Diberikan dua pecahan sederhana, peserta didik memeriksa kesenilaiannya dengan mengalikan pembilang dan penyebut oleh bilangan sama tak nol atau menyederhanakan pecahan.",
+      "evidence": "Pecahan setara dan alasan sah."
+    },
+    {
+      "id": "TP3",
+      "statement": "Diberikan pecahan sederhana berpenyebut 2, 4, 5, 10, 20, 25, 50, atau 100, peserta didik menuliskan representasi desimal dan persen yang sesuai.",
+      "evidence": "Nilai pecahan, desimal, persen sama."
+    }
+  ],
+  "orientation": {
+    "prompt": "Dua kue sama besar: kue A dibagi 2 bagian sama besar dan diambil 1 bagian; kue B dibagi 4 bagian sama besar dan diambil 2 bagian. Apakah banyak kue yang diambil sama?",
+    "expected": "Sama, karena 1/2 = 2/4.",
+    "misconception": "Penyebut lebih besar tidak selalu berarti nilai pecahan lebih besar."
+  },
+  "concepts": [
+    {
+      "name": "Pecahan bagian dari keseluruhan",
+      "text": "Dalam model satu keseluruhan yang dibagi menjadi b bagian sama besar, a/b menyatakan a bagian yang dipilih, dengan b bilangan asli positif dan 0 ≤ a ≤ b. Pecahan lebih dari 1 dapat dimodelkan dengan lebih dari satu keseluruhan berukuran sama.",
+      "notation": "a/b; b ≠ 0"
+    },
+    {
+      "name": "Pecahan senilai",
+      "text": "Untuk k bilangan asli positif, a/b = (a×k)/(b×k). Sebaliknya, pembilang dan penyebut boleh dibagi faktor bersama yang bukan nol.",
+      "caution": "Mengalikan pembilang saja mengubah nilai pecahan."
+    },
+    {
+      "name": "Desimal dan persen",
+      "text": "Pecahan dapat ditulis dalam bentuk desimal; persen berarti per seratus. Untuk pecahan sederhana tertentu, ubah penyebut menjadi 10 atau 100 agar hubungan terlihat.",
+      "examples": [
+        "1/2 = 0,5 = 50%",
+        "3/4 = 0,75 = 75%",
+        "1/5 = 0,2 = 20%"
+      ]
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "C1",
+      "objective_ids": [
+        "TP1",
+        "TP2"
+      ],
+      "problem": "Sebuah persegi panjang dibagi menjadi 8 petak sama luas; 6 petak diarsir. Nyatakan bagian yang diarsir sebagai pecahan dan sederhanakan.",
+      "steps": [
+        "Ada 8 petak sama luas dan 6 diarsir, sehingga pecahannya 6/8.",
+        "Pembilang dan penyebut memiliki faktor bersama 2.",
+        "Bagi keduanya dengan 2: 6/8 = (6÷2)/(8÷2) = 3/4.",
+        "Artinya, 6 dari 8 petak sama dengan 3 dari 4 bagian sama luas."
+      ],
+      "answer": "6/8 = 3/4",
+      "verification": "6/8 dan 3/4 sama nilainya karena pembilang dan penyebut 6/8 sama-sama dibagi 2.",
+      "visual_asset_id": "V2",
+      "visual_asset_ids": [
+        "V2"
+      ]
+    },
+    {
+      "id": "C2",
+      "objective_ids": [
+        "TP2",
+        "TP3"
+      ],
+      "problem": "Ubah 3/5 menjadi pecahan berpenyebut 100, desimal, dan persen.",
+      "steps": [
+        "Kalikan pembilang dan penyebut dengan 20 agar penyebut menjadi 100.",
+        "3/5 = 60/100.",
+        "60/100 = 0,60 = 0,6.",
+        "Karena persen berarti per seratus, 60/100 = 60%."
+      ],
+      "answer": "3/5 = 0,6 = 60%",
+      "verification": "0,6×5 = 3.",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "C3",
+      "objective_ids": [
+        "TP1",
+        "TP3"
+      ],
+      "problem": "Dari 20 kotak sama besar, 5 berwarna biru. Berapa persen yang biru?",
+      "steps": [
+        "Bagian biru adalah 5/20.",
+        "Sederhanakan 5/20 menjadi 1/4.",
+        "Ubah 1/4 menjadi 25/100.",
+        "Jadi bagian biru adalah 25%."
+      ],
+      "answer": "25%",
+      "verification": "25% dari 20 adalah 5.",
+      "visual_asset_ids": []
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1",
+      "kind": "konsep",
+      "problem": "Apakah 2/3 dan 4/6 senilai? Jelaskan.",
+      "answer": "Ya.",
+      "solution": "Kalikan pembilang dan penyebut 2/3 dengan 2: (2×2)/(3×2) = 4/6.",
+      "rubric_points": 2,
+      "rubric_item_id": "L1",
+      "points": 2,
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L2",
+      "kind": "representasi",
+      "problem": "Sebuah gambar berisi 12 petak sama luas, 9 diarsir. Tulis pecahan dan bentuk paling sederhananya.",
+      "answer": "9/12 = 3/4.",
+      "solution": "9 dari 12 petak diarsir; bagi pembilang dan penyebut dengan 3.",
+      "rubric_points": 2,
+      "visual_asset_id": "V3",
+      "rubric_item_id": "L2",
+      "points": 2,
+      "visual_asset_ids": [
+        "V3"
+      ]
+    },
+    {
+      "id": "L3",
+      "kind": "prosedur",
+      "problem": "Ubah 7/10 menjadi desimal dan persen.",
+      "answer": "0,7 dan 70%.",
+      "solution": "7/10 = 0,7 = 70/100 = 70%.",
+      "rubric_points": 2,
+      "rubric_item_id": "L3",
+      "points": 2,
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L4",
+      "kind": "penerapan",
+      "problem": "Sebanyak 15 dari 25 siswa memilih buku cerita. Nyatakan proporsi tersebut sebagai pecahan sederhana dan persen.",
+      "answer": "3/5 dan 60%.",
+      "solution": "15/25 = 3/5 = 60/100 = 60%.",
+      "rubric_points": 3,
+      "rubric_item_id": "L4",
+      "points": 3,
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L5",
+      "kind": "miskonsepsi",
+      "problem": "Seorang siswa mengatakan 3/6 lebih besar daripada 1/2 karena 3 lebih besar dari 1. Benarkah? Jelaskan.",
+      "answer": "Tidak. Nilainya sama.",
+      "solution": "3/6 = (3÷3)/(6÷3) = 1/2. Pembilang tidak boleh dibandingkan tanpa memperhatikan penyebut.",
+      "rubric_points": 3,
+      "rubric_item_id": "L5",
+      "points": 3,
+      "visual_asset_ids": []
+    }
+  ],
+  "assessment_rubric": {
+    "total_points": 12,
+    "item_criteria": [
+      {
+        "exercise_id": "L1",
+        "max_points": 2,
+        "criteria": [
+          {
+            "description": "Menyatakan kedua pecahan senilai.",
+            "points": 1
+          },
+          {
+            "description": "Memberikan alasan perkalian pembilang dan penyebut dengan faktor sama.",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L2",
+        "max_points": 2,
+        "criteria": [
+          {
+            "description": "Menuliskan 9/12 dari bagian diarsir.",
+            "points": 1
+          },
+          {
+            "description": "Menyederhanakan dengan benar menjadi 3/4.",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L3",
+        "max_points": 2,
+        "criteria": [
+          {
+            "description": "Desimal 0,7 benar.",
+            "points": 1
+          },
+          {
+            "description": "Persen 70% benar.",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L4",
+        "max_points": 3,
+        "criteria": [
+          {
+            "description": "Menuliskan proporsi 15/25.",
+            "points": 1
+          },
+          {
+            "description": "Menyederhanakan menjadi 3/5.",
+            "points": 1
+          },
+          {
+            "description": "Mengubah menjadi 60%.",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L5",
+        "max_points": 3,
+        "criteria": [
+          {
+            "description": "Menolak klaim bahwa 3/6 lebih besar.",
+            "points": 1
+          },
+          {
+            "description": "Menunjukkan 3/6=1/2 dengan cara sah.",
+            "points": 1
+          },
+          {
+            "description": "Menjelaskan bahwa pembilang harus ditafsirkan bersama penyebut.",
+            "points": 1
+          }
+        ]
+      }
+    ]
+  },
+  "diagnostic": {
+    "id": "D1",
+    "type": "single_choice_with_feedback",
+    "question": "Manakah yang senilai dengan 2/5?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2/10",
+        "feedback": "Penyebut diubah tanpa mengubah pembilang dengan faktor yang sama."
+      },
+      {
+        "key": "B",
+        "text": "4/10",
+        "feedback": "Benar: pembilang dan penyebut sama-sama dikali 2."
+      },
+      {
+        "key": "C",
+        "text": "3/6",
+        "feedback": "Menambahkan 1 ke pembilang dan penyebut tidak menjaga nilai pecahan."
+      },
+      {
+        "key": "D",
+        "text": "4/5",
+        "feedback": "Pembilang saja yang dikalikan 2 sehingga nilainya berubah."
+      }
+    ],
+    "correct": "B",
+    "explanation": "2/5 = (2×2)/(5×2) = 4/10.",
+    "remediation": "Gunakan dua persegi panjang berukuran sama, masing-masing dibagi 5 dan 10 bagian sama luas, lalu arsir 2 dan 4 bagian. Periksa bahwa luas arsiran sama.",
+    "access_blocking": false,
+    "psychometric_validation": "NOT_DONE",
+    "optional_reason_prompt": "Jelaskan mengapa pilihanmu senilai dengan 2/5 menggunakan perkalian pembilang dan penyebut dengan faktor yang sama."
+  },
+  "visual_assets": [
+    {
+      "id": "V1",
+      "path": "content/p03/assets/r8d6-fraction-equivalence-grid.svg",
+      "type": "image/svg+xml",
+      "alt_text": "Empat batang berukuran sama; 6 dari 8 bagian sama dengan 3 dari 4, sedangkan 2 dari 5 sama dengan 4 dari 10.",
+      "description": "Illustrates equivalence; does not depict C1's 8-cell rectangle and L2's 12-cell rectangle directly."
+    },
+    {
+      "id": "V2",
+      "path": "content/p03/assets/r8d7-example-c1-six-of-eight.svg",
+      "type": "image/svg+xml",
+      "alt_text": "Persegi panjang terdiri dari 2 baris dan 4 kolom, 6 dari 8 petak sama luas diarsir dan bertanda centang.",
+      "description": "SVG title and description, explicit count, non-color-only check marks"
+    },
+    {
+      "id": "V3",
+      "path": "content/p03/assets/r8d7-exercise-l2-nine-of-twelve.svg",
+      "type": "image/svg+xml",
+      "alt_text": "Persegi panjang terdiri dari 3 baris dan 4 kolom, 9 dari 12 petak sama luas diarsir dan bertanda centang.",
+      "description": "SVG title and description, explicit count, non-color-only check marks"
+    }
+  ],
+  "quality_checks": {
+    "official_verbatim_verified": false,
+    "independent_academic_signoff": false,
+    "student_readability_tested": false,
+    "browser_render_verified": false,
+    "diagnostic_access_blocking": false
+  },
+  "status": "NORMALIZED_AUTHOR_DRAFT_NOT_APPROVED",
+  "source_artifact": "content/p03/a3-r8d4-pilot-unit-sd-fractions-complete-draft.json",
+  "freeze": "DO_NOT_FREEZE"
+}
