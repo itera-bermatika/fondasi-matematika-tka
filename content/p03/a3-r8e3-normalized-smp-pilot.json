@@ -1,0 +1,325 @@
+{
+  "schema_version": "P03-A3-R8E3-v1",
+  "unit_id": "smp-s02-v2-u01",
+  "parent_subelement_id": "smp-s02",
+  "level": "SMP",
+  "title": "Persamaan Linear Satu Variabel (PLSV)",
+  "source_scope": {
+    "regulation": "Perkaban 47/2025",
+    "printed_page": 21,
+    "editorial_scope": "PLSV sebagai bagian dari Persamaan dan Pertidaksamaan Linier; tidak mencakup PtLSV atau SPLDV pada unit ini.",
+    "verbatim_verified": false
+  },
+  "objectives": [
+    {
+      "id": "TP1",
+      "statement": "Membedakan persamaan linear satu variabel dari bentuk yang bukan PLSV dan menjelaskan makna solusi."
+    },
+    {
+      "id": "TP2",
+      "statement": "Menyelesaikan PLSV menggunakan operasi setara pada kedua ruas dan memeriksa solusi dengan substitusi."
+    },
+    {
+      "id": "TP3",
+      "statement": "Menyusun dan menyelesaikan PLSV dari masalah kontekstual sederhana dengan interpretasi satuan dan kewajaran."
+    }
+  ],
+  "orientation": {
+    "prompt": "Sebuah bilangan ditambah 7 menghasilkan 19. Bagaimana mencari bilangan itu tanpa menebak?",
+    "expected": "x+7=19; x=12.",
+    "misconception": "Memindahkan suku dengan mengganti tanda tanpa memahami operasi setara pada kedua ruas."
+  },
+  "concepts": [
+    {
+      "name": "Persamaan dan solusi",
+      "definition": "Persamaan adalah pernyataan kesamaan dua ekspresi; solusi adalah nilai variabel yang membuat kedua ruas bernilai sama."
+    },
+    {
+      "name": "Bentuk PLSV",
+      "definition": "Persamaan yang dapat ditulis sebagai ax+b=0 dengan a dan b bilangan real serta a ≠ 0, untuk satu variabel x."
+    },
+    {
+      "name": "Kesetaraan persamaan",
+      "definition": "Menambah atau mengurangi bilangan yang sama pada kedua ruas mempertahankan solusi. Mengalikan atau membagi kedua ruas dengan bilangan sama yang tidak nol juga mempertahankan solusi."
+    },
+    {
+      "name": "Pemeriksaan",
+      "definition": "Substitusikan nilai solusi ke persamaan semula; kedua ruas harus sama."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "C1",
+      "objective_ids": [
+        "TP1",
+        "TP2"
+      ],
+      "problem": "Selesaikan 3x+5=20.",
+      "steps": [
+        "Kurangi 5 pada kedua ruas: 3x=15.",
+        "Bagi kedua ruas dengan 3: x=5.",
+        "Periksa: 3(5)+5=20."
+      ],
+      "answer": "x=5",
+      "verification": "20=20.",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "C2",
+      "objective_ids": [
+        "TP2"
+      ],
+      "problem": "Selesaikan 4(x−2)=2x+6.",
+      "steps": [
+        "Gunakan distributif: 4x−8=2x+6.",
+        "Kurangi 2x pada kedua ruas: 2x−8=6.",
+        "Tambah 8 pada kedua ruas: 2x=14.",
+        "Bagi kedua ruas dengan 2: x=7.",
+        "Periksa: 4(7−2)=20 dan 2(7)+6=20."
+      ],
+      "answer": "x=7",
+      "verification": "Kedua ruas bernilai 20.",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "C3",
+      "objective_ids": [
+        "TP3"
+      ],
+      "problem": "Harga tiga buku tulis sama dan satu pensil Rp4.000 berjumlah Rp25.000. Tentukan harga satu buku tulis.",
+      "steps": [
+        "Misalkan x harga satu buku tulis (rupiah).",
+        "Model: 3x+4000=25000.",
+        "Kurangi 4000: 3x=21000.",
+        "Bagi 3: x=7000.",
+        "Periksa: 3×7000+4000=25000."
+      ],
+      "answer": "Rp7.000",
+      "verification": "Total belanja tepat Rp25.000.",
+      "visual_asset_ids": []
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1",
+      "type": "konsep",
+      "problem": "Apakah 2x+3=11 termasuk PLSV? Jelaskan.",
+      "answer": "Ya, satu variabel x berpangkat satu dan koefisien x tidak nol.",
+      "solution": [
+        "Bentuk setara 2x−8=0.",
+        "Koefisien x adalah 2 ≠ 0."
+      ],
+      "points": 2,
+      "rubric_item_id": "L1",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L2",
+      "type": "prosedural",
+      "problem": "Selesaikan 5x−7=18 dan periksa.",
+      "answer": "x=5",
+      "solution": [
+        "Tambah 7: 5x=25.",
+        "Bagi 5: x=5.",
+        "Periksa: 5(5)−7=18."
+      ],
+      "points": 3,
+      "rubric_item_id": "L2",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L3",
+      "type": "prosedural",
+      "problem": "Selesaikan 3(x+2)=2x+11 dan periksa.",
+      "answer": "x=5",
+      "solution": [
+        "3x+6=2x+11.",
+        "Kurangi 2x dan 6: x=5.",
+        "Periksa: 3(7)=21 dan 2(5)+11=21."
+      ],
+      "points": 3,
+      "rubric_item_id": "L3",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L4",
+      "type": "penerapan",
+      "problem": "Empat tiket masuk berharga sama ditambah biaya parkir Rp6.000 menghasilkan total Rp54.000. Berapa harga satu tiket?",
+      "answer": "Rp12.000",
+      "solution": [
+        "Misalkan x harga tiket.",
+        "4x+6000=54000.",
+        "4x=48000, sehingga x=12000.",
+        "Periksa: 4(12000)+6000=54000."
+      ],
+      "points": 4,
+      "rubric_item_id": "L4",
+      "visual_asset_ids": []
+    },
+    {
+      "id": "L5",
+      "type": "miskonsepsi",
+      "problem": "Seorang siswa menyelesaikan 2x+6=14 dengan membagi 2 pada 2x saja, sehingga menulis x+6=14. Apakah langkahnya sah? Perbaiki.",
+      "answer": "Tidak sah; x=4.",
+      "solution": [
+        "Pembagian harus berlaku pada seluruh ruas, bukan hanya satu suku.",
+        "Kurangi 6 dari kedua ruas: 2x=8.",
+        "Bagi kedua ruas dengan 2: x=4.",
+        "Periksa: 2(4)+6=14."
+      ],
+      "points": 4,
+      "rubric_item_id": "L5",
+      "visual_asset_ids": []
+    }
+  ],
+  "assessment_rubric": {
+    "total_points": 16,
+    "item_criteria": [
+      {
+        "exercise_id": "L1",
+        "max_points": 2,
+        "criteria": [
+          {
+            "description": "Mengenali PLSV",
+            "points": 1
+          },
+          {
+            "description": "Alasan satu variabel dan linear",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L2",
+        "max_points": 3,
+        "criteria": [
+          {
+            "description": "Operasi tambah 7",
+            "points": 1
+          },
+          {
+            "description": "Menentukan x=5",
+            "points": 1
+          },
+          {
+            "description": "Substitusi benar",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L3",
+        "max_points": 3,
+        "criteria": [
+          {
+            "description": "Distributif benar",
+            "points": 1
+          },
+          {
+            "description": "Menentukan x=5",
+            "points": 1
+          },
+          {
+            "description": "Substitusi benar",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L4",
+        "max_points": 4,
+        "criteria": [
+          {
+            "description": "Model 4x+6000=54000",
+            "points": 1
+          },
+          {
+            "description": "Isolasi 4x=48000",
+            "points": 1
+          },
+          {
+            "description": "Jawaban Rp12.000",
+            "points": 1
+          },
+          {
+            "description": "Pemeriksaan dengan satuan",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "exercise_id": "L5",
+        "max_points": 4,
+        "criteria": [
+          {
+            "description": "Menolak langkah tidak setara",
+            "points": 1
+          },
+          {
+            "description": "Menjelaskan operasi harus diterapkan ke kedua ruas",
+            "points": 1
+          },
+          {
+            "description": "Menentukan x=4 dengan langkah sah",
+            "points": 1
+          },
+          {
+            "description": "Memeriksa solusi",
+            "points": 1
+          }
+        ]
+      }
+    ]
+  },
+  "diagnostic": {
+    "id": "D1",
+    "type": "single_choice_with_feedback",
+    "question": "Langkah pertama yang sah untuk menyelesaikan 2x+6=14 adalah ...",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2x=14+6",
+        "feedback": "Untuk menghilangkan +6, kurangi 6 pada kedua ruas."
+      },
+      {
+        "key": "B",
+        "text": "2x=14−6",
+        "feedback": "Benar: kedua ruas dikurangi 6."
+      },
+      {
+        "key": "C",
+        "text": "x+6=14",
+        "feedback": "Membagi hanya suku 2x tidak mempertahankan kesetaraan."
+      },
+      {
+        "key": "D",
+        "text": "2x=14÷6",
+        "feedback": "Membagi ruas kanan dengan 6 bukan operasi setara yang diperlukan."
+      }
+    ],
+    "correct": "B",
+    "explanation": "2x+6−6=14−6, sehingga 2x=8 dan x=4.",
+    "remediation": "Gunakan model timbangan: setiap operasi yang dilakukan pada satu ruas juga dilakukan pada ruas lain.",
+    "access_blocking": false,
+    "validated": false
+  },
+  "visual_assets": [
+    {
+      "id": "V1",
+      "path": "content/p03/assets/r8e-equation-balance.svg",
+      "type": "image/svg+xml",
+      "alt_text": "Diagram alur operasi setara pada persamaan 2x+6=14: kurangi 6 pada kedua ruas, lalu bagi kedua ruas dengan 2. Bukan gambar timbangan fisik.",
+      "description": "SVG title dan desc, alur tekstual eksplisit; pemeriksaan rendering browser belum dilakukan."
+    }
+  ],
+  "quality_checks": {
+    "official_verbatim_verified": false,
+    "independent_academic_signoff": false,
+    "student_readability_tested": false,
+    "browser_render_verified": false,
+    "diagnostic_access_blocking": false
+  },
+  "status": "NORMALIZED_AUTHOR_DRAFT_NOT_APPROVED",
+  "source_artifact": "content/p03/a3-r8e-second-pilot-smp-linear-equations.json",
+  "freeze": "DO_NOT_FREEZE"
+}
