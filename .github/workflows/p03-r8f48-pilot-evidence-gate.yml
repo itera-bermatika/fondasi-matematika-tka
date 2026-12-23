@@ -1,0 +1,24 @@
+name: P03 R8F48 pilot evidence gate
+on:
+  push:
+    paths:
+      - 'content/p03/a3-r8f47-pilot-evidence-register.csv'
+      - 'tests/p03/validate_r8f47_pilot_evidence.py'
+      - 'tests/p03/test_r8f48_pilot_evidence_gate.py'
+      - '.github/workflows/p03-r8f48-pilot-evidence-gate.yml'
+  pull_request:
+    paths:
+      - 'content/p03/a3-r8f47-pilot-evidence-register.csv'
+      - 'tests/p03/validate_r8f47_pilot_evidence.py'
+      - 'tests/p03/test_r8f48_pilot_evidence_gate.py'
+      - '.github/workflows/p03-r8f48-pilot-evidence-gate.yml'
+jobs:
+  pilot-evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tests/p03/validate_r8f47_pilot_evidence.py
+      - run: python -m unittest discover -s tests/p03 -p 'test_r8f48_pilot_evidence_gate.py' -v
