@@ -1,0 +1,33 @@
+name: P03-A3 academic data integrity
+
+on:
+  push:
+    branches:
+      - feature/p03-a2c-academic-traceability
+    paths:
+      - 'content/p03/**'
+      - 'scripts/check_p03_a3_integrity.py'
+      - '.github/workflows/p03-a3-integrity.yml'
+  pull_request:
+    paths:
+      - 'content/p03/**'
+      - 'scripts/check_p03_a3_integrity.py'
+      - '.github/workflows/p03-a3-integrity.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  crosswalk-and-graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate P03-A3 data
+        run: python scripts/check_p03_a3_integrity.py
