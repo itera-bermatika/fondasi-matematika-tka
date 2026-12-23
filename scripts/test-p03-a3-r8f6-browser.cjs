@@ -34,11 +34,14 @@ const server=http.createServer((req,res)=>{
         const horizontalOverflow=document.documentElement.scrollWidth>viewport+2;
         const clipped=[...document.querySelectorAll('.panel')].some(el=>el.getBoundingClientRect().right>viewport+2);
         const regions=[...document.querySelectorAll('.diagram-viewport')].map(el=>({scrollable:el.scrollWidth>el.clientWidth+2,keyboardFocusable:el.tabIndex===0}));
-        return {images,viewport,horizontalOverflow,clipped,regions,links:document.querySelectorAll('a').length};
+        const alternatives=[...document.querySelectorAll('.math-alternative')].map(el=>({text:el.textContent.trim(),withinViewport:el.getBoundingClientRect().right<=viewport+2}));
+        const exercise=alternatives[2]?.text||'';
+        const exerciseAnswerLeaked=/9\s*\/\s*12\s*=\s*3\s*\/\s*4/.test(exercise);
+        return {images,viewport,horizontalOverflow,clipped,regions,alternativesCount:alternatives.length,alternativesVisible:alternatives.every(x=>x.withinViewport),exerciseAnswerLeaked,links:document.querySelectorAll('a').length};
       });
       await page.keyboard.press('Tab');
       const keyboardFocus=await page.evaluate(()=>document.activeElement?.classList.contains('diagram-viewport')===true);
-      const passed=response.status()===200&&check.images.length===4&&check.images.every(i=>i.loaded&&i.alt&&i.width>0)&&!check.horizontalOverflow&&!check.clipped&&check.links===4&&check.regions.length===4&&check.regions.every(x=>x.keyboardFocusable)&&(item.width<=500?check.regions.every(x=>x.scrollable):true)&&keyboardFocus&&pageErrors.length===0;
+      const passed=response.status()===200&&check.images.length===4&&check.images.every(i=>i.loaded&&i.alt&&i.width>0)&&!check.horizontalOverflow&&!check.clipped&&check.links===4&&check.alternativesCount===4&&check.alternativesVisible&&!check.exerciseAnswerLeaked&&check.regions.length===4&&check.regions.every(x=>x.keyboardFocusable)&&(item.width<=500?check.regions.every(x=>x.scrollable):true)&&keyboardFocus&&pageErrors.length===0;
       if(!passed)failures++;
       await page.screenshot({path:path.join(out,item.name+'.png'),fullPage:true});
       results.push({case:item.name,passed,http_status:response.status(),...check,keyboardFocus,pageErrors});
