@@ -1,0 +1,30 @@
+name: P03 C38 fast validator smoke
+on:
+  push:
+    branches: [feature/p03-a2c-academic-traceability]
+    paths:
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'tests/p03/test_c38_validator_smoke.cjs'
+      - '.github/workflows/p03-c38-fast-validator-smoke.yml'
+  pull_request:
+    paths:
+      - 'content/p03/assets/c30-unit-template-config.js'
+      - 'content/p03/assets/c31-quadratic-template-config.js'
+      - 'content/p03/assets/c33-math-oracle.js'
+      - 'content/p03/assets/c34-set-oracle.js'
+      - 'tests/p03/test_c38_validator_smoke.cjs'
+      - '.github/workflows/p03-c38-fast-validator-smoke.yml'
+jobs:
+  validator-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Mathematical validators without browser dependencies
+        run: node --test tests/p03/test_c38_validator_smoke.cjs
