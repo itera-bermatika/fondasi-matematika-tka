@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "stage": "P03-A3-R6J",
+  "version": "0.5.0",
+  "stage": "P03-A3-R6L",
   "status": "DISCREPANCY_TRIAGE_COMPLETE_VERBATIM_PENDING",
   "source_basis": [
     {
@@ -359,7 +359,7 @@
       "id": "sma_wajib-s02",
       "source": "Perkaban 45/2025 halaman tercetak 15",
       "editorial_competency": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
-      "editorial_scope": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
+      "editorial_scope": "Sistem persamaan linear multivariabel, sistem pertidaksamaan linear multivariabel, dan program linear; maksimum tiga variabel.",
       "source_scope_summary": "Sistem persamaan linear multivariabel; sistem pertidaksamaan linear multivariabel; program linear.",
       "source_boundary_summary": "Maksimum tiga variabel.",
       "source_page_checked": true,
@@ -374,13 +374,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Sistem persamaan/pertidaksamaan linear multivariabel dan program linear; batas maksimum tiga variabel sesuai tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s03",
       "source": "Perkaban 45/2025 halaman tercetak 15",
       "editorial_competency": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
-      "editorial_scope": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
+      "editorial_scope": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers dan komposisi fungsi beserta representasinya; identifikasi analitis dan grafis.",
       "source_scope_summary": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers fungsi dan representasinya; komposisi fungsi dan representasinya.",
       "source_boundary_summary": "Identifikasi fungsi secara analitis dan grafis.",
       "source_page_checked": true,
@@ -395,13 +397,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Fungsi, komposisi, invers dan representasinya sesuai batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s04",
       "source": "Perkaban 45/2025 halaman tercetak 16",
       "editorial_competency": "Menggunakan barisan dan deret untuk memodelkan masalah.",
-      "editorial_scope": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
+      "editorial_scope": "Barisan/deret aritmetika dan geometri; penerapan termasuk pertumbuhan, peluruhan, bunga tunggal, bunga majemuk.",
       "source_scope_summary": "Barisan dan deret aritmetika; barisan dan deret geometri.",
       "source_boundary_summary": "Penerapan termasuk pertumbuhan, peluruhan, bunga tunggal dan bunga majemuk.",
       "source_page_checked": true,
@@ -416,7 +420,9 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Barisan dan deret aritmetika serta geometri, termasuk konteks penerapan.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s05",
@@ -448,7 +454,7 @@
       "id": "sma_wajib-s06",
       "source": "Perkaban 45/2025 halaman tercetak 16",
       "editorial_competency": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
-      "editorial_scope": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
+      "editorial_scope": "Translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik. Komposisi transformasi termasuk cakupan resmi.",
       "source_scope_summary": "Transformasi geometri translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik.",
       "source_boundary_summary": "Komposisi termasuk dalam cakupan resmi; jangan menghapusnya.",
       "source_page_checked": true,
@@ -463,13 +469,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Transformasi geometri sesuai jenis dan batasan pada tabel SMA wajib; komposisi tidak diasumsikan tanpa bukti eksplisit.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s07",
       "source": "Perkaban 45/2025 halaman tercetak 17",
       "editorial_competency": "Menggunakan pengukuran geometri untuk menentukan besaran.",
-      "editorial_scope": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
+      "editorial_scope": "Keliling/luas bangun datar; volume/luas permukaan bangun ruang; jarak dua objek geometri (dua titik, dua garis, dua bidang, titik-garis, titik-bidang).",
       "source_scope_summary": "Keliling dan luas bangun datar; volume dan luas permukaan bangun ruang; jarak dua objek geometri.",
       "source_boundary_summary": "Jarak dua titik, dua garis, dua bidang, titik-garis, dan titik-bidang.",
       "source_page_checked": true,
@@ -484,13 +492,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Pengukuran bangun datar/ruang sesuai tabel SMA wajib; jangan memperluas ke besaran di luar tabel.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s08",
       "source": "Perkaban 45/2025 halaman tercetak 17",
       "editorial_competency": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
-      "editorial_scope": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
+      "editorial_scope": "Perbandingan trigonometri: sinus, kosinus, tangen, kotangen, sekan dan kosekan.",
       "source_scope_summary": "Perbandingan trigonometri sinus, kosinus, tangen, kotangen, sekan, kosekan.",
       "source_boundary_summary": "Keenam rasio disebut eksplisit.",
       "source_page_checked": true,
@@ -505,13 +515,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Perbandingan trigonometri sesuai cakupan dan batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s09",
       "source": "Perkaban 45/2025 halaman tercetak 17",
       "editorial_competency": "Menganalisis penyajian data dan ukuran statistik.",
-      "editorial_scope": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
+      "editorial_scope": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
       "source_scope_summary": "Penyajian data (batang, garis, lingkaran, grafik, tabel, visual); ukuran pemusatan/penyebaran data tunggal/kelompok; aturan pencacahan penjumlahan, perkalian, permutasi, kombinasi.",
       "source_boundary_summary": "Aturan pencacahan berada di sub-elemen Data, bukan dipindah ke Peluang.",
       "source_page_checked": true,
@@ -526,13 +538,15 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Penyajian dan interpretasi data serta ukuran statistik sesuai tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_wajib-s10",
       "source": "Perkaban 45/2025 halaman tercetak 18",
       "editorial_competency": "Menggunakan konsep peluang untuk menalar kejadian.",
-      "editorial_scope": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
+      "editorial_scope": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
       "source_scope_summary": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
       "source_boundary_summary": "Kejadian majemuk eksplisit dalam cakupan.",
       "source_page_checked": true,
@@ -547,7 +561,9 @@
         "resolution": "REVIEW_REQUIRED",
         "normative_text_compared_verbatim": false
       },
-      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim"
+      "r6h_evidence_class": "page_anchored_editorial_crosswalk_not_transcribed_verbatim",
+      "r6l_previous_editorial_scope": "Pencacahan dan peluang kejadian sesuai batasan tabel SMA wajib.",
+      "r6l_sync_status": "SYNCED_TO_CURRENT_MATRIX_EDITORIAL_SCOPE_NOT_NORMATIVE_VERIFICATION"
     },
     {
       "id": "sma_lanjut-s01",
@@ -754,5 +770,21 @@
     "full_verbatim_rows_verified": 0,
     "independent_signoff": 0,
     "freeze_decision": "DO_NOT_FREEZE"
+  },
+  "r6l_evidence_sync": {
+    "fixed_ids": [
+      "sma_wajib-s02",
+      "sma_wajib-s03",
+      "sma_wajib-s04",
+      "sma_wajib-s06",
+      "sma_wajib-s07",
+      "sma_wajib-s08",
+      "sma_wajib-s09",
+      "sma_wajib-s10"
+    ],
+    "count": 8,
+    "method": "exact JSON comparison against current GitHub competency map",
+    "normative_verbatim_verified": 0,
+    "academic_signoff": 0
   }
 }
