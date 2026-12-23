@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A3-R6",
-  "status": "REVIEW_REGISTER_PREPARED_NOT_SIGNED_OFF",
+  "version": "0.2.0",
+  "stage": "P03-A3-R6B",
+  "status": "PARTIAL_PRIMARY_SOURCE_VERIFICATION_NOT_FROZEN",
   "purpose": "Academic verification register, not certification of compliance",
-  "method": "Reconcile 31 matrix rows and 31 prerequisite sets; record source-page pointers; keep exact normative quotation and independent signoff pending.",
+  "method": "Direct reading of official Perkaban PDF tables: SD 13–15, SMP 21–25, SMA Lanjut 26–28; SMA Wajib 14–18 not yet reviewed in this pass. Scope summaries are editorial, not verbatim quotations.",
   "normative_rows": [
     {
       "id": "sd-s01",
@@ -14,11 +14,18 @@
       "normative_text_exact": null,
       "competency_draft": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
       "scope_draft": "Pecahan senilai; perbandingan/pengurutan pecahan; pecahan-desimal-persen; operasi bilangan cacah; penjumlahan/pengurangan pecahan; perkalian/pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 13,
+        "scope_summary": "Pecahan senilai, urutan, bentuk pecahan, operasi cacah dan pecahan, kelipatan/faktor/KPK/FPB.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sd-s02",
@@ -29,11 +36,18 @@
       "normative_text_exact": null,
       "competency_draft": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
       "scope_draft": "Konstruksi bangun ruang dan visualisasi spasial (depan, atas, samping); bangun datar segitiga, segiempat, segibanyak; bangun ruang kubus, balok, gabungannya.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 14,
+        "scope_summary": "Bentuk bangun datar; konstruksi bangun ruang dan tampak depan/atas/samping; batas bentuk pada kolom catatan.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sd-s03",
@@ -44,11 +58,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
       "scope_draft": "Satuan baku panjang, berat, volume, waktu dan hubungan antarsatuan; keliling/luas bangun datar, volume kubus/balok, besar sudut, kecepatan dan penaksiran sesuai tabel SD.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": "14–15",
+        "scope_summary": "Panjang, volume, berat, waktu, kecepatan, keliling/luas, volume kubus/balok/gabungan, sudut, penaksiran.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sd-s04",
@@ -59,11 +80,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
       "scope_draft": "Penyajian, pembacaan dan penggunaan data pada gambar, piktogram, diagram batang dan tabel frekuensi sesuai tabel SD.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 15,
+        "scope_summary": "Penyajian data gambar/piktogram/diagram batang/tabel frekuensi dan penggunaan informasi data.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s01",
@@ -74,11 +102,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
       "scope_draft": "Jenis, sifat dan operasi bilangan real; perbandingan senilai/berbalik nilai; bilangan berpangkat bulat, bentuk akar dan notasi ilmiah sesuai tabel SMP.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 21,
+        "scope_summary": "Perbandingan dan operasi bilangan, estimasi, faktorisasi prima, rasio, senilai/berbalik nilai; catatan jenis bilangan.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s02",
@@ -89,11 +124,18 @@
       "normative_text_exact": null,
       "competency_draft": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
       "scope_draft": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 21,
+        "scope_summary": "Persamaan dan pertidaksamaan linear satu variabel; sistem persamaan linear dua variabel.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s03",
@@ -104,11 +146,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
       "scope_draft": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 22,
+        "scope_summary": "Bentuk aljabar; sifat komutatif, asosiatif dan distributif.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s04",
@@ -119,11 +168,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menafsirkan fungsi dan berbagai representasinya.",
       "scope_draft": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 22,
+        "scope_summary": "Relasi/fungsi, domain, kodomain, range, penyajian.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s05",
@@ -134,11 +190,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menganalisis pola bilangan, barisan, dan deret.",
       "scope_draft": "Barisan berhingga bilangan dan deret berhingga bilangan.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 22,
+        "scope_summary": "Barisan bilangan berhingga dan deret bilangan berhingga.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s06",
@@ -149,11 +212,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
       "scope_draft": "Hubungan sudut pada garis berpotongan/sejajar dan transversal; Pythagoras; kekongruenan/kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, kerucut.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 23,
+        "scope_summary": "Hubungan sudut, Pythagoras, kongruensi/kesebangunan, jaring-jaring prisma/tabung/limas/kerucut.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s07",
@@ -164,11 +234,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menganalisis hasil transformasi geometri.",
       "scope_draft": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 23,
+        "scope_summary": "Transformasi tunggal: refleksi, translasi, rotasi, dilatasi; objek titik/garis/bangun datar.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s08",
@@ -179,11 +256,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menghitung dan menafsirkan besaran geometri.",
       "scope_draft": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 24,
+        "scope_summary": "Keliling/luas bangun datar dan gabungan; volume prisma, limas, bola.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s09",
@@ -194,11 +278,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menyajikan dan menafsirkan data serta ukuran statistik.",
       "scope_draft": "Perumusan pertanyaan, penyajian dan interpretasi data; mean, median, modus, jangkauan; perbandingan beberapa kelompok; diagram batang/garis/lingkaran dan tabel.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 24,
+        "scope_summary": "Perumusan pertanyaan dan interpretasi data; mean/median/modus/jangkauan; perbandingan kelompok; jenis diagram.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "smp-s10",
@@ -209,11 +300,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menentukan dan menafsirkan peluang kejadian.",
       "scope_draft": "Peluang dan frekuensi relatif kejadian tunggal.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "47/2025",
+        "printed_page": 25,
+        "scope_summary": "Peluang dan frekuensi relatif kejadian tunggal.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_wajib-s01",
@@ -374,11 +472,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan operasi, determinan, dan invers matriks.",
       "scope_draft": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 26,
+        "scope_summary": "Determinan, invers, operasi matriks; elemen real, determinan/invers ukuran 2×2 atau 3×3.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s02",
@@ -389,11 +494,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
       "scope_draft": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 27,
+        "scope_summary": "Operasi, pemfaktoran, suku sisa polinomial; orde maksimum 4, koefisien real.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s03",
@@ -404,11 +516,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
       "scope_draft": "Domain, kodomain, range, grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri; polinom derajat maksimum 4; basis eksponensial bilangan asli.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 27,
+        "scope_summary": "Domain/kodomain/range/grafik tujuh keluarga fungsi; polinom orde maksimal 4, basis eksponensial bilangan asli.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s04",
@@ -419,11 +538,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
       "scope_draft": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 27,
+        "scope_summary": "Vektor bidang/ruang, panjang, operasi; maksimal tiga komponen.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s05",
@@ -434,11 +560,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
       "scope_draft": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 28,
+        "scope_summary": "Persamaan lingkaran dan garis singgung; luas/keliling lingkaran atau bagiannya.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s06",
@@ -449,11 +582,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menganalisis transformasi geometri pada objek yang sesuai.",
       "scope_draft": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 28,
+        "scope_summary": "Transformasi translasi/refleksi/rotasi/dilatasi dan komposisi; titik/garis/bangun datar; matriks transformasi.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     },
     {
       "id": "sma_lanjut-s07",
@@ -464,11 +604,18 @@
       "normative_text_exact": null,
       "competency_draft": "Menggunakan konsep limit dalam penyelesaian masalah.",
       "scope_draft": "Limit fungsi aljabar dan trigonometri yang dapat diselesaikan tanpa Teorema L’Hôpital.",
-      "source_comparison_status": "pending_verbatim_row_comparison",
-      "scope_boundary_status": "editorial_draft_requires_primary_source_check",
+      "source_comparison_status": "primary_source_scope_checked_editorial_not_verbatim",
+      "scope_boundary_status": "source_scoped_summary_pending_independent_review",
       "reviewer": null,
       "reviewed_at": null,
-      "signoff": null
+      "signoff": null,
+      "primary_source_review": {
+        "regulation": "45/2025",
+        "printed_page": 28,
+        "scope_summary": "Limit fungsi aljabar/trigonometri; tanpa Teorema L’Hôpital.",
+        "evidence_type": "direct_PDF_table_text_read",
+        "comparison": "scope_summary_checked_not_full_verbatim_transcription"
+      }
     }
   ],
   "prerequisite_edges": [
@@ -478,8 +625,10 @@
       "from_name": "SD / Bilangan Rasional",
       "to_name": "SD / Pengukuran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sd-s02",
@@ -487,8 +636,10 @@
       "from_name": "SD / Objek Geometri",
       "to_name": "SD / Pengukuran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sd-s01",
@@ -496,8 +647,10 @@
       "from_name": "SD / Bilangan Rasional",
       "to_name": "SD / Penyajian dan Penggunaan Data",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sd-s01",
@@ -505,8 +658,10 @@
       "from_name": "SD / Bilangan Rasional",
       "to_name": "SMP / Bilangan Real",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -514,8 +669,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Persamaan dan Pertidaksamaan Linier",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -523,8 +680,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Bentuk Aljabar",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s02",
@@ -532,8 +691,10 @@
       "from_name": "SMP / Persamaan dan Pertidaksamaan Linier",
       "to_name": "SMP / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s03",
@@ -541,8 +702,10 @@
       "from_name": "SMP / Bentuk Aljabar",
       "to_name": "SMP / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -550,8 +713,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Barisan dan Deret",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s03",
@@ -559,8 +724,10 @@
       "from_name": "SMP / Bentuk Aljabar",
       "to_name": "SMP / Barisan dan Deret",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sd-s02",
@@ -568,8 +735,10 @@
       "from_name": "SD / Objek Geometri",
       "to_name": "SMP / Objek Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -577,8 +746,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Objek Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s06",
@@ -586,8 +757,10 @@
       "from_name": "SMP / Objek Geometri",
       "to_name": "SMP / Transformasi Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Transformasi tunggal dapat dipelajari dengan koordinat dasar; seluruh Objek Geometri SMP bukan prasyarat wajib.",
+      "reviewer": null
     },
     {
       "from": "smp-s06",
@@ -595,8 +768,10 @@
       "from_name": "SMP / Objek Geometri",
       "to_name": "SMP / Pengukuran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -604,8 +779,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Pengukuran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sd-s04",
@@ -613,8 +790,10 @@
       "from_name": "SD / Penyajian dan Penggunaan Data",
       "to_name": "SMP / Data",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -622,8 +801,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Data",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -631,8 +812,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMP / Peluang",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s01",
@@ -640,8 +823,10 @@
       "from_name": "SMP / Bilangan Real",
       "to_name": "SMA_WAJIB / Bilangan Real",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s02",
@@ -649,8 +834,10 @@
       "from_name": "SMP / Persamaan dan Pertidaksamaan Linier",
       "to_name": "SMA_WAJIB / Persamaan dan Pertidaksamaan Linear",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s03",
@@ -658,8 +845,10 @@
       "from_name": "SMP / Bentuk Aljabar",
       "to_name": "SMA_WAJIB / Persamaan dan Pertidaksamaan Linear",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s04",
@@ -667,8 +856,10 @@
       "from_name": "SMP / Fungsi",
       "to_name": "SMA_WAJIB / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s02",
@@ -676,8 +867,10 @@
       "from_name": "SMA_WAJIB / Persamaan dan Pertidaksamaan Linear",
       "to_name": "SMA_WAJIB / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s05",
@@ -685,8 +878,10 @@
       "from_name": "SMP / Barisan dan Deret",
       "to_name": "SMA_WAJIB / Barisan dan Deret",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s06",
@@ -694,8 +889,10 @@
       "from_name": "SMP / Objek Geometri",
       "to_name": "SMA_WAJIB / Objek Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s07",
@@ -703,8 +900,10 @@
       "from_name": "SMP / Transformasi Geometri",
       "to_name": "SMA_WAJIB / Transformasi Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s08",
@@ -712,8 +911,10 @@
       "from_name": "SMP / Pengukuran",
       "to_name": "SMA_WAJIB / Pengukuran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s06",
@@ -721,8 +922,10 @@
       "from_name": "SMP / Objek Geometri",
       "to_name": "SMA_WAJIB / Perbandingan Trigonometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s09",
@@ -730,8 +933,10 @@
       "from_name": "SMP / Data",
       "to_name": "SMA_WAJIB / Data",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s10",
@@ -739,8 +944,10 @@
       "from_name": "SMP / Peluang",
       "to_name": "SMA_WAJIB / Peluang",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s02",
@@ -748,8 +955,10 @@
       "from_name": "SMA_WAJIB / Persamaan dan Pertidaksamaan Linear",
       "to_name": "SMA_LANJUT / Matriks",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s02",
@@ -757,8 +966,10 @@
       "from_name": "SMA_WAJIB / Persamaan dan Pertidaksamaan Linear",
       "to_name": "SMA_LANJUT / Polinomial",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s03",
@@ -766,8 +977,10 @@
       "from_name": "SMA_WAJIB / Fungsi",
       "to_name": "SMA_LANJUT / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_lanjut-s02",
@@ -775,8 +988,10 @@
       "from_name": "SMA_LANJUT / Polinomial",
       "to_name": "SMA_LANJUT / Fungsi",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "smp-s06",
@@ -784,8 +999,10 @@
       "from_name": "SMP / Objek Geometri",
       "to_name": "SMA_LANJUT / Vektor",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s01",
@@ -793,8 +1010,10 @@
       "from_name": "SMA_WAJIB / Bilangan Real",
       "to_name": "SMA_LANJUT / Vektor",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s05",
@@ -802,8 +1021,10 @@
       "from_name": "SMA_WAJIB / Objek Geometri",
       "to_name": "SMA_LANJUT / Lingkaran",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_wajib-s06",
@@ -811,8 +1032,10 @@
       "from_name": "SMA_WAJIB / Transformasi Geometri",
       "to_name": "SMA_LANJUT / Transformasi Geometri",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Diusulkan sebagai pengetahuan pendukung; kebutuhan wajib dan urutan pembelajaran harus ditentukan per tujuan unit.",
+      "reviewer": null
     },
     {
       "from": "sma_lanjut-s03",
@@ -820,8 +1043,10 @@
       "from_name": "SMA_LANJUT / Fungsi",
       "to_name": "SMA_LANJUT / Limit",
       "kind": "candidate_supporting_knowledge",
-      "review_status": "pedagogical_signoff_pending",
-      "mandatory": false
+      "review_status": "pedagogical_proposal_screened_not_signed_off",
+      "mandatory": false,
+      "rationale_draft": "Limit memerlukan pemahaman fungsi, tetapi polinomial derajat empat tidak selalu prasyarat wajib.",
+      "reviewer": null
     }
   ],
   "technical_checks": {
@@ -832,13 +1057,16 @@
     "normative_verbatim_verified": 0,
     "independently_approved": 0,
     "pedagogical_edges_approved": 0,
-    "ci_evidence_obtained": false
+    "ci_evidence_obtained": false,
+    "primary_source_scope_checked": 21,
+    "pending_primary_source_scope_check": 10,
+    "pedagogical_edges_screened": 39
   },
   "review_requirements": [
-    "Transcribe exact competency/scope table text from source PDF for each row and compare explicitly.",
-    "Record explicit decisions for each proposed edge: required, recommended, remove, with rationale.",
-    "Have an independent academic reviewer sign off the 31 rows and relevant edges.",
-    "Run repository validation and record GitHub CI workflow run URL and result."
+    "Complete primary-PDF scope checks for 10 SMA Wajib rows (printed pages 14–18).",
+    "Compare full verbatim competency and limitations for 31 rows; document exact excerpts with appropriate attribution.",
+    "Make edge-by-edge pedagogical decisions and record named independent reviewer signoff.",
+    "Run repository tests and obtain CI workflow evidence."
   ],
   "freeze_decision": "DO_NOT_FREEZE"
 }
