@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A1",
-  "status": "source-mapped-partial",
-  "description": "Ringkasan cakupan dari matriks asesmen Pusmendik, bukan kompetensi operasional tervalidasi. Data SMA dan batasan rinci masih memerlukan audit kelengkapan.",
+  "version": "0.2.0",
+  "stage": "P03-A2",
+  "status": "source-checked-partial-review-pending",
+  "description": "P03-A2 memverifikasi bukti terindeks halaman resmi untuk SMA Data dan Peluang; bukan verifikasi lengkap setiap baris tabel regulasi.",
   "sources": {
     "SD": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/",
     "SMP": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/?jenis=mata-pelajaran-wajib&mapel=matematika",
@@ -382,13 +382,49 @@
       "reviewed_at": null,
       "source_text_mode": "paraphrase; not a verbatim transcription",
       "operational_competency": null
+    },
+    {
+      "level": "SMA",
+      "element": "Data dan Peluang",
+      "source_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sma/?jenis=mata-pelajaran-wajib&mapel=matematika",
+      "source_section": "Matematika wajib — Matriks Asesmen — Data dan Peluang",
+      "source_accessed_at": "2026-12-23",
+      "mapping_status": "source-mapped-partial",
+      "review_status": "academic-review-pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "source_text_mode": "paraphrase; indexed official source; not verbatim",
+      "operational_competency": null,
+      "id": "sma-s09",
+      "subelement": "Data",
+      "scope_summary": "Penyajian data melalui diagram, grafik, tabel dan visual; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan terindikasi pada matriks resmi.",
+      "boundary_summary": "Rincian batasan dan kelengkapan cakupan perlu dicocokkan dengan PDF regulasi lengkap.",
+      "evidence_note": "Bagian Matriks Asesmen sumber resmi terindeks, tetapi potongan teks terputus setelah 'Aturan'; jangan menganggap rincian lengkap."
+    },
+    {
+      "level": "SMA",
+      "element": "Data dan Peluang",
+      "source_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sma/?jenis=mata-pelajaran-wajib&mapel=matematika",
+      "source_section": "Matematika wajib — Matriks Asesmen — Data dan Peluang",
+      "source_accessed_at": "2026-12-23",
+      "mapping_status": "source-mapped-partial",
+      "review_status": "academic-review-pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "source_text_mode": "paraphrase; indexed official source; not verbatim",
+      "operational_competency": null,
+      "id": "sma-s10",
+      "subelement": "Peluang",
+      "scope_summary": "Peluang kejadian tunggal dan majemuk tercantum dalam contoh/kompetensi soal pada halaman resmi.",
+      "boundary_summary": "Redaksi subelemen dan batasan matriks belum dikonfirmasi dari tabel penuh.",
+      "evidence_note": "Nama dan cakupan didukung contoh soal resmi terindeks; pemetaan ke baris matriks masih parsial."
     }
   ],
   "unmapped": [
     {
-      "level": "SMA",
-      "element": "Data dan Peluang",
-      "reason": "Detail subelemen dan batasan belum ditranskripsi secara lengkap pada tahap ini; sengaja tidak diisi dengan perkiraan."
+      "level": "SD/SMP/SMA",
+      "element": "all",
+      "reason": "Batasan dan rumusan kompetensi setiap subelemen belum dicocokkan secara menyeluruh dengan PDF regulasi primer; perlu review independen."
     }
   ],
   "cognitive_levels": [
@@ -396,5 +432,29 @@
     "Aplikasi",
     "Penalaran"
   ],
-  "review_gate": "independent academic review pending"
+  "review_gate": "independent academic review pending",
+  "verification": {
+    "date": "2026-12-23",
+    "method": "Official Pusmendik search-index snippets; direct full-page fetch failed",
+    "source_urls": [
+      "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sma/",
+      "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sma/?jenis=mata-pelajaran-wajib&mapel=matematika",
+      "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/?jenis=mata-pelajaran-wajib&mapel=matematika"
+    ],
+    "limitations": [
+      "Search excerpts are truncated",
+      "Full PDF tables and pagination not independently reconciled",
+      "No academic reviewer approval"
+    ],
+    "verified_claims": [
+      "SMA wajib has Data dan Peluang element",
+      "SMA indexed table names Data subelement",
+      "SMA official examples reference probability of single and compound events"
+    ],
+    "not_verified": [
+      "Full SMA probability matrix row wording",
+      "All SD/SMP/SMA detailed scope and boundaries",
+      "Operational competencies per subelement"
+    ]
+  }
 }
