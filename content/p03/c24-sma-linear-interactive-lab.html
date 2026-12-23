@@ -45,9 +45,9 @@
 <p class="note">Semua isian hanya ada dalam memori halaman. Tidak ada pengiriman, penyimpanan permanen, skor, ataupun keputusan benar/salah.</p>
 </main><script>
 (()=>{'use strict';
+const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
 const flowTargets=[['linearFlowExplore','m'],['linearFlowGuide','linearGuideAnswer'],['linearFlowFormative','linearClaim'],['linearFlowReflect','linearReflectClaim']];
 flowTargets.forEach(([button,target])=>$(button).addEventListener('click',()=>{$(target).focus({preventScroll:true});$(target).scrollIntoView({block:'center',behavior:'auto'});}));
-const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
 const f=(m,k,x)=>m*x+k, px=x=>285+x*48,py=y=>200-y*18;
 function render(){
 const m=Number($('m').value),k=Number($('k').value),discrete=$('domainLinear').value==='discrete';
