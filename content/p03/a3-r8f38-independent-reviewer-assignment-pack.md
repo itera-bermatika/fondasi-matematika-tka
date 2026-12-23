@@ -45,4 +45,6 @@ Hormat kami,
 - Semua temuan mayor ditutup dengan bukti perbaikan dan verifikasi reviewer.
 - Uji siswa dan aksesibilitas manual tetap gate terpisah; NVDA belum dijadwalkan ulang.
 
-**Pembaruan R8F51:** SHA pada teks undangan dan register R8F38 disinkronkan dengan baseline konten R8F45; ini bukan bukti review, dan harus diperiksa ulang jika materi berubah.\n\n**Keputusan saat paket disusun:** kedua unit **UNREVIEWED**, reviewer **BELUM_DITUNJUK**, tidak ada undangan yang dikirim, tidak ada signoff, **DO_NOT_FREEZE / NO_GO**.
+**Pembaruan R8F51:** SHA pada teks undangan dan register R8F38 disinkronkan dengan baseline konten R8F45; ini bukan bukti review, dan harus diperiksa ulang jika materi berubah.
+
+**Keputusan saat paket disusun:** kedua unit **UNREVIEWED**, reviewer **BELUM_DITUNJUK**, tidak ada undangan yang dikirim, tidak ada signoff, **DO_NOT_FREEZE / NO_GO**.
