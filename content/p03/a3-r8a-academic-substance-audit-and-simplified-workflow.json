@@ -1,0 +1,992 @@
+{
+  "version": "1.0.0",
+  "stage": "P03-A3-R8A",
+  "title": "Academic substance audit and simplified development workflow",
+  "status": "INTERNAL_DESK_AUDIT_BASELINE_NOT_OFFICIAL_VERBATIM_VERIFICATION",
+  "decision": "PAUSE_PRIVATE_REVIEW_INFRASTRUCTURE",
+  "sources": [
+    "content/p03/a3-r6u-independent-academic-review-packet.json",
+    "Perkaban 47/2025 (SD/SMP) — source references from R6U",
+    "Perkaban 45/2025 (SMA) — source references from R6U"
+  ],
+  "source_limitations": [
+    "Editorial content is not an official verbatim quotation",
+    "This stage crosswalks existing repository records; it does not independently re-open and compare every official PDF page",
+    "Neither a source page reference nor a CI pass constitutes academic approval"
+  ],
+  "normative_inventory": [
+    {
+      "id": "sd-s01",
+      "level": "SD",
+      "subelement": "Bilangan Rasional",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "editorial_competency": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
+      "editorial_scope": "Pecahan senilai menggunakan gambar dan simbol matematika; membandingkan dan mengurutkan pecahan; relasi pecahan sederhana, desimal, persen; penjumlahan, pengurangan, perkalian, pembagian bilangan cacah; penjumlahan dan pengurangan pecahan; perkalian dan pembagian pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sd-s02",
+      "level": "SD",
+      "subelement": "Objek Geometri",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "editorial_competency": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
+      "editorial_scope": "Bangun datar segitiga, segiempat, dan segibanyak; konstruksi bangun ruang kubus, balok, dan gabungannya; tampak depan, atas, dan samping dari objek geometri.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sd-s03",
+      "level": "SD",
+      "subelement": "Pengukuran",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        14,
+        15
+      ],
+      "editorial_competency": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
+      "editorial_scope": "Pengukuran panjang, volume, dan berat benda menggunakan satuan baku; konversi satuan panjang (mm, cm, dm, m, dam, hm, km), volume (ml, cl, dl, l, dal, hl, kl), dan berat (mg, cg, dg, g, dag, hg, kg); waktu dan hubungan satuan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan); keliling dan luas segitiga, segiempat, segibanyak; volume kubus, balok, dan gabungannya; besar sudut; penaksiran ukuran.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sd-s04",
+      "level": "SD",
+      "subelement": "Penyajian dan Penggunaan Data",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_competency": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
+      "editorial_scope": "Penyajian data melalui gambar, piktogram, diagram batang, dan tabel frekuensi; pengambilan informasi serta penggunaan data.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s01",
+      "level": "SMP",
+      "subelement": "Bilangan Real",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "editorial_competency": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
+      "editorial_scope": "Perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima bilangan asli; rasio (skala, proporsi, laju perubahan); perbandingan senilai dan berbalik nilai. Batasan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s02",
+      "level": "SMP",
+      "subelement": "Persamaan dan Pertidaksamaan Linier",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        21,
+        21
+      ],
+      "editorial_competency": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
+      "editorial_scope": "Persamaan linear satu variabel (PLSV), pertidaksamaan linear satu variabel (PtLSV), sistem persamaan linear dua variabel (SPLDV).",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s03",
+      "level": "SMP",
+      "subelement": "Bentuk Aljabar",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_competency": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
+      "editorial_scope": "Bentuk aljabar dan sifat operasi komutatif, asosiatif, distributif.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s04",
+      "level": "SMP",
+      "subelement": "Fungsi",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_competency": "Menafsirkan fungsi dan berbagai representasinya.",
+      "editorial_scope": "Relasi dan fungsi (domain, kodomain, range) serta penyajiannya.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s05",
+      "level": "SMP",
+      "subelement": "Barisan dan Deret",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "editorial_competency": "Menganalisis pola bilangan, barisan, dan deret.",
+      "editorial_scope": "Barisan berhingga bilangan dan deret berhingga bilangan.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s06",
+      "level": "SMP",
+      "subelement": "Objek Geometri",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "editorial_competency": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
+      "editorial_scope": "Hubungan antarsudut pada dua garis berpotongan serta dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga; Teorema Pythagoras; kekongruenan dan kesebangunan bangun datar; jaring-jaring prisma, tabung, limas, dan kerucut.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s07",
+      "level": "SMP",
+      "subelement": "Transformasi Geometri",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        23,
+        23
+      ],
+      "editorial_competency": "Menganalisis hasil transformasi geometri.",
+      "editorial_scope": "Transformasi tunggal (refleksi, translasi, rotasi, dilatasi) terhadap titik, garis dan bangun datar pada bidang.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s08",
+      "level": "SMP",
+      "subelement": "Pengukuran",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "editorial_competency": "Menghitung dan menafsirkan besaran geometri.",
+      "editorial_scope": "Keliling/luas segibanyak, lingkaran dan gabungannya; volume prisma, limas dan bola. Luas permukaan bangun ruang tidak tercantum eksplisit.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s09",
+      "level": "SMP",
+      "subelement": "Data",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        24,
+        24
+      ],
+      "editorial_competency": "Menyajikan dan menafsirkan data serta ukuran statistik.",
+      "editorial_scope": "Perumusan pertanyaan untuk memperoleh data, penyajian dan interpretasi data; penentuan dan penaksiran mean, median, modus, serta jangkauan; perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data. Batasan penyajian: diagram batang, diagram garis, diagram lingkaran, dan tabel.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "smp-s10",
+      "level": "SMP",
+      "subelement": "Peluang",
+      "source": "Perkaban 47/2025",
+      "printed_pages": [
+        25,
+        25
+      ],
+      "editorial_competency": "Menentukan dan menafsirkan peluang kejadian.",
+      "editorial_scope": "Peluang dan frekuensi relatif kejadian tunggal.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s01",
+      "level": "SMA_WAJIB",
+      "subelement": "Bilangan Real",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "editorial_competency": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
+      "editorial_scope": "Jenis dan sifat bilangan; operasi penjumlahan, pengurangan, perkalian, pembagian dan gabungannya, termasuk sifat komutatif, asosiatif, dan distributif. Batasan: bilangan real, termasuk bilangan asli berpangkat bilangan bulat atau pecahan.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s02",
+      "level": "SMA_WAJIB",
+      "subelement": "Persamaan dan Pertidaksamaan Linear",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_competency": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
+      "editorial_scope": "Sistem persamaan linear multivariabel, sistem pertidaksamaan linear multivariabel, dan program linear; maksimum tiga variabel.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s03",
+      "level": "SMA_WAJIB",
+      "subelement": "Fungsi",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "editorial_competency": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
+      "editorial_scope": "Domain, kodomain, range dan representasi fungsi linear, kuadrat, rasional; invers dan komposisi fungsi beserta representasinya; identifikasi analitis dan grafis.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s04",
+      "level": "SMA_WAJIB",
+      "subelement": "Barisan dan Deret",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_competency": "Menggunakan barisan dan deret untuk memodelkan masalah.",
+      "editorial_scope": "Barisan/deret aritmetika dan geometri; penerapan termasuk pertumbuhan, peluruhan, bunga tunggal, bunga majemuk.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s05",
+      "level": "SMA_WAJIB",
+      "subelement": "Objek Geometri",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_competency": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
+      "editorial_scope": "Hubungan dua sudut, dua garis, dan dua bidang; hubungan objek pada bangun datar dan ruang; kesebangunan/kekongruenan bangun datar; teorema Pythagoras. Batasan: bangun datar segitiga, segiempat, lingkaran, serta gabungan segitiga dan lingkaran; bangun ruang beraturan bersisi datar atau lengkung.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s06",
+      "level": "SMA_WAJIB",
+      "subelement": "Transformasi Geometri",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        16,
+        16
+      ],
+      "editorial_competency": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
+      "editorial_scope": "Translasi, refleksi, rotasi, dilatasi, serta komposisinya dari titik. Komposisi transformasi termasuk cakupan resmi.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s07",
+      "level": "SMA_WAJIB",
+      "subelement": "Pengukuran",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_competency": "Menggunakan pengukuran geometri untuk menentukan besaran.",
+      "editorial_scope": "Keliling/luas bangun datar; volume/luas permukaan bangun ruang; jarak dua objek geometri (dua titik, dua garis, dua bidang, titik-garis, titik-bidang).",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s08",
+      "level": "SMA_WAJIB",
+      "subelement": "Perbandingan Trigonometri",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_competency": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
+      "editorial_scope": "Perbandingan trigonometri: sinus, kosinus, tangen, kotangen, sekan dan kosekan.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s09",
+      "level": "SMA_WAJIB",
+      "subelement": "Data",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "editorial_competency": "Menganalisis penyajian data dan ukuran statistik.",
+      "editorial_scope": "Penyajian data dalam diagram/grafik/tabel; ukuran pemusatan dan penyebaran data tunggal/kelompok; aturan pencacahan (penjumlahan, perkalian, permutasi, kombinasi).",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_wajib-s10",
+      "level": "SMA_WAJIB",
+      "subelement": "Peluang",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        18,
+        18
+      ],
+      "editorial_competency": "Menggunakan konsep peluang untuk menalar kejadian.",
+      "editorial_scope": "Peluang kejadian tunggal dan peluang kejadian majemuk.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s01",
+      "level": "SMA_LANJUT",
+      "subelement": "Matriks",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        26,
+        26
+      ],
+      "editorial_competency": "Menggunakan operasi, determinan, dan invers matriks.",
+      "editorial_scope": "Determinan, invers, operasi matriks; elemen real; determinan dan invers ukuran 2×2 atau 3×3.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "level": "SMA_LANJUT",
+      "subelement": "Polinomial",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_competency": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
+      "editorial_scope": "Operasi, pemfaktoran, suku sisa polinomial; derajat maksimum 4 dan koefisien real.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s03",
+      "level": "SMA_LANJUT",
+      "subelement": "Fungsi",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_competency": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
+      "editorial_scope": "Domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, dan trigonometri. Batasan: fungsi polinom maksimum berorde 4; bilangan pokok fungsi eksponensial berupa bilangan asli.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s04",
+      "level": "SMA_LANJUT",
+      "subelement": "Vektor",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        27,
+        27
+      ],
+      "editorial_competency": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
+      "editorial_scope": "Vektor pada bidang/ruang, panjang dan operasi; maksimum tiga komponen.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s05",
+      "level": "SMA_LANJUT",
+      "subelement": "Lingkaran",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_competency": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
+      "editorial_scope": "Persamaan lingkaran, persamaan garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s06",
+      "level": "SMA_LANJUT",
+      "subelement": "Transformasi Geometri",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_competency": "Menganalisis transformasi geometri pada objek yang sesuai.",
+      "editorial_scope": "Translasi, refleksi, rotasi, dilatasi dan komposisinya, termasuk matriks transformasi; objek titik, garis dan bangun datar.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "level": "SMA_LANJUT",
+      "subelement": "Limit",
+      "source": "Perkaban 45/2025",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "editorial_competency": "Menggunakan konsep limit dalam penyelesaian masalah.",
+      "editorial_scope": "Limit fungsi aljabar dan limit fungsi trigonometri. Batasan: limit yang dapat diselesaikan tanpa menggunakan Teorema L’Hôpital.",
+      "source_status": "SOURCE_ROW_CONTENT_REVIEWED_EDITORIAL_SCOPE_MATCHES_NOT_VERBATIM",
+      "official_verbatim_verified": false,
+      "internal_review": "PENDING_DIRECT_SOURCE_COMPARISON",
+      "external_signoff": "NOT_REQUIRED_FOR_DRAFT_BUT_NOT_OBTAINED"
+    }
+  ],
+  "edge_inventory": [
+    {
+      "id": "E01",
+      "from": "sd-s01",
+      "to": "sd-s03",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E02",
+      "from": "sd-s02",
+      "to": "sd-s03",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E03",
+      "from": "sd-s01",
+      "to": "sd-s04",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E04",
+      "from": "sd-s01",
+      "to": "smp-s01",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E05",
+      "from": "smp-s01",
+      "to": "smp-s02",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E06",
+      "from": "smp-s01",
+      "to": "smp-s03",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E07",
+      "from": "smp-s02",
+      "to": "smp-s04",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E08",
+      "from": "smp-s03",
+      "to": "smp-s04",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E09",
+      "from": "smp-s01",
+      "to": "smp-s05",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E10",
+      "from": "smp-s03",
+      "to": "smp-s05",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E11",
+      "from": "sd-s02",
+      "to": "smp-s06",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E12",
+      "from": "smp-s01",
+      "to": "smp-s06",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E13",
+      "from": "smp-s06",
+      "to": "smp-s07",
+      "provisional_class": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "REMOVE_GLOBAL_GATE_RETAIN_ONLY_IF_UNIT_SPECIFIC"
+    },
+    {
+      "id": "E14",
+      "from": "smp-s06",
+      "to": "smp-s08",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E15",
+      "from": "smp-s01",
+      "to": "smp-s08",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E16",
+      "from": "sd-s04",
+      "to": "smp-s09",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E17",
+      "from": "smp-s01",
+      "to": "smp-s09",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E18",
+      "from": "smp-s01",
+      "to": "smp-s10",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E19",
+      "from": "smp-s01",
+      "to": "sma_wajib-s01",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E20",
+      "from": "smp-s02",
+      "to": "sma_wajib-s02",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E21",
+      "from": "smp-s03",
+      "to": "sma_wajib-s02",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E22",
+      "from": "smp-s04",
+      "to": "sma_wajib-s03",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E23",
+      "from": "sma_wajib-s02",
+      "to": "sma_wajib-s03",
+      "provisional_class": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "REMOVE_GLOBAL_GATE_RETAIN_ONLY_IF_UNIT_SPECIFIC"
+    },
+    {
+      "id": "E24",
+      "from": "smp-s05",
+      "to": "sma_wajib-s04",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E25",
+      "from": "smp-s06",
+      "to": "sma_wajib-s05",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E26",
+      "from": "smp-s07",
+      "to": "sma_wajib-s06",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E27",
+      "from": "smp-s08",
+      "to": "sma_wajib-s07",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E28",
+      "from": "smp-s06",
+      "to": "sma_wajib-s08",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E29",
+      "from": "smp-s09",
+      "to": "sma_wajib-s09",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E30",
+      "from": "smp-s10",
+      "to": "sma_wajib-s10",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E31",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s01",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E32",
+      "from": "sma_wajib-s02",
+      "to": "sma_lanjut-s02",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E33",
+      "from": "sma_wajib-s03",
+      "to": "sma_lanjut-s03",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E34",
+      "from": "sma_lanjut-s02",
+      "to": "sma_lanjut-s03",
+      "provisional_class": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "REMOVE_GLOBAL_GATE_RETAIN_ONLY_IF_UNIT_SPECIFIC"
+    },
+    {
+      "id": "E35",
+      "from": "smp-s06",
+      "to": "sma_lanjut-s04",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E36",
+      "from": "sma_wajib-s01",
+      "to": "sma_lanjut-s04",
+      "provisional_class": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "REMOVE_GLOBAL_GATE_RETAIN_ONLY_IF_UNIT_SPECIFIC"
+    },
+    {
+      "id": "E37",
+      "from": "sma_wajib-s05",
+      "to": "sma_lanjut-s05",
+      "provisional_class": "REMOVE_AS_GLOBAL_PREREQUISITE",
+      "rationale": "Terlalu luas sebagai prasyarat global; kebutuhan spesifik ditentukan pada tujuan belajar dan asesmen diagnostik.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "REMOVE_GLOBAL_GATE_RETAIN_ONLY_IF_UNIT_SPECIFIC"
+    },
+    {
+      "id": "E38",
+      "from": "sma_wajib-s06",
+      "to": "sma_lanjut-s06",
+      "provisional_class": "RECOMMENDED_SUPPORT",
+      "rationale": "Keterkaitan membantu pembelajaran, namun bukan syarat matematis universal.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    },
+    {
+      "id": "E39",
+      "from": "sma_lanjut-s03",
+      "to": "sma_lanjut-s07",
+      "provisional_class": "RECOMMENDED_CONCEPTUAL_FOUNDATION",
+      "rationale": "Ada kesinambungan konsep yang jelas, tetapi penguasaan unit sebelumnya tidak otomatis menjadi syarat akses wajib.",
+      "global_access_blocking": false,
+      "internal_review": "PENDING_MATHEMATICAL_JUSTIFICATION",
+      "recommendation": "OPTIONAL_LEARNING_GUIDANCE_NOT_GATE"
+    }
+  ],
+  "counts": {
+    "normative": 31,
+    "by_level": {
+      "SD": 4,
+      "SMP": 10,
+      "SMA Wajib": 0,
+      "SMA Lanjut": 0
+    },
+    "edges": 39,
+    "edge_classes": {
+      "RECOMMENDED_SUPPORT": 25,
+      "RECOMMENDED_CONCEPTUAL_FOUNDATION": 9,
+      "REMOVE_AS_GLOBAL_PREREQUISITE": 5
+    },
+    "verbatim_verified": 0,
+    "independent_signoffs": 0
+  },
+  "priority_source_checks": [
+    {
+      "id": "sd-s01",
+      "focus": "Fraction operations and exact scope of natural-number operations"
+    },
+    {
+      "id": "smp-s08",
+      "focus": "Measurement exclusions such as surface area and geometry objects"
+    },
+    {
+      "id": "sma_wajib-s02",
+      "focus": "Maximum variable count and linear programming scope"
+    },
+    {
+      "id": "sma_wajib-s06",
+      "focus": "Composition of transformations and allowed objects"
+    },
+    {
+      "id": "sma_lanjut-s02",
+      "focus": "Maximum polynomial degree and remainder/factor theorem"
+    },
+    {
+      "id": "sma_lanjut-s07",
+      "focus": "Limit methods and any explicit exclusion of L'Hôpital"
+    }
+  ],
+  "priority_edge_checks": [
+    "E13",
+    "E23",
+    "E34",
+    "E36",
+    "E37"
+  ],
+  "simplified_workflow": [
+    {
+      "step": "R8A",
+      "output": "Inventory, risks, and audit queue",
+      "state": "COMPLETE_DESK_BASELINE"
+    },
+    {
+      "step": "R8B",
+      "output": "Compare all 31 editorial scopes with official PDF pages, record exact discrepancies",
+      "state": "PENDING"
+    },
+    {
+      "step": "R8C",
+      "output": "Mathematical review of all 39 edges with counterexamples to universal prerequisites",
+      "state": "PENDING"
+    },
+    {
+      "step": "R8D",
+      "output": "Unit-level learning sequence and diagnostic questions without global blocking",
+      "state": "PENDING"
+    },
+    {
+      "step": "R8E",
+      "output": "Website content integration and educational QA on feature branch",
+      "state": "PENDING"
+    }
+  ],
+  "guardrails": {
+    "do_not_build_private_review_service_now": true,
+    "do_not_require_external_signoff_for_draft": true,
+    "do_not_claim_normative_approval": true,
+    "do_not_auto_block_students_on_edges": true,
+    "main_unchanged": true,
+    "freeze": "DO_NOT_FREEZE"
+  }
+}
