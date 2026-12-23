@@ -96,6 +96,28 @@ class QuadraticBrowserTests(unittest.TestCase):
         self.assertEqual(self.page.locator("#guideAnswer").input_value(), "")
         self.assertEqual(self.page.locator("#guideProgress").inner_text(), "Langkah 1 dari 3")
 
+    def test_keyboard_navigation_and_hint_accessibility(self):
+        self.page.locator("#guideHint").focus()
+        self.page.keyboard.press("Enter")
+        self.assertTrue(self.page.locator("#guideHintText").is_visible())
+        self.assertEqual(self.page.locator("#guideHint").get_attribute("aria-expanded"), "true")
+        self.page.keyboard.press("Enter")
+        self.assertTrue(self.page.locator("#guideHintText").is_hidden())
+        self.page.locator("#guideNext").focus()
+        self.page.keyboard.press("Enter")
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), "guideTitle")
+        self.assertEqual(self.page.locator("#guideProgress").inner_text(), "Langkah 2 dari 3")
+        self.assertEqual(self.page.locator("#guideStatus").get_attribute("role"), "status")
+        self.assertEqual(self.page.locator("#a").get_attribute("aria-describedby"), "aHelp")
+
+    def test_zoom_200_percent_and_narrow_viewport(self):
+        self.page.set_viewport_size({"width": 320, "height": 700})
+        self.page.evaluate("document.body.style.zoom='2'")
+        self.assertTrue(self.page.locator("#guideAnswer").is_visible())
+        self.assertTrue(self.page.locator("#guideHint").is_visible())
+        self.assertTrue(self.page.locator("#guideNext").is_visible())
+        self.assertTrue(self.page.locator("#plot").is_visible())
+
     def test_mobile_no_horizontal_overflow(self):
         self.page.set_viewport_size({"width": 375, "height": 812})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 375)
