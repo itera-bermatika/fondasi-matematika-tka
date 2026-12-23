@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
-  "stage": "P03-A3",
+  "version": "0.2.0",
+  "stage": "P03-A3-R1",
   "status": "DRAFT_NOT_FROZEN",
   "purpose": "Peta subelemen untuk desain konten orisinal; bukan bank soal contoh resmi",
-  "source_provenance": "Aturan pemetaan A2C yang tersimpan di repositori; halaman tercetak perlu verifikasi akhir",
+  "source_provenance": "Editorial paraphrases informed by normative subelement rules and prior audits; NOT verbatim regulation. Verify exact competence and limits against primary PDFs before publication.",
   "entries": [
     {
       "id": "sd-s01",
@@ -14,11 +14,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 13,
       "printed_page_end": 13,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Mengoperasikan bilangan cacah dan pecahan, membandingkan pecahan, serta menggunakan faktor dan kelipatan.",
+      "scope_text": "Pecahan senilai; urutan pecahan; desimal dan persen; operasi bilangan cacah; operasi pecahan; KPK dan FPB.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sd-s02",
@@ -29,11 +30,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 14,
       "printed_page_end": 14,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Mengidentifikasi bangun datar dan ruang serta menafsirkan tampak benda.",
+      "scope_text": "Segitiga, segiempat, segibanyak; kubus, balok, gabungannya; tampak depan, atas, dan samping.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sd-s03",
@@ -44,11 +46,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 14,
       "printed_page_end": 15,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan satuan baku, hubungan antarsatuan, dan pengukuran untuk memecahkan masalah.",
+      "scope_text": "Panjang, berat, volume, waktu, kecepatan, keliling, luas, volume kubus/balok, sudut, penaksiran.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sd-s04",
@@ -59,11 +62,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 15,
       "printed_page_end": 15,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menyajikan, membaca, menafsirkan, dan menggunakan informasi data.",
+      "scope_text": "Piktogram, diagram batang, tabel frekuensi, dan interpretasi data.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s01",
@@ -74,11 +78,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 21,
       "printed_page_end": 21,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan jenis, sifat, perbandingan, dan operasi bilangan real dalam pemecahan masalah.",
+      "scope_text": "Bilangan real, representasi, operasi dan sifat-sifatnya.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s02",
@@ -89,11 +94,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 21,
       "printed_page_end": 21,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Memodelkan dan menyelesaikan persamaan serta pertidaksamaan linier.",
+      "scope_text": "Persamaan dan pertidaksamaan linier serta sistem yang tercakup pada kerangka SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s03",
@@ -104,11 +110,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 22,
       "printed_page_end": 22,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan bentuk aljabar dan operasinya untuk menyatakan hubungan kuantitatif.",
+      "scope_text": "Bentuk aljabar, operasi dan manipulasi bentuk aljabar.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s04",
@@ -119,11 +126,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 22,
       "printed_page_end": 22,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menafsirkan fungsi dan berbagai representasinya.",
+      "scope_text": "Relasi fungsi, nilai fungsi, representasi tabel, grafik, dan rumus.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s05",
@@ -134,11 +142,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 22,
       "printed_page_end": 22,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis pola bilangan, barisan, dan deret.",
+      "scope_text": "Pola, suku barisan, dan jumlah deret dalam cakupan SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s06",
@@ -149,11 +158,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 23,
       "printed_page_end": 23,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan sifat dan hubungan objek geometri untuk memecahkan masalah.",
+      "scope_text": "Bangun datar/ruang, hubungan sudut dan garis, kesebangunan, kekongruenan, dan Pythagoras sesuai cakupan.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s07",
@@ -164,11 +174,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 23,
       "printed_page_end": 23,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis hasil transformasi geometri.",
+      "scope_text": "Translasi, refleksi, rotasi, dan dilatasi sesuai cakupan SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s08",
@@ -179,11 +190,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 24,
       "printed_page_end": 24,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menghitung dan menafsirkan besaran geometri.",
+      "scope_text": "Keliling, luas, volume, dan ukuran geometri dalam cakupan SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s09",
@@ -194,11 +206,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 24,
       "printed_page_end": 24,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menyajikan dan menafsirkan data serta ukuran statistik.",
+      "scope_text": "Penyajian data dan ukuran pemusatan/penyebaran sesuai cakupan SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "smp-s10",
@@ -209,11 +222,12 @@
       "source_regulation": "Perkaban 47/2025",
       "printed_page_start": 25,
       "printed_page_end": 25,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menentukan dan menafsirkan peluang kejadian.",
+      "scope_text": "Ruang sampel dan peluang kejadian dalam cakupan SMP.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s01",
@@ -224,11 +238,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 14,
       "printed_page_end": 14,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan sifat dan operasi bilangan real dalam pemecahan masalah.",
+      "scope_text": "Jenis bilangan real, operasi, sifat, dan bilangan berpangkat.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s02",
@@ -239,11 +254,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 15,
       "printed_page_end": 15,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Memodelkan dan menyelesaikan sistem persamaan dan pertidaksamaan linear.",
+      "scope_text": "Sistem linear multivariabel dan program linear sesuai batasan kerangka.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s03",
@@ -254,11 +270,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 15,
       "printed_page_end": 15,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan sifat fungsi, komposisi, dan invers dalam pemecahan masalah.",
+      "scope_text": "Fungsi, komposisi fungsi, invers fungsi, domain dan representasi yang relevan.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s04",
@@ -269,11 +286,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 16,
       "printed_page_end": 16,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan barisan dan deret untuk memodelkan masalah.",
+      "scope_text": "Barisan dan deret aritmetika maupun geometri.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s05",
@@ -284,11 +302,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 16,
       "printed_page_end": 16,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis hubungan objek geometri pada bidang dan ruang.",
+      "scope_text": "Garis, sudut, bidang, kesebangunan, kekongruenan, dan Pythagoras.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s06",
@@ -299,11 +318,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 16,
       "printed_page_end": 16,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan transformasi geometri dalam penyelesaian masalah.",
+      "scope_text": "Transformasi pada bidang sesuai cakupan SMA wajib.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s07",
@@ -314,11 +334,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 17,
       "printed_page_end": 17,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan pengukuran geometri untuk menentukan besaran.",
+      "scope_text": "Panjang, luas, volume, jarak, dan ukuran geometri sesuai cakupan SMA wajib.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s08",
@@ -329,11 +350,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 17,
       "printed_page_end": 17,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan perbandingan trigonometri untuk menyelesaikan masalah.",
+      "scope_text": "Perbandingan trigonometri dan aplikasinya sesuai cakupan SMA wajib.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s09",
@@ -344,11 +366,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 17,
       "printed_page_end": 17,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis penyajian data dan ukuran statistik.",
+      "scope_text": "Representasi data dan statistika deskriptif sesuai cakupan SMA wajib.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_wajib-s10",
@@ -359,11 +382,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 18,
       "printed_page_end": 18,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan konsep peluang untuk menalar kejadian.",
+      "scope_text": "Pencacahan dan peluang sesuai cakupan SMA wajib.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s01",
@@ -374,11 +398,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 26,
       "printed_page_end": 26,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan operasi, determinan, dan invers matriks.",
+      "scope_text": "Elemen real; determinan dan invers matriks 2×2 atau 3×3.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s02",
@@ -389,11 +414,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 27,
       "printed_page_end": 27,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan operasi, pemfaktoran, dan teorema sisa polinomial.",
+      "scope_text": "Polinomial berderajat paling tinggi 4 dengan koefisien real.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s03",
@@ -404,11 +430,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 27,
       "printed_page_end": 27,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis domain, kodomain, daerah hasil, dan grafik berbagai fungsi.",
+      "scope_text": "Fungsi polinom (derajat ≤4), rasional, akar, eksponensial (basis bilangan asli), logaritma, mutlak, trigonometri.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s04",
@@ -419,11 +446,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 27,
       "printed_page_end": 27,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan representasi dan operasi vektor pada bidang dan ruang.",
+      "scope_text": "Vektor dengan paling banyak tiga komponen; panjang dan operasi vektor.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s05",
@@ -434,11 +462,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 28,
       "printed_page_end": 28,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan persamaan dan ukuran lingkaran untuk memecahkan masalah.",
+      "scope_text": "Persamaan lingkaran, garis singgung, luas dan keliling lingkaran atau bagiannya.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s06",
@@ -449,11 +478,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 28,
       "printed_page_end": 28,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menganalisis transformasi geometri pada objek yang sesuai.",
+      "scope_text": "Transformasi geometri dan objek titik/bangun sesuai batasan tabel normatif.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     },
     {
       "id": "sma_lanjut-s07",
@@ -464,11 +494,12 @@
       "source_regulation": "Perkaban 45/2025",
       "printed_page_start": 28,
       "printed_page_end": 28,
-      "competency_text": null,
-      "scope_text": null,
-      "review_status": "subelement-mapped-competency-pending",
+      "competency_text": "Menggunakan konsep limit dalam penyelesaian masalah.",
+      "scope_text": "Limit fungsi sesuai cakupan Kalkulus Matematika Tingkat Lanjut.",
+      "review_status": "draft-competency-and-scope-pending-exact-source-verification",
       "academic_signoff": null,
-      "source_rule": "content/p03/a2c-normative-subelement-rules.json"
+      "source_rule": "content/p03/a2c-normative-subelement-rules.json",
+      "text_type": "editorial_paraphrase_not_normative_quote"
     }
   ],
   "counts": {
@@ -479,8 +510,9 @@
   },
   "gates": {
     "unique_ids": true,
-    "competency_text_verified": false,
-    "scope_verified": false,
+    "all_competency_fields_filled": true,
+    "all_scope_fields_filled": true,
+    "verbatim_normative_validation": false,
     "independent_signoff": false,
     "ci_verified": false
   }
