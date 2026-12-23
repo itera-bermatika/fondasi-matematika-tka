@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P03-C24 — Laboratorium Fungsi Linear SMA (Draf Internal)</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#1b2b3c;background:#f4f7fa}*{box-sizing:border-box}body{margin:0}main{max-width:960px;margin:auto;padding:1rem}h1{line-height:1.25}section{background:white;border:1px solid #cbd6e2;border-radius:10px;padding:1rem;margin:1rem 0}fieldset{border:1px solid #aebdcd;border-radius:8px;display:grid;gap:.8rem;min-width:0}label{display:block;font-weight:600}input[type=range]{width:100%}button,select,textarea{font:inherit;max-width:100%;color:inherit}button,select{padding:.4rem .6rem}textarea{width:100%;min-height:5rem}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d67c00;outline-offset:2px}.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem}.note{color:#465a70}.warn{border-left:4px solid #9c6b0c;padding:.6rem;background:#fff9e8}svg{width:100%;height:auto;border:1px solid #b9c8d6}table{border-collapse:collapse;width:100%}td,th{border:1px solid #b9c8d6;padding:.35rem;text-align:center}.row{display:flex;flex-wrap:wrap;gap:.6rem}#plotLine{stroke:#12619a;stroke-width:3;fill:none}#plotPoints circle{fill:#b23d2f}#axes path{stroke:#4a5a6b;fill:none}.skip{position:absolute;top:-100px}.skip:focus{top:0;background:white}p,li{overflow-wrap:anywhere}@media(max-width:650px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:.6rem}section{padding:.7rem}}
+</style></head>
+<body><a class="skip" href="#main">Lewati ke konten</a><main id="main">
+<h1>Laboratorium Fungsi Linear SMA</h1>
+<p class="warn">DRAF INTERNAL — UNREVIEWED — NOT_FOR_STUDENT_PILOT — DO_NOT_FREEZE / NO_GO. Bukan penilaian otomatis.</p>
+<section aria-labelledby="explore"><h2 id="explore">1. Eksplorasi fungsi linear</h2>
+<p>Amati <strong>f(x)=mx+k</strong>. Gradien m mengubah kemiringan garis; k menentukan titik potong sumbu y. Domain dan kodomain yang dinyatakan adalah ℝ, kecuali ketika domain diskret dipilih.</p>
+<fieldset><legend>Parameter dan domain</legend>
+<div><label for="m">Gradien m: <output id="mOut">2</output></label><input id="m" type="range" min="-4" max="4" step="0.5" value="2"></div>
+<div><label for="k">Titik potong y, k: <output id="kOut">1</output></label><input id="k" type="range" min="-5" max="5" step="0.5" value="1"></div>
+<div><label for="domainLinear">Domain</label><select id="domainLinear"><option value="real">ℝ (garis kontinu)</option><option value="discrete">{−2,−1,0,1,2} (lima titik)</option></select></div>
+</fieldset>
+<p id="formulaLinear" aria-live="off">f(x)=2x+1</p>
+<div class="grid"><div><svg viewBox="0 0 560 420" role="img" aria-labelledby="graphTitle graphDesc"><title id="graphTitle">Grafik fungsi linear</title><desc id="graphDesc">Grafik dan tabel diperbarui sesuai parameter.</desc><defs><clipPath id="plotClip"><rect x="45" y="20" width="480" height="360"/></clipPath></defs><g id="axes"><path d="M45 200 H525 M285 20 V380"/></g><g clip-path="url(#plotClip)"><path id="plotLine"></path><g id="plotPoints"></g></g></svg><p class="note">Jendela grafik x ∈ [−5,5], y ∈ [−10,10] hanya viewport, bukan batas domain atau range.</p></div>
+<div><p id="slopeText"></p><p id="interceptText"></p><p id="domainTextLinear"></p><p id="codomainTextLinear"></p><p id="rangeTextLinear"></p><table><caption>Nilai fungsi untuk lima masukan</caption><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody id="linearValues"></tbody></table></div></div>
+</section>
+<section aria-labelledby="guideTitleLinear"><h2 id="guideTitleLinear">2. Guided Learning</h2>
+<p id="linearGuidePrompt">Ubah m dari positif menjadi negatif. Apa yang berubah pada arah garis? Berikan dua contoh.</p>
+<label for="linearGuideAnswer">Pengamatan dan alasan</label><textarea id="linearGuideAnswer"></textarea>
+<div class="row"><button type="button" id="linearGuideCheck">Minta petunjuk</button><button type="button" id="linearGuideClear">Kosongkan</button></div>
+<p id="linearGuideFeedback" role="status" hidden></p>
+</section>
+<section aria-labelledby="formTitleLinear"><h2 id="formTitleLinear">3. Evaluasi formatif dan refleksi</h2>
+<label for="linearClaim">Dugaan yang dapat diuji</label><textarea id="linearClaim"></textarea>
+<label for="linearEvidence">Bukti dari dua keadaan atau tabel</label><textarea id="linearEvidence"></textarea>
+<label for="linearRevision">Revisi atau pertahanan kesimpulan beserta alasan</label><textarea id="linearRevision"></textarea>
+<fieldset><legend>Refleksi diri, bukan skor</legend>
+<label><input id="linearReflectClaim" type="checkbox"> Dugaan dapat diuji.</label>
+<label><input id="linearReflectEvidence" type="checkbox"> Bukti relevan dan dapat diperiksa.</label>
+<label><input id="linearReflectLogic" type="checkbox"> Bukti dihubungkan dengan kesimpulan.</label>
+<label><input id="linearReflectRevision" type="checkbox"> Revisi atau pemertahanan disertai alasan.</label></fieldset>
+<div class="row"><button type="button" id="linearFormCheck">Periksa kelengkapan</button><button type="button" id="linearFormClear">Kosongkan evaluasi</button></div><p id="linearFormFeedback" role="status" hidden></p>
+</section>
+<p class="note">Semua isian hanya ada dalam memori halaman. Tidak ada pengiriman, penyimpanan permanen, skor, ataupun keputusan benar/salah.</p>
+</main><script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), xs=[-2,-1,0,1,2],fmt=v=>String(Object.is(v,-0)?0:Number(v.toFixed(4))).replace('-', '−');
+const f=(m,k,x)=>m*x+k, px=x=>285+x*48,py=y=>200-y*18;
+function render(){
+const m=Number($('m').value),k=Number($('k').value),discrete=$('domainLinear').value==='discrete';
+$('mOut').textContent=fmt(m);$('kOut').textContent=fmt(k);
+$('formulaLinear').textContent='f(x) = '+fmt(m)+'x '+(k<0?'− ':'+ ')+fmt(Math.abs(k));
+$('slopeText').textContent=m===0?'Gradien nol: fungsi konstan.':m>0?'Gradien positif: fungsi naik pada ℝ.':'Gradien negatif: fungsi turun pada ℝ.';
+$('interceptText').textContent='Titik potong sumbu y: (0, '+fmt(k)+').';
+$('domainTextLinear').textContent='Domain: '+(discrete?'{−2, −1, 0, 1, 2}':'ℝ');
+$('codomainTextLinear').textContent='Kodomain: ℝ';
+const values=xs.map(x=>f(m,k,x)),unique=[...new Set(values)].sort((a,b)=>a-b);
+$('rangeTextLinear').textContent='Range: '+(discrete?'{'+unique.map(fmt).join(', ')+'}':m===0?'{'+fmt(k)+'}':'ℝ');
+$('linearValues').replaceChildren(...xs.map((x,i)=>{const tr=document.createElement('tr');for(const value of [x,values[i]]){const td=document.createElement('td');td.textContent=fmt(value);tr.appendChild(td)}return tr}));
+$('plotLine').setAttribute('d',discrete?'':'M '+px(-5)+' '+py(f(m,k,-5))+' L '+px(5)+' '+py(f(m,k,5)));
+$('plotPoints').replaceChildren();
+if(discrete)xs.forEach(x=>{const node=document.createElementNS('http://www.w3.org/2000/svg','circle');node.setAttribute('cx',px(x));node.setAttribute('cy',py(f(m,k,x)));node.setAttribute('r',5);$('plotPoints').appendChild(node)});
+$('graphDesc').textContent='Fungsi '+$('formulaLinear').textContent+'. '+$('domainTextLinear').textContent+'. '+$('rangeTextLinear').textContent+'. '+(discrete?'Lima titik diskret.':'Garis kontinu.');
+}
+['m','k','domainLinear'].forEach(id=>$(id).addEventListener('input',render));
+let attempts=0;
+$('linearGuideAnswer').addEventListener('input',()=>{attempts=0;$('linearGuideFeedback').hidden=true});
+$('linearGuideCheck').addEventListener('click',()=>{
+attempts++;const raw=$('linearGuideAnswer').value.trim();
+$('linearGuideFeedback').textContent=!raw?'Tuliskan dulu pengamatanmu dan satu alasan.':attempts===1?'Bandingkan m=2 dan m=−2 dengan k tetap. Catat arah garis dan perubahan nilai fungsi.':'Gunakan tabel pada x=−1,0,1 untuk dua gradien. Apakah perubahan f(x) saat x naik satu selalu sama dengan m?';
+$('linearGuideFeedback').hidden=false;
+});
+$('linearGuideClear').addEventListener('click',()=>{$('linearGuideAnswer').value='';attempts=0;$('linearGuideFeedback').hidden=true});
+const fields=['linearClaim','linearEvidence','linearRevision'],checks=['linearReflectClaim','linearReflectEvidence','linearReflectLogic','linearReflectRevision'];
+[...fields,...checks].forEach(id=>$(id).addEventListener('input',()=>{$('linearFormFeedback').hidden=true}));
+$('linearFormCheck').addEventListener('click',()=>{
+const missing=fields.filter(id=>!$(id).value.trim()).map(id=>({linearClaim:'dugaan',linearEvidence:'bukti',linearRevision:'revisi'})[id]);
+const count=checks.filter(id=>$(id).checked).length;
+$('linearFormFeedback').textContent=missing.length?'Lengkapi bagian '+missing.join(', ')+'.':'Ketiga bagian telah diisi; periksa hubungan logis antara dugaan, bukti, dan revisi.';
+$('linearFormFeedback').textContent+=' Refleksi diri: '+count+' dari 4 indikator dicentang. Ini bukan skor atau verifikasi kebenaran.';
+$('linearFormFeedback').hidden=false;
+});
+$('linearFormClear').addEventListener('click',()=>{fields.forEach(id=>$(id).value='');checks.forEach(id=>$(id).checked=false);$('linearFormFeedback').hidden=true});
+render();
+})();
+</script></body></html>
