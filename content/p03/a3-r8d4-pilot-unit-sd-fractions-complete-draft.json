@@ -10,7 +10,7 @@
     "printed_page": 13,
     "editorial_not_verbatim": true
   },
-  "status": "REVISED_AUTHOR_DRAFT_PENDING_VISUAL_ASSET_SOURCE_AND_INDEPENDENT_REVIEW",
+  "status": "REVISED_AUTHOR_DRAFT_WITH_EQUIVALENCE_VISUAL_PENDING_INDEPENDENT_REVIEW",
   "objectives": [
     {
       "id": "TP1",
@@ -271,8 +271,9 @@
     "student_pilot_tested": false,
     "website_published": false,
     "internal_content_audit": "P03-A3-R8D5_COMPLETED_WITH_OPEN_FINDINGS",
-    "visual_asset_ready": false,
-    "item_level_rubric_ready": true
+    "visual_asset_ready": true,
+    "item_level_rubric_ready": true,
+    "visual_asset_directly_matches_all_word_problems": false
   },
   "next_steps": [
     "Audit bahasa dan notasi pada materi percontohan",
@@ -280,5 +281,19 @@
     "Validasi soal dan rubrik oleh penelaah matematika",
     "Gunakan sebagai template setelah koreksi, bukan langsung publikasi"
   ],
-  "freeze": "DO_NOT_FREEZE"
+  "freeze": "DO_NOT_FREEZE",
+  "visual_assets": [
+    {
+      "id": "V1",
+      "path": "content/p03/assets/r8d6-fraction-equivalence-grid.svg",
+      "type": "image/svg+xml",
+      "illustrates": [
+        "6/8 = 3/4",
+        "2/5 = 4/10"
+      ],
+      "alt_text": "Empat batang berukuran sama; 6 dari 8 bagian sama dengan 3 dari 4, sedangkan 2 dari 5 sama dengan 4 dari 10.",
+      "accessibility": "SVG title, description, text labels and check marks; not color-only",
+      "scope_note": "Illustrates equivalence; does not depict C1's 8-cell rectangle and L2's 12-cell rectangle directly."
+    }
+  ]
 }
