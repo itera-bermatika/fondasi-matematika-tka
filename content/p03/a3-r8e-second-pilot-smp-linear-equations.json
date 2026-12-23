@@ -289,7 +289,8 @@
   "visual_asset": {
     "type": "SVG",
     "path": "content/p03/assets/r8e-equation-balance.svg",
-    "description": "Timbangan dua sisi menunjukkan operasi mengurangi enam satuan dari kedua ruas pada 2x+6=14."
+    "description": "Diagram alur operasi setara pada persamaan 2x+6=14: kurangi 6 pada kedua ruas, lalu bagi kedua ruas dengan 2. Bukan gambar timbangan fisik.",
+    "accessibility": "SVG title dan desc, alur tekstual eksplisit; pemeriksaan rendering browser belum dilakukan."
   },
   "checks": {
     "arithmetic_internal": "PASS",
@@ -298,7 +299,8 @@
     "independent_review": "PENDING",
     "student_test": "PENDING",
     "official_verbatim": "PENDING",
-    "browser_render": "NOT_VERIFIED"
+    "browser_render": "NOT_VERIFIED",
+    "visual_semantics": "CORRECTED_FLOWCHART_NOT_PHYSICAL_BALANCE"
   },
   "status": "AUTHOR_DRAFT_NOT_PUBLISHED",
   "freeze": "DO_NOT_FREEZE"
